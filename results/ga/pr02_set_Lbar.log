@@ -1,0 +1,47 @@
+# ga pr02 | universe 23 | seeds neutral (24) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 11 genomes @16 seeds | 371.6s | 33.78s/eval
+gen 0 | best 862.81 [Rtohi.K2.dsp] | mean 859.38 | unique 13 | evals 24
+  batch 4 genomes @16 seeds | 162.3s | 40.57s/eval
+gen 1 | best 862.81 [Rtohi.K2.dsp] | mean 859.83 | unique 11 | evals 28
+  batch 5 genomes @16 seeds | 221.8s | 44.35s/eval
+gen 2 | best 862.81 [Rtohi.K2.dsp] | mean 860.76 | unique 10 | evals 33
+  batch 3 genomes @16 seeds | 123.5s | 41.16s/eval
+gen 3 | best 862.81 [Rtohi.K2.dsp] | mean 861.21 | unique 9 | evals 36
+  batch 6 genomes @16 seeds | 393.8s | 65.63s/eval
+gen 4 | best 862.81 [Rtohi.K2.dsp] | mean 861.82 | unique 6 | evals 42
+  batch 2 genomes @16 seeds | 243.5s | 121.75s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 153.3s | 76.67s/eval
+gen 5 | best 862.81 [Rtohi.K2.dsp] | mean 861.10 | unique 6 | evals 46
+  batch 2 genomes @16 seeds | 255.9s | 127.97s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 322.8s | 64.57s/eval
+gen 6 | best 862.81 [Rtohi.K2.dsp] | mean 861.11 | unique 6 | evals 53
+  batch 2 genomes @16 seeds | 186.7s | 93.36s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 298.8s | 59.77s/eval
+gen 7 | best 862.81 [Rtohi.K2.dsp] | mean 861.53 | unique 4 | evals 60
+  batch 2 genomes @16 seeds | 298.3s | 149.16s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 433.0s | 72.16s/eval
+gen 8 | best 862.81 [Rtohi.K2.dsp] | mean 861.94 | unique 5 | evals 68
+  batch 2 genomes @16 seeds | 292.5s | 146.24s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 153.4s | 51.13s/eval
+gen 9 | best 862.81 [Rtohi.K2.dsp] | mean 861.88 | unique 5 | evals 73
+  batch 2 genomes @16 seeds | 157.8s | 78.92s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 176.0s | 35.19s/eval
+stop: stagnant 10 gens
+gen end | best 862.81 [Rtohi.K2.dsp] | mean 861.45 | evals 80
+
+confirming top-5 at 30 seeds:
+  batch 5 genomes @14 seeds | 198.6s | 39.71s/eval
+  856.48 (proxy 862.81) [Rtohi.K2.dsp]
+  861.63 (proxy 860.92) [Rtchi.K2.dsp,Rdurhi.K2.dsp,Rtohi.K2.dsp,s.sat]
+  856.63 (proxy 858.65) [Rscorelo.K3.dsp]
+  857.49 (proxy 857.30) [Rtfvhi.K2.s.cnt,Rtalo.K5.cnt,Rdurlo.K3.dsp,Rtchi.K2.dsp,Rdurlo.K2.dsp,Rtsvlo.K5.cnt,Rdurhi.K2.dsp,Rtrlo.K1.dsp,Rtohi.K3.dsp,s.sat,s.vfr]
+  858.22 (proxy 856.72) [Rtohi.K2.s.cnt,Rdurlo.K3.dsp,Rtohi.K1.dsp,Rtohi.K3.dsp]
+
+CHAMPION train-30 861.63 | evals 85 | terms: Rtchi.K2.dsp,Rdurhi.K2.dsp,Rtohi.K2.dsp,s.sat
+PERF evals 85 | wall 4448s | 52.3s/eval | batch-gpu 4444s | xcache on reused P 13 C 0 | tail-confirmed 5

@@ -1,0 +1,58 @@
+# ga rc201 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 680 blocks (4 per SM x 170 SMs) of 128 threads
+  batch 13 genomes @16 seeds | 124.5s | 9.58s/eval
+  batch 13 genomes @16 seeds | 114.7s | 8.82s/eval
+  batch 5 genomes @16 seeds | 37.5s | 7.51s/eval
+gen 0 | best 1601.51 [s.vfr] | mean 1598.89 | unique 13 | evals 31
+  batch 8 genomes @16 seeds | 76.1s | 9.51s/eval
+gen 1 | best 1602.95 [Rslhi.K2.prz,Rslhi.K2.s.prz,s.nfe] | mean 1599.20 | unique 13 | evals 39
+  batch 5 genomes @16 seeds | 46.8s | 9.36s/eval
+gen 2 | best 1602.95 [Rslhi.K2.prz,Rslhi.K2.s.prz,s.nfe] | mean 1599.53 | unique 11 | evals 44
+  batch 4 genomes @16 seeds | 37.2s | 9.30s/eval
+gen 3 | best 1602.95 [Rslhi.K2.prz,Rslhi.K2.s.prz,s.nfe] | mean 1599.97 | unique 9 | evals 48
+  batch 6 genomes @16 seeds | 59.8s | 9.96s/eval
+gen 4 | best 1602.95 [Rslhi.K2.prz,Rslhi.K2.s.prz,s.nfe] | mean 1599.97 | unique 9 | evals 54
+  batch 4 genomes @16 seeds | 40.6s | 10.16s/eval
+gen 5 | best 1602.95 [Rslhi.K2.prz,Rslhi.K2.s.prz,s.nfe] | mean 1600.45 | unique 7 | evals 58
+  batch 4 genomes @16 seeds | 37.6s | 9.39s/eval
+gen 6 | best 1602.95 [Rslhi.K2.prz,Rslhi.K2.s.prz,s.nfe] | mean 1600.92 | unique 5 | evals 62
+  batch 2 genomes @16 seeds | 24.1s | 12.07s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 65.0s | 10.84s/eval
+gen 7 | best 1604.88 [Rdurhi.K3.paw,Rslhi.K2.prz,Rslhi.K2.s.prz] | mean 1600.92 | unique 9 | evals 70
+  batch 10 genomes @16 seeds | 99.3s | 9.93s/eval
+gen 8 | best 1604.88 [Rdurhi.K3.paw,Rslhi.K2.prz,Rslhi.K2.s.prz] | mean 1601.23 | unique 9 | evals 80
+  batch 7 genomes @16 seeds | 68.2s | 9.74s/eval
+gen 9 | best 1604.88 [Rdurhi.K3.paw,Rslhi.K2.prz,Rslhi.K2.s.prz] | mean 1601.23 | unique 9 | evals 87
+  batch 4 genomes @16 seeds | 36.0s | 8.99s/eval
+gen 10 | best 1604.88 [Rdurhi.K3.paw,Rslhi.K2.prz,Rslhi.K2.s.prz] | mean 1601.78 | unique 8 | evals 91
+  batch 6 genomes @16 seeds | 55.8s | 9.30s/eval
+gen 11 | best 1604.88 [Rdurhi.K3.paw,Rslhi.K2.prz,Rslhi.K2.s.prz] | mean 1602.02 | unique 9 | evals 97
+  batch 6 genomes @16 seeds | 59.1s | 9.85s/eval
+gen 12 | best 1604.88 [Rdurhi.K3.paw,Rslhi.K2.prz,Rslhi.K2.s.prz] | mean 1602.65 | unique 7 | evals 103
+  batch 5 genomes @16 seeds | 48.4s | 9.68s/eval
+gen 13 | best 1604.88 [Rdurhi.K3.paw,Rslhi.K2.prz,Rslhi.K2.s.prz] | mean 1602.70 | unique 7 | evals 108
+  batch 6 genomes @16 seeds | 61.8s | 10.30s/eval
+gen 14 | best 1604.88 [Rdurhi.K3.paw,Rslhi.K2.prz,Rslhi.K2.s.prz] | mean 1602.92 | unique 7 | evals 114
+  batch 3 genomes @16 seeds | 28.5s | 9.50s/eval
+gen 15 | best 1604.88 [Rdurhi.K3.paw,Rslhi.K2.prz,Rslhi.K2.s.prz] | mean 1603.33 | unique 6 | evals 117
+  batch 2 genomes @16 seeds | 20.5s | 10.26s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 58.8s | 9.80s/eval
+gen 16 | best 1604.88 [Rdurhi.K3.paw,Rslhi.K2.prz,Rslhi.K2.s.prz] | mean 1602.62 | unique 7 | evals 125
+  batch 7 genomes @16 seeds | 69.1s | 9.86s/eval
+stop: stagnant 10 gens
+gen end | best 1604.88 [Rdurhi.K3.paw,Rslhi.K2.prz,Rslhi.K2.s.prz] | mean 1602.93 | evals 132
+
+confirming top-6 at 30 seeds:
+  batch 5 genomes @14 seeds | 44.4s | 8.88s/eval
+  1598.93 (proxy 1604.88) [Rdurhi.K3.paw,Rslhi.K2.prz,Rslhi.K2.s.prz]
+  1600.00 (proxy 1604.06) [Rslhi.K2.s.slk,Rslhi.K2.prz,s.vfr]
+  1600.68 (proxy 1602.03) [Rdurhi.K3.paw,Rslhi.K2.prz,Rslhi.K2.s.prz,Rtalo.K2.paw,s.vfr]
+  1602.46 (proxy 1601.95) [Rtalo.K2.paw,Rslhi.K3.s.slk,s.vfr]
+  1596.65 (proxy 1601.75) [Rtahi.K5.slk,Rdurhi.K3.paw,Rslhi.K2.prz,Rslhi.K2.s.prz]
+  1600.43 (proxy 1601.51) [s.vfr]
+
+CHAMPION train-30 1602.46 | evals 138 | terms: Rtalo.K2.paw,Rslhi.K3.s.slk,s.vfr
+PERF evals 138 | wall 1325s | 9.6s/eval | batch-gpu 1314s | xcache on reused P 0 C 1 | tail-confirmed 5
+WARP_KERNEL seconds 516.563 launches 1219 items 116326784 simulated 103577404 levels 115953 states 1754110804 | A 4.866 B 259.667 C 250.789 D 1.224 | scans over 0.542 of the unvisited

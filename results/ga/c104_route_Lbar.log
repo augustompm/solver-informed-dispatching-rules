@@ -1,0 +1,48 @@
+# ga c104 | universe 21 | seeds neutral (22) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 680 blocks (4 per SM x 170 SMs) of 128 threads
+  batch 13 genomes @16 seeds | 89.1s | 6.86s/eval
+  batch 9 genomes @16 seeds | 56.0s | 6.22s/eval
+gen 0 | best 953.86 [(base)] | mean 950.27 | unique 13 | evals 22
+  batch 4 genomes @16 seeds | 28.3s | 7.08s/eval
+gen 1 | best 953.86 [(base)] | mean 951.42 | unique 9 | evals 26
+  batch 4 genomes @16 seeds | 29.4s | 7.36s/eval
+gen 2 | best 953.86 [(base)] | mean 951.77 | unique 7 | evals 30
+  batch 1 genomes @16 seeds | 6.8s | 6.80s/eval
+gen 3 | best 953.86 [(base)] | mean 952.31 | unique 6 | evals 31
+  batch 2 genomes @16 seeds | 19.9s | 9.94s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 15.9s | 7.97s/eval
+gen 4 | best 953.86 [(base)] | mean 951.52 | unique 8 | evals 35
+  batch 1 genomes @16 seeds | 7.4s | 7.38s/eval
+gen 5 | best 953.86 [(base)] | mean 952.71 | unique 5 | evals 36
+  batch 2 genomes @16 seeds | 26.0s | 13.00s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 30.3s | 7.57s/eval
+gen 6 | best 953.86 [(base)] | mean 952.75 | unique 5 | evals 42
+  batch 2 genomes @16 seeds | 19.5s | 9.76s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 15.7s | 7.83s/eval
+gen 7 | best 953.86 [(base)] | mean 952.63 | unique 5 | evals 46
+  batch 2 genomes @16 seeds | 15.5s | 7.73s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 18.4s | 9.19s/eval
+gen 8 | best 953.86 [(base)] | mean 952.63 | unique 4 | evals 50
+  batch 2 genomes @16 seeds | 22.2s | 11.09s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 27.1s | 9.03s/eval
+gen 9 | best 953.86 [(base)] | mean 952.96 | unique 3 | evals 55
+  batch 2 genomes @16 seeds | 18.8s | 9.38s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 22.7s | 7.56s/eval
+stop: stagnant 10 gens
+gen end | best 953.86 [(base)] | mean 953.41 | evals 60
+
+confirming top-3 at 30 seeds:
+  batch 3 genomes @14 seeds | 26.0s | 8.65s/eval
+  951.52 (proxy 953.86) [(base)]
+  951.12 (proxy 953.20) [Rscorehi.K2.s.prz,Rscorehi.K5.prz,Rtalo.K3.feas,Rtalo.K3.s.feas,Rtsvhi.K2.tim,Rtchi.K3.slk,Rtchi.K1.slk,s.vfr,s.nfe]
+  947.73 (proxy 948.70) [Rscorehi.K2.prz,Rscorehi.K3.prz,Rscorehi.K2.s.prz,Rtx.K5.prz,Rtalo.K3.s.feas,Rtahi.K3.prz,Rtsvhi.K1.tim,Rtchi.K2.slk,Rtchi.K1.slk]
+
+CHAMPION train-30 951.52 | evals 63 | terms: (base)
+PERF evals 63 | wall 498s | 7.9s/eval | batch-gpu 495s | xcache on reused P 0 C 0 | tail-confirmed 3
+WARP_KERNEL seconds 178.099 launches 1007 items 53418624 simulated 45547447 levels 42988 states 315084245 | A 1.073 B 99.341 C 77.357 D 0.309 | scans over 0.744 of the unvisited

@@ -1,0 +1,1 @@
+pr14 set_L train30 route_L 1202.34 route_Lbar 1200.31 set_L 1219.86 set_Lbar 1199.09 terms Rscorelo.K3.cnt,Rscorelo.K5.s.cnt,Rtalo.K5.s.prz,Rtclo.K5.s.cnt,Rtfvlo.K5.prz,Rtalo.K2.prz,Rtfvlo.K1.prz,s.vfr,s.nfe

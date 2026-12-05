@@ -1,0 +1,16 @@
+Rscorelo.K3.tim
+Rtohi.K1.s.tim
+Rtohi.K1.tim
+Rtrlo.K2.tim
+Rtrlo.K3.s.tim
+Rtrlo.K5.s.tim
+Rtrlo.K1.tim
+Rtrlo.K1.s.tim
+Rtrlo.K2.s.tim
+Rtsvlo.K1.tim
+Rtrlo.K3.tim
+Rtx.K5.s.tim
+Rslhi.K5.s.tim
+s.sat
+s.vfr
+s.nfe

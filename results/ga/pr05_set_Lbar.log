@@ -1,0 +1,27 @@
+# ga pr05 | universe 24 | seeds neutral (25) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+gen 0 | best 1307.23 [Rsllo.K2.s.cnt] | mean 1303.07 | unique 13 | evals 25
+gen 1 | best 1312.24 [Rdurhi.K1.dsp,Rtrlo.K1.dsp] | mean 1304.98 | unique 11 | evals 34
+gen 2 | best 1312.24 [Rdurhi.K1.dsp,Rtrlo.K1.dsp] | mean 1305.48 | unique 9 | evals 40
+gen 3 | best 1312.24 [Rdurhi.K1.dsp,Rtrlo.K1.dsp] | mean 1305.87 | unique 9 | evals 44
+gen 4 | best 1312.24 [Rdurhi.K1.dsp,Rtrlo.K1.dsp] | mean 1307.83 | unique 5 | evals 49
+  reinject 2
+gen 5 | best 1312.24 [Rdurhi.K1.dsp,Rtrlo.K1.dsp] | mean 1305.94 | unique 7 | evals 56
+gen 6 | best 1312.24 [Rdurhi.K1.dsp,Rtrlo.K1.dsp] | mean 1306.17 | unique 7 | evals 59
+gen 7 | best 1312.24 [Rdurhi.K1.dsp,Rtrlo.K1.dsp] | mean 1307.02 | unique 7 | evals 66
+gen 8 | best 1312.24 [Rdurhi.K1.dsp,Rtrlo.K1.dsp] | mean 1307.75 | unique 7 | evals 73
+gen 9 | best 1312.24 [Rdurhi.K1.dsp,Rtrlo.K1.dsp] | mean 1307.98 | unique 7 | evals 78
+gen 10 | best 1312.24 [Rdurhi.K1.dsp,Rtrlo.K1.dsp] | mean 1309.10 | unique 6 | evals 83
+  reinject 2
+stop: stagnant 10 gens
+gen end | best 1312.24 [Rdurhi.K1.dsp,Rtrlo.K1.dsp] | mean 1308.98 | evals 92
+
+confirming top-6 at 30 seeds:
+  1305.27 (proxy 1312.24) [Rdurhi.K1.dsp,Rtrlo.K1.dsp]
+  1300.24 (proxy 1308.54) [Rtfvhi.K1.dsp,Rtsvhi.K3.dsp]
+  1298.63 (proxy 1308.20) [Rdurhi.K5.dsp,Rtsvhi.K1.dsp]
+  1301.64 (proxy 1307.23) [Rsllo.K2.s.cnt]
+  1294.85 (proxy 1304.84) [Rdurlo.K5.dsp,Rdurlo.K3.dsp]
+  1302.29 (proxy 1304.19) [Rtfvlo.K5.s.cnt,Rtfvhi.K2.dsp,Rtfvhi.K3.dsp,Rscorelo.K5.dsp,Rdurhi.K1.dsp,s.vfr]
+
+CHAMPION train-30 1305.27 | evals 98 | terms: Rdurhi.K1.dsp,Rtrlo.K1.dsp
+PERF evals 98 | wall 0s | 0.0s/eval | batch-gpu 0s | xcache on reused P 92 C 6 | tail-confirmed 0

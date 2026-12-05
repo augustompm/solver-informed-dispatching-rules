@@ -1,0 +1,79 @@
+# ga r104 | universe 28 | seeds neutral (29) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 255.2s | 19.63s/eval
+  batch 13 genomes @16 seeds | 254.7s | 19.59s/eval
+  batch 3 genomes @16 seeds | 45.6s | 15.18s/eval
+gen 0 | best 717.14 [Rtchi.K1.s.tim] | mean 713.01 | unique 13 | evals 29
+  batch 6 genomes @16 seeds | 200.4s | 33.40s/eval
+gen 1 | best 717.14 [Rtchi.K1.s.tim] | mean 713.32 | unique 12 | evals 35
+  batch 5 genomes @16 seeds | 156.3s | 31.27s/eval
+gen 2 | best 717.14 [Rtchi.K1.s.tim] | mean 713.88 | unique 9 | evals 40
+  batch 5 genomes @16 seeds | 145.6s | 29.11s/eval
+gen 3 | best 717.14 [Rtchi.K1.s.tim] | mean 713.88 | unique 9 | evals 45
+  batch 2 genomes @16 seeds | 78.0s | 39.01s/eval
+gen 4 | best 717.14 [Rtchi.K1.s.tim] | mean 714.30 | unique 8 | evals 47
+  batch 5 genomes @16 seeds | 185.1s | 37.03s/eval
+gen 5 | best 717.14 [Rtchi.K1.s.tim] | mean 714.30 | unique 8 | evals 52
+  batch 4 genomes @16 seeds | 134.9s | 33.72s/eval
+gen 6 | best 717.14 [Rtchi.K1.s.tim] | mean 714.51 | unique 7 | evals 56
+  batch 5 genomes @16 seeds | 171.9s | 34.39s/eval
+gen 7 | best 717.14 [Rtchi.K1.s.tim] | mean 715.12 | unique 5 | evals 61
+  batch 2 genomes @16 seeds | 188.5s | 94.26s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 261.8s | 52.37s/eval
+gen 8 | best 717.14 [Rtchi.K1.s.tim] | mean 714.67 | unique 5 | evals 68
+  batch 2 genomes @16 seeds | 156.4s | 78.20s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 173.0s | 34.60s/eval
+gen 9 | best 718.19 [Rtchi.K1.tim,s.vfr] | mean 716.10 | unique 5 | evals 75
+  batch 2 genomes @16 seeds | 149.9s | 74.96s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 100.2s | 50.11s/eval
+gen 10 | best 718.19 [Rtchi.K1.tim,s.vfr] | mean 715.21 | unique 6 | evals 79
+  batch 2 genomes @16 seeds | 130.1s | 65.03s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 228.6s | 38.09s/eval
+gen 11 | best 718.19 [Rtchi.K1.tim,s.vfr] | mean 714.73 | unique 6 | evals 87
+  batch 2 genomes @16 seeds | 168.2s | 84.12s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 105.3s | 35.10s/eval
+gen 12 | best 718.19 [Rtchi.K1.tim,s.vfr] | mean 715.97 | unique 5 | evals 92
+  batch 2 genomes @16 seeds | 161.4s | 80.70s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 191.0s | 38.19s/eval
+gen 13 | best 718.19 [Rtchi.K1.tim,s.vfr] | mean 715.01 | unique 5 | evals 99
+  batch 2 genomes @16 seeds | 156.1s | 78.07s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 250.7s | 50.13s/eval
+gen 14 | best 718.19 [Rtchi.K1.tim,s.vfr] | mean 715.14 | unique 5 | evals 106
+  batch 2 genomes @16 seeds | 134.6s | 67.28s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 177.3s | 44.32s/eval
+gen 15 | best 718.19 [Rtchi.K1.tim,s.vfr] | mean 715.22 | unique 5 | evals 112
+  batch 2 genomes @16 seeds | 167.0s | 83.51s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 119.2s | 39.73s/eval
+gen 16 | best 718.19 [Rtchi.K1.tim,s.vfr] | mean 715.16 | unique 5 | evals 117
+  batch 2 genomes @16 seeds | 160.0s | 80.02s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 252.1s | 42.02s/eval
+gen 17 | best 718.19 [Rtchi.K1.tim,s.vfr] | mean 715.36 | unique 5 | evals 125
+  batch 2 genomes @16 seeds | 155.4s | 77.70s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 166.4s | 41.60s/eval
+gen 18 | best 718.19 [Rtchi.K1.tim,s.vfr] | mean 715.64 | unique 5 | evals 131
+  batch 2 genomes @16 seeds | 139.5s | 69.76s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 189.5s | 47.37s/eval
+stop: stagnant 10 gens
+gen end | best 718.19 [Rtchi.K1.tim,s.vfr] | mean 715.81 | evals 137
+
+confirming top-5 at 30 seeds:
+  batch 5 genomes @30 seeds | 333.3s | 66.66s/eval
+  714.41 (proxy 718.19) [Rtchi.K1.tim,s.vfr]
+  712.73 (proxy 717.14) [Rtchi.K1.s.tim]
+  710.09 (proxy 712.70) [Rslhi.K1.s.slk]
+  712.24 (proxy 711.42) [Rtolo.K2.tim,Rtchi.K2.slk,Rslhi.K2.s.slk,Rtchi.K5.s.tim,s.vfr,s.nfe]
+  708.15 (proxy 707.93) [Rtchi.K1.tim,Rslhi.K1.slk,Rtchi.K1.s.slk,Rtsvlo.K3.slk,s.vfr,s.nfe]
+
+CHAMPION train-30 714.41 | evals 142 | terms: Rtchi.K1.tim,s.vfr
+PERF evals 142 | wall 6052s | 42.6s/eval | batch-gpu 6043s

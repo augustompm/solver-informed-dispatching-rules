@@ -1,0 +1,1 @@
+{"inst": "r101", "solver": "pyvrp", "seed": 3, "iterations": 100000, "m": 3, "feasible": true, "routes": [[58, 4, 82, 15, 84, 25, 12, 88, 57], [71, 11, 75, 78, 2, 67, 23, 76], [38, 22, 66, 55, 3, 92]], "n_served": 23, "prize_det": 476.0}

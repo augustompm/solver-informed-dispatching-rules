@@ -1,0 +1,36 @@
+# ga pr12 | universe 25 | seeds neutral (26) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 596.7s | 45.90s/eval
+  batch 13 genomes @16 seeds | 519.9s | 39.99s/eval
+gen 0 | best 919.39 [Rdurhi.K3.dsp] | mean 916.10 | unique 13 | evals 26
+  batch 4 genomes @16 seeds | 328.1s | 82.01s/eval
+gen 1 | best 919.39 [Rdurhi.K3.dsp] | mean 916.52 | unique 11 | evals 30
+  batch 6 genomes @16 seeds | 485.1s | 80.85s/eval
+gen 2 | best 919.39 [Rdurhi.K3.dsp] | mean 916.88 | unique 10 | evals 36
+  batch 8 genomes @16 seeds | 537.8s | 67.23s/eval
+gen 3 | best 919.39 [Rdurhi.K3.dsp] | mean 917.11 | unique 9 | evals 44
+  batch 7 genomes @16 seeds | 567.2s | 81.03s/eval
+gen 4 | best 919.39 [Rdurhi.K3.dsp] | mean 917.47 | unique 8 | evals 51
+  batch 7 genomes @16 seeds | 601.1s | 85.87s/eval
+gen 5 | best 919.39 [Rdurhi.K3.dsp] | mean 917.47 | unique 8 | evals 58
+  batch 2 genomes @16 seeds | 333.1s | 166.57s/eval
+gen 6 | best 919.39 [Rdurhi.K3.dsp] | mean 918.00 | unique 8 | evals 60
+  batch 3 genomes @16 seeds | 325.2s | 108.39s/eval
+gen 7 | best 919.39 [Rdurhi.K3.dsp] | mean 918.08 | unique 8 | evals 63
+  batch 4 genomes @16 seeds | 233.2s | 58.30s/eval
+gen 8 | best 919.39 [Rdurhi.K3.dsp] | mean 918.34 | unique 7 | evals 67
+  batch 3 genomes @16 seeds | 389.6s | 129.88s/eval
+gen 9 | best 919.39 [Rdurhi.K3.dsp] | mean 918.47 | unique 7 | evals 70
+  batch 4 genomes @16 seeds | 344.3s | 86.07s/eval
+stop: stagnant 10 gens
+gen end | best 919.39 [Rdurhi.K3.dsp] | mean 918.90 | evals 74
+
+confirming top-5 at 30 seeds:
+  batch 5 genomes @14 seeds | 325.4s | 65.08s/eval
+  913.88 (proxy 919.39) [Rdurhi.K3.dsp]
+  916.27 (proxy 918.35) [Rscorelo.K2.dsp]
+  911.09 (proxy 917.71) [Rtrhi.K1.dsp,Rdurlo.K3.dsp,Rtrlo.K2.dsp,Rdurhi.K2.dsp]
+  915.80 (proxy 917.58) [Rtrlo.K2.dsp]
+  914.46 (proxy 917.52) [Rscorelo.K1.dsp]
+
+CHAMPION train-30 916.27 | evals 79 | terms: Rscorelo.K2.dsp
+PERF evals 79 | wall 5592s | 70.8s/eval | batch-gpu 5587s | xcache on reused P 0 C 0 | tail-confirmed 5

@@ -1,0 +1,66 @@
+# ga r105 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 701.0s | 53.93s/eval
+  batch 13 genomes @16 seeds | 723.9s | 55.69s/eval
+  batch 5 genomes @16 seeds | 208.4s | 41.69s/eval
+gen 0 | best 566.60 [Rscorehi.K5.prz] | mean 560.47 | unique 13 | evals 31
+  batch 4 genomes @16 seeds | 395.3s | 98.81s/eval
+gen 1 | best 568.04 [Rscorehi.K5.prz,Rtsvlo.K3.s.prz,Rtahi.K1.prz] | mean 561.75 | unique 13 | evals 35
+  batch 7 genomes @16 seeds | 651.1s | 93.01s/eval
+gen 2 | best 568.04 [Rscorehi.K5.prz,Rtsvlo.K3.s.prz,Rtahi.K1.prz] | mean 563.88 | unique 12 | evals 42
+  batch 7 genomes @16 seeds | 887.2s | 126.74s/eval
+gen 3 | best 569.81 [Rscorehi.K5.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz,Rtahi.K1.prz] | mean 564.85 | unique 12 | evals 49
+  batch 7 genomes @16 seeds | 829.0s | 118.43s/eval
+gen 4 | best 569.81 [Rscorehi.K5.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz,Rtahi.K1.prz] | mean 565.86 | unique 12 | evals 56
+  batch 7 genomes @16 seeds | 670.7s | 95.81s/eval
+gen 5 | best 570.93 [Rtrhi.K1.s.prz,Rtahi.K3.prz,Rscorehi.K3.prz] | mean 566.86 | unique 11 | evals 63
+  batch 7 genomes @16 seeds | 1040.1s | 148.58s/eval
+gen 6 | best 570.93 [Rtrhi.K1.s.prz,Rtahi.K3.prz,Rscorehi.K3.prz] | mean 568.29 | unique 9 | evals 70
+  batch 10 genomes @16 seeds | 1416.3s | 141.63s/eval
+gen 7 | best 572.54 [Rtrhi.K1.s.prz,Rtsvlo.K1.s.prz,Rtahi.K3.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz,Rtahi.K1.prz,s.sat,s.vfr,s.nfe] | mean 569.55 | unique 11 | evals 80
+  batch 10 genomes @16 seeds | 1433.4s | 143.34s/eval
+gen 8 | best 572.54 [Rtrhi.K1.s.prz,Rtsvlo.K1.s.prz,Rtahi.K3.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz,Rtahi.K1.prz,s.sat,s.vfr,s.nfe] | mean 569.74 | unique 12 | evals 90
+  batch 11 genomes @16 seeds | 1528.1s | 138.92s/eval
+gen 9 | best 572.54 [Rtrhi.K1.s.prz,Rtsvlo.K1.s.prz,Rtahi.K3.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz,Rtahi.K1.prz,s.sat,s.vfr,s.nfe] | mean 569.85 | unique 11 | evals 101
+  batch 9 genomes @16 seeds | 1335.2s | 148.36s/eval
+gen 10 | best 572.54 [Rtrhi.K1.s.prz,Rtsvlo.K1.s.prz,Rtahi.K3.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz,Rtahi.K1.prz,s.sat,s.vfr,s.nfe] | mean 569.86 | unique 12 | evals 110
+  batch 7 genomes @16 seeds | 968.4s | 138.34s/eval
+gen 11 | best 572.54 [Rtrhi.K1.s.prz,Rtsvlo.K1.s.prz,Rtahi.K3.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz,Rtahi.K1.prz,s.sat,s.vfr,s.nfe] | mean 570.56 | unique 9 | evals 117
+  batch 8 genomes @16 seeds | 1265.7s | 158.21s/eval
+gen 12 | best 572.54 [Rtrhi.K1.s.prz,Rtsvlo.K1.s.prz,Rtahi.K3.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz,Rtahi.K1.prz,s.sat,s.vfr,s.nfe] | mean 570.56 | unique 9 | evals 125
+  batch 7 genomes @16 seeds | 31204.4s | 4457.77s/eval
+gen 13 | best 572.54 [Rtrhi.K1.s.prz,Rtsvlo.K1.s.prz,Rtahi.K3.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz,Rtahi.K1.prz,s.sat,s.vfr,s.nfe] | mean 570.81 | unique 8 | evals 132
+  batch 8 genomes @16 seeds | 984.4s | 123.05s/eval
+gen 14 | best 574.02 [Rtrhi.K1.s.prz,Rtsvhi.K2.s.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtalo.K3.prz,Rtsvlo.K3.s.prz] | mean 571.20 | unique 8 | evals 140
+  batch 8 genomes @16 seeds | 1212.4s | 151.55s/eval
+gen 15 | best 574.02 [Rtrhi.K1.s.prz,Rtsvhi.K2.s.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtalo.K3.prz,Rtsvlo.K3.s.prz] | mean 571.22 | unique 9 | evals 148
+  batch 8 genomes @16 seeds | 1152.4s | 144.06s/eval
+gen 16 | best 574.02 [Rtrhi.K1.s.prz,Rtsvhi.K2.s.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtalo.K3.prz,Rtsvlo.K3.s.prz] | mean 571.30 | unique 9 | evals 156
+  batch 9 genomes @16 seeds | 1339.0s | 148.78s/eval
+gen 17 | best 574.02 [Rtrhi.K1.s.prz,Rtsvhi.K2.s.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtalo.K3.prz,Rtsvlo.K3.s.prz] | mean 571.30 | unique 9 | evals 165
+  batch 9 genomes @16 seeds | 1233.0s | 137.00s/eval
+gen 18 | best 574.02 [Rtrhi.K1.s.prz,Rtsvhi.K2.s.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtalo.K3.prz,Rtsvlo.K3.s.prz] | mean 571.30 | unique 9 | evals 174
+  batch 10 genomes @16 seeds | 1485.1s | 148.51s/eval
+gen 19 | best 574.02 [Rtrhi.K1.s.prz,Rtsvhi.K2.s.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtalo.K3.prz,Rtsvlo.K3.s.prz] | mean 571.40 | unique 9 | evals 184
+  batch 9 genomes @16 seeds | 1386.7s | 154.08s/eval
+gen 20 | best 574.02 [Rtrhi.K1.s.prz,Rtsvhi.K2.s.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtalo.K3.prz,Rtsvlo.K3.s.prz] | mean 571.45 | unique 9 | evals 193
+  batch 10 genomes @16 seeds | 1530.6s | 153.06s/eval
+gen 21 | best 574.02 [Rtrhi.K1.s.prz,Rtsvhi.K2.s.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtalo.K3.prz,Rtsvlo.K3.s.prz] | mean 571.48 | unique 9 | evals 203
+  batch 7 genomes @16 seeds | 1037.8s | 148.26s/eval
+gen 22 | best 574.02 [Rtrhi.K1.s.prz,Rtsvhi.K2.s.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtalo.K3.prz,Rtsvlo.K3.s.prz] | mean 571.69 | unique 9 | evals 210
+  batch 9 genomes @16 seeds | 1353.7s | 150.41s/eval
+gen 23 | best 574.02 [Rtrhi.K1.s.prz,Rtsvhi.K2.s.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtalo.K3.prz,Rtsvlo.K3.s.prz] | mean 571.69 | unique 9 | evals 219
+  batch 9 genomes @16 seeds | 1406.1s | 156.23s/eval
+stop: stagnant 10 gens
+gen end | best 574.02 [Rtrhi.K1.s.prz,Rtsvhi.K2.s.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtalo.K3.prz,Rtsvlo.K3.s.prz] | mean 572.09 | evals 228
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @30 seeds | 1503.3s | 250.54s/eval
+  569.28 (proxy 574.02) [Rtrhi.K1.s.prz,Rtsvhi.K2.s.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtalo.K3.prz,Rtsvlo.K3.s.prz]
+  574.01 (proxy 573.38) [Rscorehi.K5.prz,Rscorehi.K1.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz]
+  569.19 (proxy 572.54) [Rtrhi.K1.s.prz,Rtsvlo.K1.s.prz,Rtahi.K3.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz,Rtahi.K1.prz,s.sat,s.vfr,s.nfe]
+  571.55 (proxy 571.48) [Rtrhi.K1.s.prz,Rscorehi.K3.prz,Rscorehi.K5.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz,Rtahi.K1.prz,s.vfr]
+  567.53 (proxy 571.45) [Rtrhi.K1.s.prz,Rtsvlo.K1.s.prz,Rscorehi.K5.prz,Rtalo.K3.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz,s.nfe]
+  569.11 (proxy 571.12) [Rscorehi.K5.prz,Rtalo.K3.prz,Rtsvlo.K3.s.prz]
+
+CHAMPION train-30 574.01 | evals 234 | terms: Rscorehi.K5.prz,Rscorehi.K1.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz
+PERF evals 234 | wall 60900s | 260.3s/eval | batch-gpu 60883s

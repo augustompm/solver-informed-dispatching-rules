@@ -1,8 +1,5 @@
-// Mersenne Twister MT19937 (Matsumoto & Nishimura 1998) with array seeding,
-// 53-bit uniform doubles, bounded draws by rejection sampling, sampling of
-// distinct indices, Fisher-Yates shuffle and Box-Muller gaussians with the
-// spare value cached. Every stochastic draw of the engine flows through this
-// class; tools/verify_rng checks the stream against recorded fixtures.
+// Mersenne Twister with the seeding and the draws of Python's random module, so that the evolution repeats
+// the reference implementation draw for draw.
 #pragma once
 #include <bit>
 #include <cmath>
@@ -43,7 +40,6 @@ class Mt19937 {
     }
 
 public:
-    // Seed from a non-negative integer: key = 32-bit words, LSB first.
     explicit Mt19937(uint64_t seed) {
         std::vector<uint32_t> key;
         if (seed == 0) key.push_back(0);
@@ -74,31 +70,25 @@ public:
         return y;
     }
 
-    // 53-bit double in [0,1).
     double random() {
         uint32_t a = genrand() >> 5, b = genrand() >> 6;
         return (a * 67108864.0 + b) * (1.0 / 9007199254740992.0);
     }
 
-    // k in 1..32.
     uint32_t getrandbits(int k) { return genrand() >> (32 - k); }
 
-    // Uniform draw below n by rejection on the top bits.
     uint64_t randbelow(uint64_t n) {
         if (n == 0) return 0;
-        int k = std::bit_width(n);           // == n.bit_length()
+        int k = std::bit_width(n);
         uint64_t r = getrandbits(k);
         while (r >= n) r = getrandbits(k);
         return r;
     }
 
-    // Uniform index into a sequence of the given length.
     size_t choice_index(size_t len) { return (size_t)randbelow(len); }
 
-    // Uniform integer in [a, b].
     long long randint(long long a, long long b) { return a + (long long)randbelow((uint64_t)(b - a + 1)); }
 
-    // k distinct indices from [0, n): pool copy for small n, selection set otherwise.
     std::vector<size_t> sample(size_t n, size_t k) {
         std::vector<size_t> result(k);
         size_t setsize = 21;
@@ -123,15 +113,6 @@ public:
         return result;
     }
 
-    // Fisher-Yates shuffle, high index down.
-    template <class T> void shuffle(std::vector<T>& x) {
-        for (size_t i = x.size() - 1; i > 0; i--) {
-            size_t j = (size_t)randbelow(i + 1);
-            std::swap(x[i], x[j]);
-        }
-    }
-
-    // Gaussian by the Box-Muller trigonometric pair; the second value is cached.
     double gauss(double mu, double sigma) {
         double z;
         if (has_gauss) { z = gauss_next; has_gauss = false; }

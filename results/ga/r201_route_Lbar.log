@@ -1,0 +1,49 @@
+# ga r201 | universe 29 | seeds neutral (30) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 680 blocks (4 per SM x 170 SMs) of 128 threads
+  batch 13 genomes @16 seeds | 142.2s | 10.94s/eval
+  batch 13 genomes @16 seeds | 129.4s | 9.95s/eval
+  batch 4 genomes @16 seeds | 47.5s | 11.88s/eval
+gen 0 | best 1375.59 [Rdurhi.K5.s.tim] | mean 1370.79 | unique 13 | evals 30
+  batch 5 genomes @16 seeds | 44.1s | 8.82s/eval
+gen 1 | best 1375.59 [Rdurhi.K5.s.tim] | mean 1371.66 | unique 11 | evals 35
+  batch 6 genomes @16 seeds | 61.0s | 10.17s/eval
+gen 2 | best 1375.59 [Rdurhi.K5.s.tim] | mean 1372.23 | unique 9 | evals 41
+  batch 5 genomes @16 seeds | 57.5s | 11.49s/eval
+gen 3 | best 1375.59 [Rdurhi.K5.s.tim] | mean 1373.04 | unique 8 | evals 46
+  batch 3 genomes @16 seeds | 33.8s | 11.26s/eval
+gen 4 | best 1375.59 [Rdurhi.K5.s.tim] | mean 1373.19 | unique 7 | evals 49
+  batch 4 genomes @16 seeds | 40.0s | 9.99s/eval
+gen 5 | best 1375.59 [Rdurhi.K5.s.tim] | mean 1373.87 | unique 6 | evals 53
+  batch 2 genomes @16 seeds | 25.2s | 12.61s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 41.9s | 10.46s/eval
+gen 6 | best 1375.59 [Rdurhi.K5.s.tim] | mean 1372.82 | unique 5 | evals 59
+  batch 2 genomes @16 seeds | 24.0s | 12.02s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 58.4s | 11.68s/eval
+gen 7 | best 1375.59 [Rdurhi.K5.s.tim] | mean 1372.72 | unique 5 | evals 66
+  batch 2 genomes @16 seeds | 23.0s | 11.51s/eval
+  reinject 2
+  batch 8 genomes @16 seeds | 86.9s | 10.86s/eval
+gen 8 | best 1375.59 [Rdurhi.K5.s.tim] | mean 1373.78 | unique 5 | evals 76
+  batch 2 genomes @16 seeds | 18.6s | 9.29s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 63.5s | 10.59s/eval
+gen 9 | best 1375.59 [Rdurhi.K5.s.tim] | mean 1373.19 | unique 5 | evals 84
+  batch 2 genomes @16 seeds | 29.5s | 14.75s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 39.5s | 13.15s/eval
+stop: stagnant 10 gens
+gen end | best 1375.59 [Rdurhi.K5.s.tim] | mean 1373.26 | evals 89
+
+confirming top-5 at 30 seeds:
+  batch 5 genomes @14 seeds | 60.5s | 12.10s/eval
+  1375.96 (proxy 1375.59) [Rdurhi.K5.s.tim]
+  1369.83 (proxy 1374.18) [Rtrhi.K2.s.feas]
+  1373.25 (proxy 1373.51) [Rtsvhi.K3.tim]
+  1367.18 (proxy 1364.26) [Rtrhi.K2.s.feas,Rtrlo.K2.s.tim,Rtrlo.K2.tim,Rtsvhi.K2.tim]
+  1363.39 (proxy 1361.53) [Rscorelo.K1.tim,Rdurhi.K5.tim,Rdurhi.K1.s.tim,Rtrlo.K3.s.tim,Rdurhi.K5.s.tim,Rtsvhi.K1.tim,Rtohi.K3.s.tim,Rscorelo.K5.tim]
+
+CHAMPION train-30 1375.96 | evals 94 | terms: Rdurhi.K5.s.tim
+PERF evals 94 | wall 1033s | 11.0s/eval | batch-gpu 1026s | xcache on reused P 0 C 0 | tail-confirmed 5
+WARP_KERNEL seconds 426.060 launches 1007 items 79648128 simulated 67653445 levels 100081 states 1318672024 | A 3.745 B 214.067 C 207.293 D 0.945 | scans over 0.542 of the unvisited

@@ -1,0 +1,43 @@
+# ga rc201 | universe 19 | seeds neutral (20) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 680 blocks (4 per SM x 170 SMs) of 128 threads
+  batch 13 genomes @16 seeds | 115.4s | 8.88s/eval
+  batch 7 genomes @16 seeds | 56.0s | 8.01s/eval
+gen 0 | best 1604.72 [R.K0.feas] | mean 1598.73 | unique 13 | evals 20
+  batch 5 genomes @16 seeds | 40.9s | 8.17s/eval
+gen 1 | best 1604.72 [R.K0.feas] | mean 1599.88 | unique 9 | evals 25
+  batch 7 genomes @16 seeds | 56.0s | 8.00s/eval
+gen 2 | best 1604.72 [R.K0.feas] | mean 1600.77 | unique 7 | evals 32
+  batch 6 genomes @16 seeds | 47.7s | 7.95s/eval
+gen 3 | best 1604.72 [R.K0.feas] | mean 1602.15 | unique 9 | evals 38
+  batch 4 genomes @16 seeds | 34.1s | 8.54s/eval
+gen 4 | best 1604.72 [R.K0.feas] | mean 1602.43 | unique 8 | evals 42
+  batch 3 genomes @16 seeds | 21.1s | 7.04s/eval
+gen 5 | best 1604.72 [R.K0.feas] | mean 1602.43 | unique 8 | evals 45
+  batch 4 genomes @16 seeds | 34.7s | 8.68s/eval
+gen 6 | best 1604.72 [R.K0.feas] | mean 1602.68 | unique 8 | evals 49
+  batch 4 genomes @16 seeds | 29.7s | 7.42s/eval
+gen 7 | best 1604.72 [R.K0.feas] | mean 1603.40 | unique 7 | evals 53
+  batch 4 genomes @16 seeds | 30.5s | 7.63s/eval
+gen 8 | best 1604.72 [R.K0.feas] | mean 1603.80 | unique 6 | evals 57
+  batch 2 genomes @16 seeds | 20.4s | 10.19s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 24.5s | 8.16s/eval
+gen 9 | best 1604.72 [R.K0.feas] | mean 1603.09 | unique 6 | evals 62
+  batch 2 genomes @16 seeds | 16.1s | 8.05s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 37.3s | 7.46s/eval
+stop: stagnant 10 gens
+gen end | best 1604.72 [R.K0.feas] | mean 1603.01 | evals 69
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @14 seeds | 43.1s | 7.18s/eval
+  1598.93 (proxy 1604.72) [R.K0.feas]
+  1600.05 (proxy 1604.65) [Rtohi.K1.tim,s.nfe]
+  1602.65 (proxy 1603.69) [Rtsvhi.K1.tim,R.K0.feas,s.nfe]
+  1601.24 (proxy 1602.28) [Rtohi.K1.s.tim,Rslhi.K2.tim,s.sat,s.vfr,s.nfe]
+  1600.43 (proxy 1601.51) [s.vfr]
+  1593.49 (proxy 1589.26) [Rtsvhi.K1.s.tim,Rtohi.K1.tim,Rtsvlo.K1.s.feas,R.K0.s.feas,Rdurhi.K3.s.tim]
+
+CHAMPION train-30 1602.65 | evals 75 | terms: Rtsvhi.K1.tim,R.K0.feas,s.nfe
+PERF evals 75 | wall 613s | 8.2s/eval | batch-gpu 607s | xcache on reused P 0 C 0 | tail-confirmed 6
+WARP_KERNEL seconds 216.699 launches 795 items 63334656 simulated 53590319 levels 75697 states 863002060 | A 2.392 B 85.464 C 128.174 D 0.660 | scans over 0.542 of the unvisited

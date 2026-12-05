@@ -1,0 +1,9 @@
+Rscorehi.K1.dsp
+Rdurlo.K1.dsp
+Rdurlo.K2.dsp
+Rtolo.K1.dsp
+Rdurlo.K3.dsp
+Rdurhi.K1.dsp
+s.sat
+s.vfr
+s.nfe

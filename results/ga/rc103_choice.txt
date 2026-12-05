@@ -1,0 +1,1 @@
+rc103 route_L train30 route_L 688.36 route_Lbar 674.41 set_L 683.84 set_Lbar 670.81 terms Rtsvlo.K5.s.prz,Rscorelo.K2.s.tim,Rtx.K3.maw,Rtx.K5.paw,Rtx.K2.prz,Rtalo.K2.s.slk,Rtahi.K1.tim,Rtx.K2.tim,Rtx.K3.slk,Rtalo.K3.s.slk

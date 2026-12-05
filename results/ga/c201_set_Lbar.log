@@ -1,0 +1,30 @@
+# ga c201 | universe 3 | seeds neutral (4) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+gen 0 | best 1782.02 [s.vfr,s.nfe] | mean 1779.47 | unique 7 | evals 7
+gen 1 | best 1782.02 [s.vfr,s.nfe] | mean 1780.60 | unique 6 | evals 8
+  reinject 2
+gen 2 | best 1782.02 [s.vfr,s.nfe] | mean 1781.27 | unique 4 | evals 8
+  reinject 2
+gen 3 | best 1782.02 [s.vfr,s.nfe] | mean 1781.72 | unique 4 | evals 8
+  reinject 2
+gen 4 | best 1782.02 [s.vfr,s.nfe] | mean 1781.72 | unique 4 | evals 8
+  reinject 2
+gen 5 | best 1782.02 [s.vfr,s.nfe] | mean 1781.53 | unique 4 | evals 8
+  reinject 2
+gen 6 | best 1782.02 [s.vfr,s.nfe] | mean 1781.66 | unique 3 | evals 8
+  reinject 2
+gen 7 | best 1782.02 [s.vfr,s.nfe] | mean 1781.72 | unique 4 | evals 8
+  reinject 2
+gen 8 | best 1782.02 [s.vfr,s.nfe] | mean 1781.75 | unique 3 | evals 8
+  reinject 2
+gen 9 | best 1782.02 [s.vfr,s.nfe] | mean 1781.53 | unique 4 | evals 8
+  reinject 2
+stop: stagnant 10 gens
+gen end | best 1782.02 [s.vfr,s.nfe] | mean 1781.68 | evals 8
+
+confirming top-3 at 30 seeds:
+  1781.46 (proxy 1782.02) [s.vfr,s.nfe]
+  1779.31 (proxy 1780.66) [s.sat,s.nfe]
+  1770.24 (proxy 1778.91) [s.sat]
+
+CHAMPION train-30 1781.46 | evals 11 | terms: s.vfr,s.nfe
+PERF evals 11 | wall 0s | 0.0s/eval | batch-gpu 0s | xcache on reused P 8 C 3 | tail-confirmed 0

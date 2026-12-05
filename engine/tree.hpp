@@ -1,7 +1,7 @@
-// GP expression tree: immutable nodes with shared subtrees, the binary
-// function set (Mei 2018 SIII.A), protected division, the rmod power operator,
-// size/depth and prefix (de)serialization.
+// Expression trees of the dispatching rules: the six operators, size and depth, and the prefix text used
+// in every file.
 #pragma once
+#include <algorithm>
 #include <cmath>
 #include <memory>
 #include <sstream>
@@ -17,13 +17,7 @@ struct Node {
     bool is_terminal() const { return children.empty(); }
 };
 
-inline NodeP mk_node(std::string label) {
-    auto n = std::make_shared<Node>();
-    n->label = std::move(label);
-    return n;
-}
-
-inline NodeP mk_node(std::string label, std::vector<NodeP> children) {
+inline NodeP node(std::string label, std::vector<NodeP> children = {}) {
     auto n = std::make_shared<Node>();
     n->label = std::move(label);
     n->children = std::move(children);
@@ -31,22 +25,12 @@ inline NodeP mk_node(std::string label, std::vector<NodeP> children) {
 }
 
 inline const std::vector<std::string> FUNCTIONS = {"+", "-", "*", "/", "min", "max"};
-inline const std::vector<std::string> FUNCS_RMOD = {"+", "-", "*", "/", "min", "max", "rmod"};
 
-// Mei §III.A: '/' returns 1 if divided by (near-)zero.
 inline double protected_div(double a, double b) {
     return std::fabs(b) < 1e-10 ? 1.0 : a / b;
 }
 
-// RMOD(base=a, regime=b) = max(a,0) ^ (1 + clip(b,0,1)) — opcode 6 of the engine.
-inline double rmod_fn(double a, double b) {
-    double base = a > 0.0 ? a : 0.0;
-    double e = b < 0.0 ? 0.0 : (b > 1.0 ? 1.0 : b);
-    return std::pow(base, 1.0 + e);
-}
-
 inline int tree_size(const NodeP& n) {
-    if (n->is_terminal()) return 1;
     int s = 1;
     for (auto& c : n->children) s += tree_size(c);
     return s;
@@ -66,18 +50,14 @@ inline std::string to_prefix(const NodeP& n) {
     return out + ")";
 }
 
-inline NodeP parse_prefix_at(const std::vector<std::string>& toks, size_t& pos) {
-    const std::string& tok = toks[pos];
-    if (tok == "(") {
-        pos++;
-        std::string symbol = toks[pos++];
-        std::vector<NodeP> children;
-        while (toks[pos] != ")") children.push_back(parse_prefix_at(toks, pos));
-        pos++;
-        return mk_node(symbol, std::move(children));
-    }
+inline NodeP parse_at(const std::vector<std::string>& toks, size_t& pos) {
+    const std::string& tok = toks[pos++];
+    if (tok != "(") return node(tok);
+    std::string symbol = toks[pos++];
+    std::vector<NodeP> children;
+    while (toks[pos] != ")") children.push_back(parse_at(toks, pos));
     pos++;
-    return mk_node(tok);
+    return node(symbol, std::move(children));
 }
 
 inline NodeP parse_prefix(const std::string& s) {
@@ -92,5 +72,5 @@ inline NodeP parse_prefix(const std::string& s) {
     std::string w;
     while (ss >> w) toks.push_back(w);
     size_t pos = 0;
-    return parse_prefix_at(toks, pos);
+    return parse_at(toks, pos);
 }

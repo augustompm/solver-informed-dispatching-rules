@@ -1,0 +1,32 @@
+# ga c205 | universe 3 | seeds neutral (4) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 7 genomes @16 seeds | 2104.7s | 300.68s/eval
+gen 0 | best 1805.59 [s.nfe] | mean 1804.71 | unique 7 | evals 7
+  batch 1 genomes @16 seeds | 308.4s | 308.40s/eval
+gen 1 | best 1805.59 [s.nfe] | mean 1805.12 | unique 6 | evals 8
+  reinject 2
+gen 2 | best 1805.59 [s.nfe] | mean 1805.40 | unique 4 | evals 8
+  reinject 2
+gen 3 | best 1805.59 [s.nfe] | mean 1805.44 | unique 4 | evals 8
+  reinject 2
+gen 4 | best 1805.59 [s.nfe] | mean 1805.44 | unique 4 | evals 8
+  reinject 2
+gen 5 | best 1805.59 [s.nfe] | mean 1805.51 | unique 2 | evals 8
+  reinject 2
+gen 6 | best 1805.59 [s.nfe] | mean 1805.51 | unique 2 | evals 8
+  reinject 2
+gen 7 | best 1805.59 [s.nfe] | mean 1805.51 | unique 3 | evals 8
+  reinject 2
+gen 8 | best 1805.59 [s.nfe] | mean 1805.52 | unique 3 | evals 8
+  reinject 2
+gen 9 | best 1805.59 [s.nfe] | mean 1805.55 | unique 2 | evals 8
+  reinject 2
+stop: stagnant 10 gens
+gen end | best 1805.59 [s.nfe] | mean 1805.57 | evals 8
+
+confirming top-2 at 30 seeds:
+  batch 2 genomes @14 seeds | 726.2s | 363.11s/eval
+  1804.85 (proxy 1805.59) [s.nfe]
+  1803.30 (proxy 1805.33) [(base)]
+
+CHAMPION train-30 1804.85 | evals 10 | terms: s.nfe
+PERF evals 10 | wall 3140s | 314.0s/eval | batch-gpu 3139s | xcache on reused P 0 C 0 | tail-confirmed 2

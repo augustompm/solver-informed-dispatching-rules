@@ -1,0 +1,51 @@
+# ga rc203 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 680 blocks (4 per SM x 170 SMs) of 128 threads
+  batch 13 genomes @16 seeds | 211.8s | 16.30s/eval
+  batch 13 genomes @16 seeds | 228.8s | 17.60s/eval
+  batch 5 genomes @16 seeds | 75.4s | 15.09s/eval
+gen 0 | best 1717.86 [Rtolo.K3.feas] | mean 1715.92 | unique 13 | evals 31
+  batch 7 genomes @16 seeds | 112.7s | 16.10s/eval
+gen 1 | best 1717.86 [Rtolo.K3.feas] | mean 1715.99 | unique 12 | evals 38
+  batch 4 genomes @16 seeds | 54.9s | 13.72s/eval
+gen 2 | best 1717.86 [Rtolo.K3.feas] | mean 1716.63 | unique 9 | evals 42
+  batch 5 genomes @16 seeds | 80.8s | 16.16s/eval
+gen 3 | best 1717.86 [Rtolo.K3.feas] | mean 1716.96 | unique 8 | evals 47
+  batch 3 genomes @16 seeds | 48.8s | 16.26s/eval
+gen 4 | best 1717.86 [Rtolo.K3.feas] | mean 1717.15 | unique 6 | evals 50
+  batch 2 genomes @16 seeds | 51.3s | 25.63s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 52.2s | 26.11s/eval
+gen 5 | best 1717.86 [Rtolo.K3.feas] | mean 1716.98 | unique 6 | evals 54
+  batch 2 genomes @16 seeds | 53.6s | 26.81s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 107.0s | 17.83s/eval
+gen 6 | best 1717.86 [Rtolo.K3.feas] | mean 1716.97 | unique 6 | evals 62
+  batch 2 genomes @16 seeds | 49.6s | 24.81s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 94.4s | 15.74s/eval
+gen 7 | best 1717.86 [Rtolo.K3.feas] | mean 1716.87 | unique 5 | evals 70
+  batch 2 genomes @16 seeds | 47.5s | 23.75s/eval
+  reinject 2
+  batch 9 genomes @16 seeds | 151.7s | 16.85s/eval
+gen 8 | best 1717.86 [Rtolo.K3.feas] | mean 1717.18 | unique 5 | evals 81
+  batch 2 genomes @16 seeds | 46.9s | 23.46s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 101.6s | 16.93s/eval
+gen 9 | best 1717.86 [Rtolo.K3.feas] | mean 1716.96 | unique 5 | evals 89
+  batch 2 genomes @16 seeds | 45.8s | 22.88s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 67.7s | 16.92s/eval
+stop: stagnant 10 gens
+gen end | best 1717.86 [Rtolo.K3.feas] | mean 1716.35 | evals 95
+
+confirming top-5 at 30 seeds:
+  batch 5 genomes @14 seeds | 92.5s | 18.51s/eval
+  1715.93 (proxy 1717.86) [Rtolo.K3.feas]
+  1714.66 (proxy 1717.41) [Rtrhi.K1.feas]
+  1716.67 (proxy 1717.31) [Rtsvlo.K2.feas,s.vfr]
+  1714.43 (proxy 1713.28) [Rdurhi.K1.feas,Rtsvlo.K3.feas,Rtahi.K2.feas,s.vfr]
+  1705.12 (proxy 1705.77) [Rtrhi.K3.s.feas,Rtrhi.K3.feas,Rtsvlo.K2.s.feas,Rtahi.K1.feas,Rtolo.K1.feas,Rtrhi.K1.s.feas,Rtsvlo.K2.feas,Rtsvlo.K3.s.feas,Rtrhi.K5.feas,Rdurhi.K3.feas,Rtolo.K3.feas,s.sat,s.vfr]
+
+CHAMPION train-30 1716.67 | evals 100 | terms: Rtsvlo.K2.feas,s.vfr
+PERF evals 100 | wall 1785s | 17.9s/eval | batch-gpu 1775s | xcache on reused P 0 C 0 | tail-confirmed 5
+WARP_KERNEL seconds 931.436 launches 1060 items 84766080 simulated 76611008 levels 109173 states 1733499748 | A 5.011 B 564.367 C 360.850 D 1.194 | scans over 0.757 of the unvisited

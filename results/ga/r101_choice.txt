@@ -1,0 +1,1 @@
+r101 set_L train30 route_L 440.81 route_Lbar 440.81 set_L 452.14 set_Lbar 448.59 terms Rtsvlo.K2.s.slk,Rtsvlo.K3.s.prz,Rtx.K3.maw,Rtolo.K3.prz,Rtsvlo.K5.s.prz

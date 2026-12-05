@@ -1,0 +1,48 @@
+# ga c203 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 6629.5s | 509.96s/eval
+  batch 13 genomes @16 seeds | 6660.9s | 512.38s/eval
+  batch 5 genomes @16 seeds | 3743.7s | 748.74s/eval
+gen 0 | best 1790.27 [Rsllo.K2.s.slk] | mean 1788.12 | unique 13 | evals 31
+  batch 6 genomes @16 seeds | 5389.1s | 898.18s/eval
+gen 1 | best 1790.27 [Rsllo.K2.s.slk] | mean 1788.99 | unique 9 | evals 37
+  batch 6 genomes @16 seeds | 3982.9s | 663.82s/eval
+gen 2 | best 1790.27 [Rsllo.K2.s.slk] | mean 1789.11 | unique 9 | evals 43
+  batch 4 genomes @16 seeds | 3841.5s | 960.38s/eval
+gen 3 | best 1790.27 [Rsllo.K2.s.slk] | mean 1789.23 | unique 8 | evals 47
+  batch 3 genomes @16 seeds | 3619.8s | 1206.61s/eval
+gen 4 | best 1790.27 [Rsllo.K2.s.slk] | mean 1789.43 | unique 7 | evals 50
+  batch 2 genomes @16 seeds | 4034.1s | 2017.07s/eval
+gen 5 | best 1790.27 [Rsllo.K2.s.slk] | mean 1789.80 | unique 6 | evals 52
+  batch 2 genomes @16 seeds | 6622.2s | 3311.10s/eval
+  reinject 2
+  batch 7 genomes @16 seeds | 5574.0s | 796.29s/eval
+gen 6 | best 1790.27 [Rsllo.K2.s.slk] | mean 1789.29 | unique 5 | evals 61
+  batch 2 genomes @16 seeds | 5419.3s | 2709.66s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 5682.1s | 947.01s/eval
+gen 7 | best 1790.27 [Rsllo.K2.s.slk] | mean 1788.62 | unique 5 | evals 69
+  batch 2 genomes @16 seeds | 5130.8s | 2565.38s/eval
+  reinject 2
+  batch 8 genomes @16 seeds | 6512.4s | 814.05s/eval
+gen 8 | best 1790.27 [Rsllo.K2.s.slk] | mean 1789.25 | unique 5 | evals 79
+  batch 2 genomes @16 seeds | 5436.9s | 2718.44s/eval
+  reinject 2
+  batch 7 genomes @16 seeds | 6343.7s | 906.25s/eval
+gen 9 | best 1790.27 [Rsllo.K2.s.slk] | mean 1789.46 | unique 6 | evals 88
+  batch 2 genomes @16 seeds | 4840.5s | 2420.24s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 15455.6s | 3863.90s/eval
+stop: stagnant 10 gens
+gen end | best 1790.27 [Rsllo.K2.s.slk] | mean 1789.30 | evals 94
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @14 seeds | 8232.0s | 1372.01s/eval
+  1789.48 (proxy 1790.27) [Rsllo.K2.s.slk]
+  1788.90 (proxy 1790.12) [Rtrhi.K3.s.feas]
+  1788.15 (proxy 1789.93) [Rslhi.K3.tim,Rtrlo.K1.tim,s.vfr]
+  1789.05 (proxy 1789.88) [s.vfr]
+  1789.01 (proxy 1788.17) [Rtrhi.K3.s.feas,Rslhi.K3.tim,Rtclo.K5.s.slk]
+  1782.28 (proxy 1781.66) [Rtrhi.K5.s.feas,Rsllo.K2.s.slk,Rsllo.K3.s.slk,Rtrlo.K2.s.tim,Rtrlo.K2.tim,Rscorelo.K3.s.tim,Rslhi.K1.s.tim,Rslhi.K3.tim,Rscorelo.K2.s.tim,s.sat,s.vfr]
+
+CHAMPION train-30 1789.48 | evals 100 | terms: Rsllo.K2.s.slk
+PERF evals 100 | wall 113158s | 1131.6s/eval | batch-gpu 113151s | xcache on reused P 0 C 0 | tail-confirmed 6

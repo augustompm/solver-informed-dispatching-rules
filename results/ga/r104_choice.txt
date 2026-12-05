@@ -1,0 +1,1 @@
+r104 route_L train30 route_L 729.97 route_Lbar 714.41 set_L 725.64 set_Lbar 714.29 terms Rtx.K1.prz,Rtx.K5.s.prz,Rtx.K3.prz,Rtx.K3.s.prz,Rdurhi.K1.slk

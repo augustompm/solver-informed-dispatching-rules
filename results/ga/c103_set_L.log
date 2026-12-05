@@ -1,0 +1,40 @@
+# ga c103 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 229.8s | 17.68s/eval
+  batch 13 genomes @16 seeds | 241.2s | 18.56s/eval
+  batch 5 genomes @16 seeds | 73.1s | 14.62s/eval
+gen 0 | best 910.68 [Rslhi.K3.s.feas] | mean 908.55 | unique 13 | evals 31
+  batch 7 genomes @16 seeds | 231.1s | 33.01s/eval
+gen 1 | best 910.68 [Rslhi.K3.s.feas] | mean 908.91 | unique 10 | evals 38
+  batch 4 genomes @16 seeds | 92.7s | 23.17s/eval
+gen 2 | best 910.68 [Rslhi.K3.s.feas] | mean 908.92 | unique 10 | evals 42
+  batch 5 genomes @16 seeds | 144.1s | 28.81s/eval
+gen 3 | best 910.68 [Rslhi.K3.s.feas] | mean 909.07 | unique 10 | evals 47
+  batch 3 genomes @16 seeds | 88.4s | 29.46s/eval
+gen 4 | best 910.68 [Rslhi.K3.s.feas] | mean 909.33 | unique 9 | evals 50
+  batch 3 genomes @16 seeds | 124.3s | 41.43s/eval
+gen 5 | best 910.68 [Rslhi.K3.s.feas] | mean 909.56 | unique 8 | evals 53
+  batch 3 genomes @16 seeds | 102.5s | 34.17s/eval
+gen 6 | best 910.68 [Rslhi.K3.s.feas] | mean 909.57 | unique 7 | evals 56
+  batch 5 genomes @16 seeds | 164.3s | 32.85s/eval
+gen 7 | best 910.68 [Rslhi.K3.s.feas] | mean 909.66 | unique 6 | evals 61
+  batch 2 genomes @16 seeds | 229.4s | 114.69s/eval
+  reinject 2
+  batch 8 genomes @16 seeds | 350.7s | 43.84s/eval
+gen 8 | best 910.68 [Rslhi.K3.s.feas] | mean 909.52 | unique 7 | evals 71
+  batch 7 genomes @16 seeds | 356.1s | 50.88s/eval
+gen 9 | best 910.68 [Rslhi.K3.s.feas] | mean 909.55 | unique 7 | evals 78
+  batch 3 genomes @16 seeds | 150.5s | 50.15s/eval
+stop: stagnant 10 gens
+gen end | best 910.68 [Rslhi.K3.s.feas] | mean 909.57 | evals 81
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @30 seeds | 328.6s | 54.77s/eval
+  908.14 (proxy 910.68) [Rslhi.K3.s.feas]
+  906.85 (proxy 909.35) [Rtalo.K2.prz,Rslhi.K1.feas,Rtalo.K3.feas]
+  908.58 (proxy 908.98) [Rtchi.K2.prz,Rslhi.K3.s.feas]
+  907.86 (proxy 908.40) [Rtx.K5.cnt]
+  907.30 (proxy 907.88) [Rtalo.K1.prz]
+  906.19 (proxy 907.64) [Rtahi.K3.s.tim,Rtalo.K5.prz,Rtohi.K1.feas,Rtalo.K3.feas,Rtalo.K1.prz,Rtrhi.K1.feas,Rslhi.K3.s.feas,s.vfr]
+
+CHAMPION train-30 908.58 | evals 87 | terms: Rtchi.K2.prz,Rslhi.K3.s.feas
+PERF evals 87 | wall 2912s | 33.5s/eval | batch-gpu 2907s

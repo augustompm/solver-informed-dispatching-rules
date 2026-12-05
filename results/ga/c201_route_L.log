@@ -1,0 +1,35 @@
+# ga c201 | universe 3 | seeds neutral (4) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 144 blocks (4 per SM x 36 SMs) of 128 threads
+  batch 7 genomes @16 seeds | 311.3s | 44.47s/eval
+gen 0 | best 1782.02 [s.vfr,s.nfe] | mean 1779.47 | unique 7 | evals 7
+  batch 1 genomes @16 seeds | 26.4s | 26.43s/eval
+gen 1 | best 1782.02 [s.vfr,s.nfe] | mean 1780.60 | unique 6 | evals 8
+  reinject 2
+gen 2 | best 1782.02 [s.vfr,s.nfe] | mean 1781.27 | unique 4 | evals 8
+  reinject 2
+gen 3 | best 1782.02 [s.vfr,s.nfe] | mean 1781.72 | unique 4 | evals 8
+  reinject 2
+gen 4 | best 1782.02 [s.vfr,s.nfe] | mean 1781.72 | unique 4 | evals 8
+  reinject 2
+gen 5 | best 1782.02 [s.vfr,s.nfe] | mean 1781.53 | unique 4 | evals 8
+  reinject 2
+gen 6 | best 1782.02 [s.vfr,s.nfe] | mean 1781.66 | unique 3 | evals 8
+  reinject 2
+gen 7 | best 1782.02 [s.vfr,s.nfe] | mean 1781.72 | unique 4 | evals 8
+  reinject 2
+gen 8 | best 1782.02 [s.vfr,s.nfe] | mean 1781.75 | unique 3 | evals 8
+  reinject 2
+gen 9 | best 1782.02 [s.vfr,s.nfe] | mean 1781.53 | unique 4 | evals 8
+  reinject 2
+stop: stagnant 10 gens
+gen end | best 1782.02 [s.vfr,s.nfe] | mean 1781.68 | evals 8
+
+confirming top-3 at 30 seeds:
+  batch 3 genomes @14 seeds | 147.5s | 49.18s/eval
+  1781.46 (proxy 1782.02) [s.vfr,s.nfe]
+  1779.31 (proxy 1780.66) [s.sat,s.nfe]
+  1770.24 (proxy 1778.91) [s.sat]
+
+CHAMPION train-30 1781.46 | evals 11 | terms: s.vfr,s.nfe
+PERF evals 11 | wall 486s | 44.2s/eval | batch-gpu 485s | xcache on reused P 0 C 0 | tail-confirmed 3
+WARP_KERNEL seconds 216.117 launches 159 items 9063040 simulated 8559925 levels 16376 states 90812942 | A 1.349 B 18.142 C 196.145 D 0.472 | scans over 0.557 of the unvisited

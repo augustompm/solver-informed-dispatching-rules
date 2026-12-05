@@ -1,0 +1,1 @@
+c204 route_L train30 route_L 1801.19 route_Lbar 1799.64 set_L 1799.97 set_Lbar 1800.90 terms Rscorehi.K5.feas,Rtalo.K3.s.tim,Rslhi.K2.s.slk,s.nfe

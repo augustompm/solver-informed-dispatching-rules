@@ -1,0 +1,1 @@
+rc205 set_Lbar train30 route_L 1629.21 route_Lbar 1628.72 set_L 1628.23 set_Lbar 1631.15 terms Rtsvlo.K1.maw,s.nfe

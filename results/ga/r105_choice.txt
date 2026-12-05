@@ -1,0 +1,1 @@
+r105 set_L train30 route_L 559.08 route_Lbar 559.33 set_L 574.01 set_Lbar 566.94 terms Rscorehi.K5.prz,Rscorehi.K1.prz,Rtsvlo.K3.s.prz,Rtalo.K3.s.prz

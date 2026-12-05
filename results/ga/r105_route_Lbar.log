@@ -1,0 +1,40 @@
+# ga r105 | universe 5 | seeds neutral (6) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 12 genomes @16 seeds | 128.1s | 10.67s/eval
+gen 0 | best 560.50 [Rtahi.K3.tim,s.nfe] | mean 555.88 | unique 12 | evals 12
+  batch 4 genomes @16 seeds | 54.2s | 13.54s/eval
+gen 1 | best 563.89 [Rtahi.K3.tim,s.sat,s.vfr] | mean 558.18 | unique 10 | evals 16
+  batch 1 genomes @16 seeds | 18.0s | 18.04s/eval
+gen 2 | best 563.89 [Rtahi.K3.tim,s.sat,s.vfr] | mean 558.55 | unique 7 | evals 17
+  batch 1 genomes @16 seeds | 16.8s | 16.82s/eval
+gen 3 | best 563.89 [Rtahi.K3.tim,s.sat,s.vfr] | mean 559.81 | unique 6 | evals 18
+  reinject 2
+  batch 2 genomes @16 seeds | 24.1s | 12.03s/eval
+gen 4 | best 563.89 [Rtahi.K3.tim,s.sat,s.vfr] | mean 560.07 | unique 6 | evals 20
+  reinject 2
+gen 5 | best 563.89 [Rtahi.K3.tim,s.sat,s.vfr] | mean 560.99 | unique 5 | evals 20
+  batch 1 genomes @16 seeds | 19.1s | 19.05s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 23.9s | 11.94s/eval
+gen 6 | best 563.89 [Rtahi.K3.tim,s.sat,s.vfr] | mean 560.35 | unique 6 | evals 23
+  reinject 2
+gen 7 | best 563.89 [Rtahi.K3.tim,s.sat,s.vfr] | mean 560.98 | unique 5 | evals 23
+  reinject 2
+gen 8 | best 563.89 [Rtahi.K3.tim,s.sat,s.vfr] | mean 561.17 | unique 4 | evals 23
+  reinject 2
+gen 9 | best 563.89 [Rtahi.K3.tim,s.sat,s.vfr] | mean 561.11 | unique 5 | evals 23
+  reinject 2
+gen 10 | best 563.89 [Rtahi.K3.tim,s.sat,s.vfr] | mean 560.66 | unique 5 | evals 23
+  reinject 2
+  batch 1 genomes @16 seeds | 17.1s | 17.14s/eval
+stop: stagnant 10 gens
+gen end | best 563.89 [Rtahi.K3.tim,s.sat,s.vfr] | mean 561.80 | evals 24
+
+confirming top-4 at 30 seeds:
+  batch 4 genomes @30 seeds | 85.0s | 21.25s/eval
+  559.33 (proxy 563.89) [Rtahi.K3.tim,s.sat,s.vfr]
+  556.05 (proxy 560.50) [Rtahi.K3.tim,s.nfe]
+  557.84 (proxy 559.47) [Rtahi.K2.tim,s.sat]
+  557.12 (proxy 557.80) [Rtahi.K3.tim]
+
+CHAMPION train-30 559.33 | evals 28 | terms: Rtahi.K3.tim,s.sat,s.vfr
+PERF evals 28 | wall 388s | 13.9s/eval | batch-gpu 386s

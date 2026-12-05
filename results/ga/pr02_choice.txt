@@ -1,0 +1,1 @@
+pr02 set_L train30 route_L 859.79 route_Lbar 859.56 set_L 864.18 set_Lbar 861.63 terms Rtahi.K3.s.cnt,Rtfvlo.K3.s.prz,Rscorehi.K3.s.prz,Rtfvlo.K2.prz,Rtfvlo.K1.prz,Rtrlo.K1.s.prz,s.nfe

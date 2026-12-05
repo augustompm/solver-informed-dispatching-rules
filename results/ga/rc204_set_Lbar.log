@@ -1,0 +1,49 @@
+# ga rc204 | universe 22 | seeds neutral (23) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 680 blocks (4 per SM x 170 SMs) of 128 threads
+  batch 2 genomes @16 seeds | 56.6s | 28.28s/eval
+gen 0 | best 1723.97 [Rtohi.K2.tim] | mean 1723.92 | unique 13 | evals 23
+  batch 4 genomes @16 seeds | 112.1s | 28.02s/eval
+gen 1 | best 1723.97 [Rtohi.K2.tim] | mean 1723.93 | unique 10 | evals 28
+  batch 7 genomes @16 seeds | 169.7s | 24.24s/eval
+gen 2 | best 1723.97 [Rtohi.K2.tim] | mean 1723.94 | unique 8 | evals 36
+  batch 3 genomes @16 seeds | 69.7s | 23.24s/eval
+gen 3 | best 1723.97 [Rtohi.K2.tim] | mean 1723.95 | unique 7 | evals 39
+  batch 1 genomes @16 seeds | 23.2s | 23.16s/eval
+gen 4 | best 1723.97 [Rtohi.K2.tim] | mean 1723.96 | unique 4 | evals 40
+  batch 2 genomes @16 seeds | 60.1s | 30.05s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 121.8s | 30.45s/eval
+gen 5 | best 1723.97 [Rtohi.K2.tim] | mean 1723.93 | unique 5 | evals 47
+  batch 2 genomes @16 seeds | 52.4s | 26.18s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 131.5s | 26.31s/eval
+gen 6 | best 1723.97 [Rtohi.K2.tim] | mean 1723.95 | unique 5 | evals 54
+  batch 2 genomes @16 seeds | 62.9s | 31.47s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 70.6s | 23.53s/eval
+gen 7 | best 1723.97 [Rtohi.K2.tim] | mean 1723.95 | unique 5 | evals 61
+  batch 2 genomes @16 seeds | 65.3s | 32.66s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 138.4s | 27.68s/eval
+gen 8 | best 1723.97 [Rtohi.K2.tim] | mean 1723.93 | unique 5 | evals 69
+  batch 2 genomes @16 seeds | 56.7s | 28.35s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 105.8s | 26.45s/eval
+gen 9 | best 1723.97 [Rtohi.K2.tim] | mean 1723.94 | unique 5 | evals 76
+  batch 2 genomes @16 seeds | 61.9s | 30.96s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 134.8s | 33.69s/eval
+stop: stagnant 10 gens
+gen end | best 1723.97 [Rtohi.K2.tim] | mean 1723.96 | evals 83
+
+confirming top-5 at 30 seeds:
+  batch 4 genomes @14 seeds | 103.1s | 25.78s/eval
+  1723.85 (proxy 1723.97) [Rtohi.K2.tim]
+  1723.80 (proxy 1723.95) [Rtohi.K3.s.feas]
+  1723.84 (proxy 1723.95) [Rtohi.K1.feas,Rtohi.K2.s.feas]
+  1723.93 (proxy 1723.94) [Rtohi.K5.s.feas,Rtohi.K1.s.feas,Rscorehi.K1.s.feas,Rtsvhi.K1.s.feas,Rtohi.K1.tim]
+  1723.69 (proxy 1723.91) [Rdurhi.K5.s.feas,Rtohi.K1.feas,Rtsvhi.K1.feas,Rtsvhi.K2.feas,Rtohi.K3.feas,Rtohi.K2.tim,Rtohi.K3.tim]
+
+CHAMPION train-30 1723.93 | evals 88 | terms: Rtohi.K5.s.feas,Rtohi.K1.s.feas,Rscorehi.K1.s.feas,Rtsvhi.K1.s.feas,Rtohi.K1.tim
+PERF evals 88 | wall 1602s | 18.2s/eval | batch-gpu 1596s | xcache on reused P 29 C 1 | tail-confirmed 4
+WARP_KERNEL seconds 961.348 launches 954 items 49047040 simulated 45029234 levels 98262 states 1189995100 | A 4.232 B 552.529 C 403.451 D 1.122 | scans over 0.883 of the unvisited

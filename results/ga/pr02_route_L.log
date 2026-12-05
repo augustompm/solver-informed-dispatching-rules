@@ -1,0 +1,40 @@
+# ga pr02 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 445.5s | 34.27s/eval
+  batch 13 genomes @16 seeds | 452.7s | 34.83s/eval
+  batch 5 genomes @16 seeds | 155.3s | 31.07s/eval
+gen 0 | best 864.17 [Rtrlo.K1.feas] | mean 860.77 | unique 13 | evals 31
+  batch 5 genomes @16 seeds | 355.3s | 71.06s/eval
+gen 1 | best 864.17 [Rtrlo.K1.feas] | mean 861.06 | unique 12 | evals 36
+  batch 3 genomes @16 seeds | 159.7s | 53.24s/eval
+gen 2 | best 864.17 [Rtrlo.K1.feas] | mean 861.46 | unique 11 | evals 39
+  batch 5 genomes @16 seeds | 352.3s | 70.46s/eval
+gen 3 | best 864.17 [Rtrlo.K1.feas] | mean 861.47 | unique 11 | evals 44
+  batch 4 genomes @16 seeds | 281.8s | 70.46s/eval
+gen 4 | best 864.17 [Rtrlo.K1.feas] | mean 862.14 | unique 9 | evals 48
+  batch 2 genomes @16 seeds | 239.5s | 119.74s/eval
+gen 5 | best 864.17 [Rtrlo.K1.feas] | mean 862.41 | unique 8 | evals 50
+  batch 5 genomes @16 seeds | 267.2s | 53.45s/eval
+gen 6 | best 864.17 [Rtrlo.K1.feas] | mean 862.70 | unique 7 | evals 55
+  batch 5 genomes @16 seeds | 281.5s | 56.31s/eval
+gen 7 | best 864.17 [Rtrlo.K1.feas] | mean 863.00 | unique 6 | evals 60
+  batch 2 genomes @16 seeds | 485.0s | 242.49s/eval
+  reinject 2
+  batch 9 genomes @16 seeds | 707.8s | 78.64s/eval
+gen 8 | best 864.17 [Rtrlo.K1.feas] | mean 862.50 | unique 7 | evals 71
+  batch 6 genomes @16 seeds | 657.6s | 109.60s/eval
+gen 9 | best 864.17 [Rtrlo.K1.feas] | mean 862.68 | unique 7 | evals 77
+  batch 4 genomes @16 seeds | 489.1s | 122.27s/eval
+stop: stagnant 10 gens
+gen end | best 864.17 [Rtrlo.K1.feas] | mean 862.70 | evals 81
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @14 seeds | 575.8s | 95.96s/eval
+  854.47 (proxy 864.17) [Rtrlo.K1.feas]
+  859.72 (proxy 863.48) [Rtfvlo.K2.prz]
+  859.79 (proxy 862.37) [Rtfvlo.K5.prz]
+  858.43 (proxy 861.74) [Rtrlo.K5.maw]
+  859.19 (proxy 860.17) [Rtsvlo.K2.feas,Rscorehi.K2.feas,Rtfvlo.K5.s.prz,Rtfvlo.K1.s.prz,Rtfvlo.K3.prz,Rtrlo.K3.slk,Rtfvlo.K5.prz,Rtx.K5.s.prz]
+  851.96 (proxy 857.82) [Rtclo.K5.s.prz,Rtfvlo.K1.prz,Rtsvlo.K2.dsp,Rtfvlo.K3.s.prz,Rtfvlo.K2.prz,Rtrlo.K1.feas,Rtalo.K1.s.slk,Rscorehi.K2.feas,Rsllo.K5.prz,Rtfvlo.K1.s.prz,Rtrlo.K3.slk,Rtx.K5.s.prz,s.sat,s.vfr,s.nfe]
+
+CHAMPION train-30 859.79 | evals 87 | terms: Rtfvlo.K5.prz
+PERF evals 87 | wall 5911s | 67.9s/eval | batch-gpu 5906s | xcache on reused P 0 C 0 | tail-confirmed 6

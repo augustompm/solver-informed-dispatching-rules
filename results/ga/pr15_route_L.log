@@ -1,0 +1,53 @@
+# ga pr15 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 680 blocks (4 per SM x 170 SMs) of 128 threads
+  batch 13 genomes @16 seeds | 347.5s | 26.73s/eval
+  batch 13 genomes @16 seeds | 324.2s | 24.94s/eval
+  batch 5 genomes @16 seeds | 105.0s | 21.01s/eval
+gen 0 | best 1480.44 [Rtfvlo.K1.s.prz] | mean 1471.54 | unique 13 | evals 31
+  batch 5 genomes @16 seeds | 137.1s | 27.42s/eval
+gen 1 | best 1480.44 [Rtfvlo.K1.s.prz] | mean 1473.83 | unique 9 | evals 36
+  batch 4 genomes @16 seeds | 96.5s | 24.12s/eval
+gen 2 | best 1480.44 [Rtfvlo.K1.s.prz] | mean 1477.63 | unique 4 | evals 40
+  batch 2 genomes @16 seeds | 88.9s | 44.46s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 147.7s | 29.54s/eval
+gen 3 | best 1480.44 [Rtfvlo.K1.s.prz] | mean 1477.17 | unique 5 | evals 47
+  batch 2 genomes @16 seeds | 113.0s | 56.48s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 133.8s | 33.45s/eval
+gen 4 | best 1480.44 [Rtfvlo.K1.s.prz] | mean 1476.71 | unique 4 | evals 53
+  batch 2 genomes @16 seeds | 106.4s | 53.18s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 108.0s | 36.01s/eval
+gen 5 | best 1480.44 [Rtfvlo.K1.s.prz] | mean 1477.08 | unique 4 | evals 58
+  batch 2 genomes @16 seeds | 107.0s | 53.51s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 172.6s | 34.51s/eval
+gen 6 | best 1480.44 [Rtfvlo.K1.s.prz] | mean 1475.32 | unique 4 | evals 65
+  batch 2 genomes @16 seeds | 101.2s | 50.61s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 190.3s | 38.06s/eval
+gen 7 | best 1480.44 [Rtfvlo.K1.s.prz] | mean 1477.89 | unique 4 | evals 72
+  batch 2 genomes @16 seeds | 118.6s | 59.31s/eval
+  reinject 2
+  batch 8 genomes @16 seeds | 273.6s | 34.20s/eval
+gen 8 | best 1480.44 [Rtfvlo.K1.s.prz] | mean 1476.71 | unique 3 | evals 82
+  batch 2 genomes @16 seeds | 104.0s | 52.01s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 118.7s | 39.58s/eval
+gen 9 | best 1480.44 [Rtfvlo.K1.s.prz] | mean 1477.62 | unique 3 | evals 87
+  batch 2 genomes @16 seeds | 156.3s | 78.17s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 98.6s | 49.28s/eval
+stop: stagnant 10 gens
+gen end | best 1480.44 [Rtfvlo.K1.s.prz] | mean 1477.33 | evals 91
+
+confirming top-3 at 30 seeds:
+  batch 3 genomes @14 seeds | 134.0s | 44.66s/eval
+  1470.05 (proxy 1480.44) [Rtfvlo.K1.s.prz]
+  1461.48 (proxy 1462.58) [Rtrlo.K5.prz,Rtsvhi.K2.maw,Rtfvlo.K1.s.prz,Rscorehi.K3.paw]
+  1454.84 (proxy 1457.81) [Rtrlo.K5.prz,Rtfvhi.K2.feas,Rtchi.K3.feas,Rtfvlo.K1.prz,Rtahi.K2.paw,Rtfvlo.K1.s.prz,Rslhi.K5.maw,Rtrlo.K1.feas,Rslhi.K3.paw,Rtchi.K2.feas,Rscorehi.K1.feas,Rtchi.K2.s.feas,Rslhi.K5.paw,Rtchi.K1.s.feas,s.nfe]
+
+CHAMPION train-30 1470.05 | evals 94 | terms: Rtfvlo.K1.s.prz
+PERF evals 94 | wall 3289s | 35.0s/eval | batch-gpu 3283s | xcache on reused P 0 C 0 | tail-confirmed 3
+WARP_KERNEL seconds 2853.578 launches 1166 items 79861376 simulated 66905673 levels 112869 states 1390424716 | A 9.998 B 2149.649 C 692.447 D 1.462 | scans over 0.697 of the unvisited

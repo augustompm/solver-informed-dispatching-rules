@@ -1,0 +1,56 @@
+# ga pr03 | universe 25 | seeds neutral (26) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 402.9s | 30.99s/eval
+  batch 13 genomes @16 seeds | 377.7s | 29.06s/eval
+gen 0 | best 904.67 [Rtchi.K1.paw] | mean 900.24 | unique 13 | evals 26
+  batch 2 genomes @16 seeds | 128.9s | 64.46s/eval
+gen 1 | best 904.67 [Rtchi.K1.paw] | mean 901.10 | unique 11 | evals 28
+  batch 3 genomes @16 seeds | 135.1s | 45.02s/eval
+gen 2 | best 904.67 [Rtchi.K1.paw] | mean 901.70 | unique 9 | evals 31
+  batch 5 genomes @16 seeds | 251.9s | 50.38s/eval
+gen 3 | best 904.67 [Rtchi.K1.paw] | mean 902.34 | unique 8 | evals 36
+  batch 5 genomes @16 seeds | 233.4s | 46.67s/eval
+gen 4 | best 905.62 [Rtchi.K1.paw,Rtrlo.K1.dsp] | mean 903.21 | unique 7 | evals 41
+  batch 8 genomes @16 seeds | 401.9s | 50.23s/eval
+gen 5 | best 905.62 [Rtchi.K1.paw,Rtrlo.K1.dsp] | mean 903.21 | unique 7 | evals 49
+  batch 5 genomes @16 seeds | 247.2s | 49.44s/eval
+gen 6 | best 905.62 [Rtchi.K1.paw,Rtrlo.K1.dsp] | mean 903.47 | unique 7 | evals 54
+  batch 5 genomes @16 seeds | 326.6s | 65.31s/eval
+gen 7 | best 905.62 [Rtchi.K1.paw,Rtrlo.K1.dsp] | mean 904.29 | unique 5 | evals 59
+  batch 2 genomes @16 seeds | 234.9s | 117.47s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 358.5s | 71.70s/eval
+gen 8 | best 905.62 [Rtchi.K1.paw,Rtrlo.K1.dsp] | mean 903.42 | unique 5 | evals 66
+  batch 2 genomes @16 seeds | 213.8s | 106.88s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 283.0s | 56.59s/eval
+gen 9 | best 905.62 [Rtchi.K1.paw,Rtrlo.K1.dsp] | mean 904.39 | unique 5 | evals 73
+  batch 2 genomes @16 seeds | 267.6s | 133.78s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 335.3s | 67.05s/eval
+gen 10 | best 905.62 [Rtchi.K1.paw,Rtrlo.K1.dsp] | mean 903.85 | unique 4 | evals 80
+  batch 2 genomes @16 seeds | 159.1s | 79.57s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 368.4s | 61.40s/eval
+gen 11 | best 905.62 [Rtchi.K1.paw,Rtrlo.K1.dsp] | mean 903.90 | unique 4 | evals 88
+  batch 2 genomes @16 seeds | 234.6s | 117.30s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 244.9s | 81.62s/eval
+gen 12 | best 905.62 [Rtchi.K1.paw,Rtrlo.K1.dsp] | mean 903.97 | unique 4 | evals 93
+  batch 2 genomes @16 seeds | 214.1s | 107.05s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 340.9s | 68.18s/eval
+gen 13 | best 905.62 [Rtchi.K1.paw,Rtrlo.K1.dsp] | mean 904.45 | unique 4 | evals 100
+  batch 2 genomes @16 seeds | 236.0s | 118.02s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 341.2s | 68.24s/eval
+stop: stagnant 10 gens
+gen end | best 905.62 [Rtchi.K1.paw,Rtrlo.K1.dsp] | mean 904.73 | evals 107
+
+confirming top-3 at 30 seeds:
+  batch 3 genomes @30 seeds | 454.7s | 151.56s/eval
+  899.89 (proxy 905.62) [Rtchi.K1.paw,Rtrlo.K1.dsp]
+  901.65 (proxy 902.25) [Rtohi.K1.maw,Rscorelo.K3.cnt,Rslhi.K1.paw,Rtohi.K2.dsp,Rtchi.K5.dsp,Rdurhi.K2.dsp,s.vfr,s.nfe]
+  894.26 (proxy 897.48) [Rdurhi.K2.cnt,Rdurhi.K2.s.cnt,Rtrlo.K1.dsp,Rtohi.K1.dsp,Rtrlo.K2.dsp,Rtrlo.K3.dsp]
+
+CHAMPION train-30 901.65 | evals 110 | terms: Rtohi.K1.maw,Rscorelo.K3.cnt,Rslhi.K1.paw,Rtohi.K2.dsp,Rtchi.K5.dsp,Rdurhi.K2.dsp,s.vfr,s.nfe
+PERF evals 110 | wall 6800s | 61.8s/eval | batch-gpu 6792s

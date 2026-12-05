@@ -1,0 +1,29 @@
+# ga pr04 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+gen 0 | best 1150.16 [Rtfvhi.K1.dsp] | mean 1145.86 | unique 13 | evals 31
+gen 1 | best 1150.16 [Rtfvhi.K1.dsp] | mean 1146.37 | unique 11 | evals 36
+gen 2 | best 1150.16 [Rtfvhi.K1.dsp] | mean 1146.60 | unique 10 | evals 42
+gen 3 | best 1150.16 [Rtfvhi.K1.dsp] | mean 1147.74 | unique 7 | evals 46
+gen 4 | best 1150.16 [Rtfvhi.K1.dsp] | mean 1147.74 | unique 7 | evals 49
+gen 5 | best 1150.16 [Rtfvhi.K1.dsp] | mean 1147.99 | unique 6 | evals 50
+  reinject 2
+gen 6 | best 1150.16 [Rtfvhi.K1.dsp] | mean 1146.88 | unique 6 | evals 59
+  reinject 2
+gen 7 | best 1150.16 [Rtfvhi.K1.dsp] | mean 1148.53 | unique 5 | evals 67
+  reinject 2
+gen 8 | best 1150.16 [Rtfvhi.K1.dsp] | mean 1149.08 | unique 5 | evals 77
+  reinject 2
+gen 9 | best 1150.16 [Rtfvhi.K1.dsp] | mean 1146.50 | unique 5 | evals 85
+  reinject 2
+stop: stagnant 10 gens
+gen end | best 1150.16 [Rtfvhi.K1.dsp] | mean 1146.98 | evals 92
+
+confirming top-6 at 30 seeds:
+  1142.75 (proxy 1150.16) [Rtfvhi.K1.dsp]
+  1142.65 (proxy 1149.88) [Rtclo.K1.feas]
+  1144.12 (proxy 1148.59) [Rtfvlo.K5.feas,s.vfr]
+  1143.54 (proxy 1148.08) [Rtfvlo.K5.feas]
+  1134.73 (proxy 1134.29) [Rtx.K2.maw,Rtfvhi.K1.dsp,Rtx.K2.s.feas,Rtx.K5.s.feas]
+  1132.95 (proxy 1133.60) [Rtfvlo.K3.feas,Rtx.K3.s.feas,Rtfvlo.K3.s.feas,Rtx.K2.feas,Rtx.K2.paw,Rtahi.K5.dsp,Rtfvlo.K5.feas,Rtx.K2.s.feas,Rtx.K3.paw,s.sat,s.vfr]
+
+CHAMPION train-30 1144.12 | evals 98 | terms: Rtfvlo.K5.feas,s.vfr
+PERF evals 98 | wall 0s | 0.0s/eval | batch-gpu 0s | xcache on reused P 92 C 6 | tail-confirmed 0

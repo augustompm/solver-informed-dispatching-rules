@@ -1,0 +1,53 @@
+# ga c205 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 5143.0s | 395.62s/eval
+  batch 13 genomes @16 seeds | 5586.9s | 429.76s/eval
+  batch 1 genomes @16 seeds | 610.9s | 610.88s/eval
+gen 0 | best 1805.59 [s.nfe] | mean 1804.71 | unique 13 | evals 31
+  batch 6 genomes @16 seeds | 2994.5s | 499.08s/eval
+gen 1 | best 1805.59 [s.nfe] | mean 1804.83 | unique 9 | evals 37
+  batch 3 genomes @16 seeds | 1295.3s | 431.77s/eval
+gen 2 | best 1805.59 [s.nfe] | mean 1805.16 | unique 6 | evals 40
+  batch 2 genomes @16 seeds | 2474.9s | 1237.47s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 1845.7s | 922.83s/eval
+gen 3 | best 1805.59 [s.nfe] | mean 1804.86 | unique 6 | evals 44
+  batch 2 genomes @16 seeds | 2890.2s | 1445.11s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 1877.3s | 938.64s/eval
+gen 4 | best 1805.59 [s.nfe] | mean 1805.06 | unique 6 | evals 48
+  batch 2 genomes @16 seeds | 2687.4s | 1343.71s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 2220.5s | 740.16s/eval
+gen 5 | best 1805.59 [s.nfe] | mean 1804.95 | unique 6 | evals 53
+  batch 2 genomes @16 seeds | 2695.2s | 1347.58s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 1401.1s | 467.03s/eval
+gen 6 | best 1805.59 [s.nfe] | mean 1804.35 | unique 6 | evals 58
+  batch 2 genomes @16 seeds | 1524.9s | 762.45s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 2117.0s | 423.40s/eval
+gen 7 | best 1805.59 [s.nfe] | mean 1805.12 | unique 6 | evals 66
+  batch 2 genomes @16 seeds | 1566.9s | 783.43s/eval
+  reinject 2
+  batch 9 genomes @16 seeds | 2550.7s | 283.42s/eval
+gen 8 | best 1805.59 [s.nfe] | mean 1805.26 | unique 5 | evals 77
+  batch 2 genomes @16 seeds | 1583.1s | 791.56s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 1654.9s | 413.73s/eval
+gen 9 | best 1805.59 [s.nfe] | mean 1804.92 | unique 5 | evals 83
+  batch 2 genomes @16 seeds | 1393.3s | 696.65s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 1059.0s | 529.51s/eval
+stop: stagnant 10 gens
+gen end | best 1805.59 [s.nfe] | mean 1805.06 | evals 87
+
+confirming top-5 at 30 seeds:
+  batch 3 genomes @14 seeds | 1153.2s | 384.41s/eval
+  1804.85 (proxy 1805.59) [s.nfe]
+  1803.30 (proxy 1805.33) [(base)]
+  1805.11 (proxy 1805.24) [Rtsvhi.K2.tim,Rscorehi.K5.tim,Rtalo.K5.s.feas,s.nfe]
+  1804.19 (proxy 1805.05) [s.vfr]
+  1800.70 (proxy 1799.83) [Rtsvhi.K2.tim,Rtrlo.K5.tim,Rtrlo.K2.tim,Rtalo.K2.s.feas,Rslhi.K3.tim,Rscorehi.K2.tim,Rscorelo.K1.tim,s.nfe]
+
+CHAMPION train-30 1805.11 | evals 92 | terms: Rtsvhi.K2.tim,Rscorehi.K5.tim,Rtalo.K5.s.feas,s.nfe
+PERF evals 92 | wall 48333s | 525.4s/eval | batch-gpu 48326s | xcache on reused P 5 C 2 | tail-confirmed 3

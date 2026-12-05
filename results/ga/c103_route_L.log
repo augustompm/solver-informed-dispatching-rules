@@ -1,0 +1,40 @@
+# ga c103 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 228.0s | 17.54s/eval
+  batch 13 genomes @16 seeds | 238.6s | 18.36s/eval
+  batch 5 genomes @16 seeds | 69.8s | 13.96s/eval
+gen 0 | best 911.34 [Rtalo.K5.s.tim] | mean 908.73 | unique 13 | evals 31
+  batch 4 genomes @16 seeds | 134.8s | 33.70s/eval
+gen 1 | best 911.34 [Rtalo.K5.s.tim] | mean 909.04 | unique 11 | evals 35
+  batch 6 genomes @16 seeds | 153.1s | 25.52s/eval
+gen 2 | best 911.34 [Rtalo.K5.s.tim] | mean 909.04 | unique 11 | evals 41
+  batch 3 genomes @16 seeds | 139.8s | 46.59s/eval
+gen 3 | best 911.34 [Rtalo.K5.s.tim] | mean 909.31 | unique 10 | evals 44
+  batch 3 genomes @16 seeds | 125.2s | 41.73s/eval
+gen 4 | best 911.34 [Rtalo.K5.s.tim] | mean 909.49 | unique 9 | evals 47
+  batch 2 genomes @16 seeds | 81.5s | 40.75s/eval
+gen 5 | best 911.34 [Rtalo.K5.s.tim] | mean 910.04 | unique 7 | evals 49
+  batch 5 genomes @16 seeds | 137.3s | 27.45s/eval
+gen 6 | best 911.34 [Rtalo.K5.s.tim] | mean 910.04 | unique 7 | evals 54
+  batch 4 genomes @16 seeds | 153.3s | 38.34s/eval
+gen 7 | best 911.34 [Rtalo.K5.s.tim] | mean 910.04 | unique 7 | evals 58
+  batch 6 genomes @16 seeds | 179.8s | 29.97s/eval
+gen 8 | best 911.34 [Rtalo.K5.s.tim] | mean 910.23 | unique 6 | evals 64
+  batch 2 genomes @16 seeds | 151.1s | 75.56s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 172.1s | 34.41s/eval
+gen 9 | best 911.34 [Rtalo.K5.s.tim] | mean 909.75 | unique 8 | evals 71
+  batch 3 genomes @16 seeds | 111.4s | 37.14s/eval
+stop: stagnant 10 gens
+gen end | best 911.34 [Rtalo.K5.s.tim] | mean 909.75 | evals 74
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @30 seeds | 198.0s | 33.00s/eval
+  906.05 (proxy 911.34) [Rtalo.K5.s.tim]
+  908.14 (proxy 910.68) [Rslhi.K3.s.feas]
+  907.08 (proxy 909.90) [Rtahi.K3.s.tim]
+  905.93 (proxy 909.51) [Rtalo.K5.s.prz]
+  908.58 (proxy 909.31) [Rtahi.K3.prz]
+  908.40 (proxy 908.97) [Rslhi.K1.feas]
+
+CHAMPION train-30 908.58 | evals 80 | terms: Rtahi.K3.prz
+PERF evals 80 | wall 2278s | 28.5s/eval | batch-gpu 2274s

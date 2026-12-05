@@ -1,0 +1,42 @@
+# ga c105 | universe 19 | seeds neutral (20) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 171.5s | 13.19s/eval
+  batch 7 genomes @16 seeds | 76.5s | 10.93s/eval
+gen 0 | best 811.66 [Rtrhi.K3.tim] | mean 809.43 | unique 13 | evals 20
+  batch 3 genomes @16 seeds | 56.2s | 18.74s/eval
+gen 1 | best 811.66 [Rtrhi.K3.tim] | mean 809.78 | unique 9 | evals 23
+  batch 6 genomes @16 seeds | 106.4s | 17.73s/eval
+gen 2 | best 811.66 [Rtrhi.K3.tim] | mean 809.78 | unique 9 | evals 29
+  batch 3 genomes @16 seeds | 61.4s | 20.45s/eval
+gen 3 | best 811.66 [Rtrhi.K3.tim] | mean 810.11 | unique 8 | evals 32
+  batch 5 genomes @16 seeds | 91.1s | 18.21s/eval
+gen 4 | best 811.66 [Rtrhi.K3.tim] | mean 810.33 | unique 8 | evals 37
+  batch 3 genomes @16 seeds | 69.1s | 23.05s/eval
+gen 5 | best 811.66 [Rtrhi.K3.tim] | mean 810.50 | unique 6 | evals 40
+  batch 2 genomes @16 seeds | 79.5s | 39.77s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 109.5s | 21.90s/eval
+gen 6 | best 811.66 [Rtrhi.K3.tim] | mean 809.92 | unique 8 | evals 47
+  batch 4 genomes @16 seeds | 86.9s | 21.72s/eval
+gen 7 | best 811.66 [Rtrhi.K3.tim] | mean 810.22 | unique 7 | evals 51
+  batch 4 genomes @16 seeds | 84.7s | 21.17s/eval
+gen 8 | best 811.66 [Rtrhi.K3.tim] | mean 810.30 | unique 6 | evals 55
+  batch 2 genomes @16 seeds | 62.6s | 31.31s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 57.8s | 19.26s/eval
+gen 9 | best 811.66 [Rtrhi.K3.tim] | mean 810.63 | unique 6 | evals 60
+  batch 2 genomes @16 seeds | 87.6s | 43.82s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 103.4s | 25.86s/eval
+stop: stagnant 10 gens
+gen end | best 811.66 [Rtrhi.K3.tim] | mean 810.43 | evals 66
+
+confirming top-5 at 30 seeds:
+  batch 5 genomes @30 seeds | 203.1s | 40.62s/eval
+  811.23 (proxy 811.66) [Rtrhi.K3.tim]
+  809.33 (proxy 810.99) [Rtrhi.K5.tim]
+  808.35 (proxy 809.46) [Rtahi.K5.s.tim]
+  805.69 (proxy 805.47) [Rdurhi.K2.s.tim,Rtsvhi.K2.tim,Rtrhi.K5.tim]
+  803.12 (proxy 805.47) [Rtahi.K5.s.tim,Rscorelo.K1.tim,Rtchi.K1.s.tim,Rscorelo.K2.tim,Rscorelo.K3.tim,Rtohi.K1.tim,Rtrlo.K1.s.slk,Rtrlo.K1.slk,Rtrhi.K5.tim,s.sat,s.nfe]
+
+CHAMPION train-30 811.23 | evals 71 | terms: Rtrhi.K3.tim
+PERF evals 71 | wall 1513s | 21.3s/eval | batch-gpu 1507s

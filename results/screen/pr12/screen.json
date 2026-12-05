@@ -1,0 +1,28 @@
+{
+ "inst": "pr12",
+ "cells": 990,
+ "decisions": 1626,
+ "rows": 78458,
+ "constant": 6,
+ "equal": 43,
+ "same_as_base": 1,
+ "grouped_out": 12,
+ "groups": 876,
+ "survivors": 928,
+ "delta": 0.05,
+ "seed": 20261021,
+ "routes_sha256_16": "0d65f340bc13b352",
+ "survivors_sha256_16": "56dfc13aa4178bb6",
+ "base_terminals_compared": [
+  "SCORE",
+  "DUR",
+  "TO",
+  "TC",
+  "TA",
+  "TR",
+  "TSV",
+  "TFV",
+  "SL",
+  "NS"
+ ]
+}

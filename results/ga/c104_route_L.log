@@ -1,0 +1,54 @@
+# ga c104 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 680 blocks (4 per SM x 170 SMs) of 128 threads
+  batch 13 genomes @16 seeds | 92.0s | 7.08s/eval
+  batch 13 genomes @16 seeds | 90.3s | 6.95s/eval
+  batch 5 genomes @16 seeds | 31.5s | 6.31s/eval
+gen 0 | best 953.86 [(base)] | mean 951.30 | unique 13 | evals 31
+  batch 3 genomes @16 seeds | 20.0s | 6.67s/eval
+gen 1 | best 953.86 [(base)] | mean 951.91 | unique 8 | evals 34
+  batch 3 genomes @16 seeds | 21.0s | 6.99s/eval
+gen 2 | best 953.86 [(base)] | mean 952.77 | unique 6 | evals 37
+  batch 2 genomes @16 seeds | 18.7s | 9.35s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 21.3s | 7.10s/eval
+gen 3 | best 953.86 [(base)] | mean 952.49 | unique 5 | evals 42
+  batch 2 genomes @16 seeds | 21.3s | 10.63s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 24.1s | 8.02s/eval
+gen 4 | best 953.86 [(base)] | mean 952.45 | unique 4 | evals 47
+  batch 2 genomes @16 seeds | 21.6s | 10.81s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 26.4s | 8.79s/eval
+gen 5 | best 953.86 [(base)] | mean 952.62 | unique 4 | evals 52
+  batch 2 genomes @16 seeds | 22.4s | 11.22s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 49.9s | 8.32s/eval
+gen 6 | best 953.86 [(base)] | mean 952.59 | unique 4 | evals 60
+  batch 2 genomes @16 seeds | 22.0s | 11.00s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 38.2s | 7.64s/eval
+gen 7 | best 953.86 [(base)] | mean 952.56 | unique 4 | evals 67
+  batch 2 genomes @16 seeds | 17.1s | 8.54s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 32.7s | 8.17s/eval
+gen 8 | best 953.86 [(base)] | mean 952.44 | unique 4 | evals 73
+  batch 2 genomes @16 seeds | 22.6s | 11.30s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 26.2s | 8.75s/eval
+gen 9 | best 953.86 [(base)] | mean 952.47 | unique 4 | evals 78
+  batch 2 genomes @16 seeds | 20.4s | 10.22s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 24.8s | 8.27s/eval
+stop: stagnant 10 gens
+gen end | best 953.86 [(base)] | mean 952.62 | evals 83
+
+confirming top-4 at 30 seeds:
+  batch 3 genomes @14 seeds | 23.9s | 7.98s/eval
+  951.52 (proxy 953.86) [(base)]
+  952.15 (proxy 953.14) [Rtalo.K2.tim]
+  948.51 (proxy 947.97) [Rtalo.K5.prz,Rtx.K3.s.prz,Rtsvlo.K2.s.tim]
+  944.53 (proxy 946.52) [Rtalo.K5.prz,Rtx.K5.s.prz,Rtahi.K1.prz,Rtahi.K2.tim,Rtalo.K3.prz,Rtalo.K1.tim,Rtahi.K3.tim,Rtalo.K1.s.tim,Rtsvlo.K1.s.tim,Rtalo.K2.tim,Rtalo.K2.s.tim,Rtalo.K5.tim,Rtsvlo.K3.tim,Rtalo.K5.s.tim,s.nfe]
+
+CHAMPION train-30 952.15 | evals 87 | terms: Rtalo.K2.tim
+PERF evals 87 | wall 693s | 8.0s/eval | batch-gpu 688s | xcache on reused P 0 C 1 | tail-confirmed 3
+WARP_KERNEL seconds 244.619 launches 1166 items 73037440 simulated 62607433 levels 49795 states 437132138 | A 1.363 B 140.817 C 102.009 D 0.411 | scans over 0.745 of the unvisited

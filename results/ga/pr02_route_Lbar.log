@@ -1,0 +1,56 @@
+# ga pr02 | universe 19 | seeds neutral (20) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 397.5s | 30.58s/eval
+  batch 7 genomes @16 seeds | 201.6s | 28.80s/eval
+gen 0 | best 860.78 [Rscorelo.K1.dsp] | mean 858.56 | unique 13 | evals 20
+  batch 5 genomes @16 seeds | 238.9s | 47.79s/eval
+gen 1 | best 860.78 [Rscorelo.K1.dsp] | mean 858.88 | unique 11 | evals 25
+  batch 5 genomes @16 seeds | 275.3s | 55.05s/eval
+gen 2 | best 860.78 [Rscorelo.K1.dsp] | mean 859.35 | unique 9 | evals 30
+  batch 4 genomes @16 seeds | 174.8s | 43.70s/eval
+gen 3 | best 860.78 [Rscorelo.K1.dsp] | mean 859.64 | unique 8 | evals 34
+  batch 5 genomes @16 seeds | 240.6s | 48.13s/eval
+gen 4 | best 860.78 [Rscorelo.K1.dsp] | mean 859.64 | unique 8 | evals 39
+  batch 3 genomes @16 seeds | 202.4s | 67.45s/eval
+gen 5 | best 860.78 [Rscorelo.K1.dsp] | mean 859.64 | unique 8 | evals 42
+gen 6 | best 860.78 [Rscorelo.K1.dsp] | mean 859.88 | unique 7 | evals 42
+  batch 2 genomes @16 seeds | 116.9s | 58.45s/eval
+gen 7 | best 860.78 [Rscorelo.K1.dsp] | mean 859.98 | unique 6 | evals 44
+  batch 2 genomes @16 seeds | 306.1s | 153.04s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 303.7s | 101.23s/eval
+gen 8 | best 865.07 [Rslhi.K1.dsp,Rslhi.K2.dsp,Rscorelo.K2.dsp,Rdurhi.K2.dsp,Rdurlo.K2.dsp,Rscorelo.K1.dsp,s.sat,s.vfr] | mean 860.42 | unique 7 | evals 49
+  batch 4 genomes @16 seeds | 329.3s | 82.32s/eval
+gen 9 | best 865.07 [Rslhi.K1.dsp,Rslhi.K2.dsp,Rscorelo.K2.dsp,Rdurhi.K2.dsp,Rdurlo.K2.dsp,Rscorelo.K1.dsp,s.sat,s.vfr] | mean 860.50 | unique 8 | evals 53
+  batch 6 genomes @16 seeds | 414.6s | 69.10s/eval
+gen 10 | best 865.07 [Rslhi.K1.dsp,Rslhi.K2.dsp,Rscorelo.K2.dsp,Rdurhi.K2.dsp,Rdurlo.K2.dsp,Rscorelo.K1.dsp,s.sat,s.vfr] | mean 860.96 | unique 7 | evals 59
+  batch 7 genomes @16 seeds | 411.5s | 58.79s/eval
+gen 11 | best 865.07 [Rslhi.K1.dsp,Rslhi.K2.dsp,Rscorelo.K2.dsp,Rdurhi.K2.dsp,Rdurlo.K2.dsp,Rscorelo.K1.dsp,s.sat,s.vfr] | mean 860.96 | unique 7 | evals 66
+  batch 5 genomes @16 seeds | 306.3s | 61.27s/eval
+gen 12 | best 865.07 [Rslhi.K1.dsp,Rslhi.K2.dsp,Rscorelo.K2.dsp,Rdurhi.K2.dsp,Rdurlo.K2.dsp,Rscorelo.K1.dsp,s.sat,s.vfr] | mean 861.02 | unique 7 | evals 71
+  batch 8 genomes @16 seeds | 508.6s | 63.57s/eval
+gen 13 | best 865.07 [Rslhi.K1.dsp,Rslhi.K2.dsp,Rscorelo.K2.dsp,Rdurhi.K2.dsp,Rdurlo.K2.dsp,Rscorelo.K1.dsp,s.sat,s.vfr] | mean 861.25 | unique 7 | evals 79
+  batch 7 genomes @16 seeds | 508.9s | 72.70s/eval
+gen 14 | best 865.07 [Rslhi.K1.dsp,Rslhi.K2.dsp,Rscorelo.K2.dsp,Rdurhi.K2.dsp,Rdurlo.K2.dsp,Rscorelo.K1.dsp,s.sat,s.vfr] | mean 861.32 | unique 6 | evals 86
+  batch 2 genomes @16 seeds | 238.6s | 119.28s/eval
+  reinject 2
+  batch 8 genomes @16 seeds | 507.3s | 63.41s/eval
+gen 15 | best 865.07 [Rslhi.K1.dsp,Rslhi.K2.dsp,Rscorelo.K2.dsp,Rdurhi.K2.dsp,Rdurlo.K2.dsp,Rscorelo.K1.dsp,s.sat,s.vfr] | mean 860.73 | unique 8 | evals 96
+  batch 6 genomes @16 seeds | 413.7s | 68.95s/eval
+gen 16 | best 865.07 [Rslhi.K1.dsp,Rslhi.K2.dsp,Rscorelo.K2.dsp,Rdurhi.K2.dsp,Rdurlo.K2.dsp,Rscorelo.K1.dsp,s.sat,s.vfr] | mean 861.01 | unique 8 | evals 102
+  batch 6 genomes @16 seeds | 399.4s | 66.57s/eval
+gen 17 | best 865.07 [Rslhi.K1.dsp,Rslhi.K2.dsp,Rscorelo.K2.dsp,Rdurhi.K2.dsp,Rdurlo.K2.dsp,Rscorelo.K1.dsp,s.sat,s.vfr] | mean 861.21 | unique 7 | evals 108
+  batch 5 genomes @16 seeds | 366.4s | 73.27s/eval
+stop: stagnant 10 gens
+gen end | best 865.07 [Rslhi.K1.dsp,Rslhi.K2.dsp,Rscorelo.K2.dsp,Rdurhi.K2.dsp,Rdurlo.K2.dsp,Rscorelo.K1.dsp,s.sat,s.vfr] | mean 861.25 | evals 113
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @14 seeds | 268.9s | 44.81s/eval
+  858.14 (proxy 865.07) [Rslhi.K1.dsp,Rslhi.K2.dsp,Rscorelo.K2.dsp,Rdurhi.K2.dsp,Rdurlo.K2.dsp,Rscorelo.K1.dsp,s.sat,s.vfr]
+  858.90 (proxy 864.29) [Rslhi.K1.dsp,Rdurlo.K3.dsp,Rscorelo.K2.dsp,Rdurhi.K1.dsp,Rscorelo.K1.dsp,s.sat]
+  859.56 (proxy 861.29) [Rdurlo.K3.dsp,Rscorelo.K2.dsp,Rdurhi.K1.dsp,Rscorelo.K1.dsp]
+  856.37 (proxy 860.78) [Rscorelo.K1.dsp]
+  857.80 (proxy 860.66) [Rtrlo.K2.feas]
+  857.28 (proxy 860.02) [Rdurlo.K2.paw]
+
+CHAMPION train-30 859.56 | evals 119 | terms: Rdurlo.K3.dsp,Rscorelo.K2.dsp,Rdurhi.K1.dsp,Rscorelo.K1.dsp
+PERF evals 119 | wall 7139s | 60.0s/eval | batch-gpu 7131s | xcache on reused P 0 C 0 | tail-confirmed 6

@@ -1,0 +1,37 @@
+# ga c105 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 173.6s | 13.35s/eval
+  batch 13 genomes @16 seeds | 170.9s | 13.15s/eval
+  batch 5 genomes @16 seeds | 53.9s | 10.78s/eval
+gen 0 | best 824.89 [Rtsvlo.K2.prz] | mean 811.97 | unique 13 | evals 31
+  batch 6 genomes @16 seeds | 125.0s | 20.83s/eval
+gen 1 | best 824.89 [Rtsvlo.K2.prz] | mean 813.08 | unique 13 | evals 37
+  batch 8 genomes @16 seeds | 145.1s | 18.14s/eval
+gen 2 | best 824.89 [Rtsvlo.K2.prz] | mean 815.43 | unique 12 | evals 45
+  batch 8 genomes @16 seeds | 161.0s | 20.12s/eval
+gen 3 | best 824.89 [Rtsvlo.K2.prz] | mean 818.24 | unique 11 | evals 53
+  batch 3 genomes @16 seeds | 74.0s | 24.66s/eval
+gen 4 | best 824.89 [Rtsvlo.K2.prz] | mean 818.57 | unique 11 | evals 56
+  batch 3 genomes @16 seeds | 73.6s | 24.55s/eval
+gen 5 | best 824.89 [Rtsvlo.K2.prz] | mean 819.86 | unique 8 | evals 59
+  batch 5 genomes @16 seeds | 109.2s | 21.83s/eval
+gen 6 | best 824.89 [Rtsvlo.K2.prz] | mean 820.79 | unique 8 | evals 64
+  batch 7 genomes @16 seeds | 156.9s | 22.42s/eval
+gen 7 | best 824.89 [Rtsvlo.K2.prz] | mean 821.68 | unique 9 | evals 71
+  batch 7 genomes @16 seeds | 166.0s | 23.72s/eval
+gen 8 | best 824.89 [Rtsvlo.K2.prz] | mean 823.04 | unique 8 | evals 78
+  batch 6 genomes @16 seeds | 150.8s | 25.14s/eval
+gen 9 | best 824.89 [Rtsvlo.K2.prz] | mean 823.04 | unique 8 | evals 84
+stop: stagnant 10 gens
+gen end | best 824.89 [Rtsvlo.K2.prz] | mean 823.34 | evals 84
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @30 seeds | 229.5s | 38.24s/eval
+  822.50 (proxy 824.89) [Rtsvlo.K2.prz]
+  823.21 (proxy 824.63) [Rtsvlo.K2.prz,Rscorehi.K2.s.tim,Rtclo.K3.paw,Rtclo.K1.paw]
+  820.82 (proxy 823.70) [Rtsvlo.K2.prz,Rtalo.K3.tim,Rtahi.K3.s.tim,Rtclo.K1.paw]
+  821.55 (proxy 823.24) [Rtsvlo.K2.prz,Rtahi.K3.s.tim,Rtclo.K1.paw]
+  822.09 (proxy 820.68) [Rtsvlo.K2.prz,Rtrhi.K2.tim,Rtahi.K3.s.tim]
+  821.76 (proxy 819.75) [Rtsvlo.K2.prz,Rtahi.K3.s.tim]
+
+CHAMPION train-30 823.21 | evals 90 | terms: Rtsvlo.K2.prz,Rscorehi.K2.s.tim,Rtclo.K3.paw,Rtclo.K1.paw
+PERF evals 90 | wall 1797s | 20.0s/eval | batch-gpu 1790s

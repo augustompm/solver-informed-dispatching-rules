@@ -1,0 +1,32 @@
+# ga r204 | universe 24 | seeds neutral (25) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+gen 0 | best 1457.98 [s.vfr] | mean 1457.96 | unique 13 | evals 25
+gen 1 | best 1457.98 [s.vfr] | mean 1457.97 | unique 12 | evals 29
+gen 2 | best 1457.99 [Rtolo.K3.s.feas,Rtsvhi.K2.feas] | mean 1457.97 | unique 11 | evals 36
+gen 3 | best 1457.99 [Rtolo.K3.s.feas,Rtsvhi.K2.feas] | mean 1457.98 | unique 10 | evals 41
+gen 4 | best 1457.99 [Rtolo.K3.s.feas,Rtsvhi.K2.feas] | mean 1457.98 | unique 8 | evals 43
+gen 5 | best 1457.99 [Rtolo.K3.s.feas,Rtsvhi.K2.feas] | mean 1457.98 | unique 8 | evals 49
+gen 6 | best 1457.99 [Rtolo.K3.s.feas,Rtsvhi.K2.feas] | mean 1457.98 | unique 7 | evals 51
+gen 7 | best 1458.00 [Rtohi.K2.s.feas,Rtsvhi.K3.feas] | mean 1457.98 | unique 8 | evals 56
+gen 8 | best 1458.00 [Rtohi.K2.s.feas,Rtsvhi.K3.feas] | mean 1457.99 | unique 8 | evals 62
+gen 9 | best 1458.00 [Rtohi.K2.s.feas,Rtsvhi.K3.feas] | mean 1457.99 | unique 7 | evals 66
+gen 10 | best 1458.00 [Rtohi.K2.s.feas,Rtsvhi.K3.feas] | mean 1457.99 | unique 8 | evals 72
+gen 11 | best 1458.00 [Rtohi.K2.s.feas,Rtsvhi.K3.feas] | mean 1457.99 | unique 8 | evals 79
+gen 12 | best 1458.00 [Rtohi.K2.s.feas,Rtsvhi.K3.feas] | mean 1457.99 | unique 8 | evals 84
+gen 13 | best 1458.00 [Rtohi.K2.s.feas,Rtsvhi.K3.feas] | mean 1457.99 | unique 7 | evals 91
+gen 14 | best 1458.00 [Rtohi.K2.s.feas,Rtsvhi.K3.feas] | mean 1457.99 | unique 7 | evals 96
+gen 15 | best 1458.00 [Rtohi.K2.s.feas,Rtsvhi.K3.feas] | mean 1457.99 | unique 7 | evals 102
+gen 16 | best 1458.00 [Rtohi.K2.s.feas,Rtsvhi.K3.feas] | mean 1457.99 | unique 7 | evals 108
+stop: stagnant 10 gens
+gen end | best 1458.00 [Rtohi.K2.s.feas,Rtsvhi.K3.feas] | mean 1457.99 | evals 113
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @14 seeds | 11549.9s | 1924.98s/eval
+  1457.98 (proxy 1458.00) [Rtchi.K3.s.feas,Rtohi.K2.feas]
+  1458.00 (proxy 1458.00) [Rtohi.K2.s.feas,Rtsvhi.K3.feas]
+  1458.00 (proxy 1457.99) [Rtolo.K3.s.feas,Rtchi.K3.s.feas,Rtsvhi.K2.feas]
+  1457.99 (proxy 1457.99) [Rtolo.K3.s.feas,Rtchi.K3.s.feas,Rtchi.K3.feas,Rtsvhi.K2.feas,Rtsvhi.K3.feas]
+  1458.00 (proxy 1457.99) [Rtolo.K3.s.feas,Rtsvhi.K2.feas]
+  1457.99 (proxy 1457.98) [s.vfr]
+
+CHAMPION train-30 1458.00 | evals 119 | terms: Rtohi.K2.s.feas,Rtsvhi.K3.feas
+PERF evals 119 | wall 11551s | 97.1s/eval | batch-gpu 11550s | xcache on reused P 113 C 0 | tail-confirmed 6

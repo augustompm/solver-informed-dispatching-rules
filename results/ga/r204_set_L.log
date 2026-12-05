@@ -1,0 +1,31 @@
+# ga r204 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+gen 0 | best 1457.98 [s.vfr] | mean 1457.96 | unique 13 | evals 31
+gen 1 | best 1458.00 [Rtahi.K5.feas,Rtrhi.K1.s.feas] | mean 1457.97 | unique 12 | evals 33
+gen 2 | best 1458.00 [Rtahi.K5.feas,Rtrhi.K1.s.feas] | mean 1457.97 | unique 11 | evals 42
+gen 3 | best 1458.00 [Rtahi.K5.feas,Rtrhi.K1.s.feas] | mean 1457.98 | unique 11 | evals 49
+gen 4 | best 1458.00 [Rtahi.K5.feas,Rtrhi.K1.s.feas] | mean 1457.99 | unique 11 | evals 56
+gen 5 | best 1458.00 [Rtahi.K5.feas,Rtrhi.K1.s.feas] | mean 1457.99 | unique 10 | evals 61
+gen 6 | best 1458.00 [Rtahi.K5.feas,Rtrhi.K1.s.feas] | mean 1457.99 | unique 10 | evals 67
+  batch 7 genomes @16 seeds | 19009.1s | 2715.59s/eval
+gen 7 | best 1458.00 [Rtahi.K5.feas,Rtrhi.K1.s.feas] | mean 1457.99 | unique 10 | evals 74
+  batch 8 genomes @16 seeds | 13585.5s | 1698.19s/eval
+gen 8 | best 1458.00 [Rtahi.K5.feas,Rtrhi.K1.s.feas] | mean 1457.99 | unique 10 | evals 82
+  batch 10 genomes @16 seeds | 15077.1s | 1507.71s/eval
+gen 9 | best 1458.00 [Rtahi.K5.feas,Rtrhi.K1.s.feas] | mean 1457.99 | unique 10 | evals 92
+  batch 3 genomes @16 seeds | 3976.5s | 1325.50s/eval
+gen 10 | best 1458.00 [Rtahi.K5.feas,Rtrhi.K1.s.feas] | mean 1457.99 | unique 10 | evals 95
+  batch 7 genomes @16 seeds | 9393.7s | 1341.96s/eval
+stop: stagnant 10 gens
+gen end | best 1458.00 [Rtahi.K5.feas,Rtrhi.K1.s.feas] | mean 1457.99 | evals 102
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @14 seeds | 7360.7s | 1226.78s/eval
+  1457.95 (proxy 1458.00) [Rtolo.K3.feas,Rtalo.K3.maw]
+  1458.00 (proxy 1458.00) [Rtahi.K5.feas,Rtrhi.K1.s.feas]
+  1457.94 (proxy 1458.00) [Rtolo.K3.feas,Rtrhi.K1.feas]
+  1457.96 (proxy 1458.00) [Rtolo.K3.feas,Rscorelo.K5.feas,Rdurhi.K2.feas]
+  1457.90 (proxy 1458.00) [Rtsvlo.K2.paw,Rscorelo.K3.feas,Rtrhi.K1.feas,s.vfr]
+  1458.00 (proxy 1458.00) [Rtolo.K3.feas,Rdurhi.K3.feas,Rscorelo.K5.feas,Rtrlo.K2.s.feas,Rdurhi.K2.feas]
+
+CHAMPION train-30 1458.00 | evals 108 | terms: Rtahi.K5.feas,Rtrhi.K1.s.feas
+PERF evals 108 | wall 68409s | 633.4s/eval | batch-gpu 68403s | xcache on reused P 67 C 0 | tail-confirmed 6

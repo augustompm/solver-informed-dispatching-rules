@@ -1,0 +1,43 @@
+# ga rc104 | universe 21 | seeds neutral (22) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 224.3s | 17.25s/eval
+  batch 9 genomes @16 seeds | 147.8s | 16.43s/eval
+gen 0 | best 730.90 [Rsllo.K5.prz] | mean 729.40 | unique 13 | evals 22
+  batch 3 genomes @16 seeds | 85.4s | 28.46s/eval
+gen 1 | best 730.90 [Rsllo.K5.prz] | mean 729.84 | unique 10 | evals 25
+  batch 7 genomes @16 seeds | 209.2s | 29.89s/eval
+gen 2 | best 734.70 [Rsllo.K5.prz,Rtrlo.K1.tim] | mean 730.55 | unique 10 | evals 32
+  batch 4 genomes @16 seeds | 125.9s | 31.47s/eval
+gen 3 | best 734.70 [Rsllo.K5.prz,Rtrlo.K1.tim] | mean 730.84 | unique 10 | evals 36
+  batch 6 genomes @16 seeds | 178.4s | 29.74s/eval
+gen 4 | best 734.70 [Rsllo.K5.prz,Rtrlo.K1.tim] | mean 731.05 | unique 8 | evals 42
+  batch 4 genomes @16 seeds | 139.6s | 34.90s/eval
+gen 5 | best 734.70 [Rsllo.K5.prz,Rtrlo.K1.tim] | mean 731.34 | unique 9 | evals 46
+  batch 7 genomes @16 seeds | 205.7s | 29.38s/eval
+gen 6 | best 734.70 [Rsllo.K5.prz,Rtrlo.K1.tim] | mean 731.46 | unique 9 | evals 53
+  batch 4 genomes @16 seeds | 103.1s | 25.78s/eval
+gen 7 | best 734.70 [Rsllo.K5.prz,Rtrlo.K1.tim] | mean 731.77 | unique 9 | evals 57
+  batch 3 genomes @16 seeds | 88.0s | 29.35s/eval
+gen 8 | best 734.70 [Rsllo.K5.prz,Rtrlo.K1.tim] | mean 732.71 | unique 6 | evals 60
+  batch 2 genomes @16 seeds | 147.7s | 73.87s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 211.6s | 35.27s/eval
+gen 9 | best 734.70 [Rsllo.K5.prz,Rtrlo.K1.tim] | mean 731.16 | unique 9 | evals 68
+  batch 6 genomes @16 seeds | 192.7s | 32.12s/eval
+gen 10 | best 734.70 [Rsllo.K5.prz,Rtrlo.K1.tim] | mean 731.92 | unique 8 | evals 74
+  batch 8 genomes @16 seeds | 268.1s | 33.51s/eval
+gen 11 | best 734.70 [Rsllo.K5.prz,Rtrlo.K1.tim] | mean 732.21 | unique 7 | evals 82
+  batch 5 genomes @16 seeds | 170.9s | 34.18s/eval
+stop: stagnant 10 gens
+gen end | best 734.70 [Rsllo.K5.prz,Rtrlo.K1.tim] | mean 732.87 | evals 87
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @30 seeds | 292.4s | 48.73s/eval
+  727.90 (proxy 734.70) [Rsllo.K5.prz,Rtrlo.K1.tim]
+  728.32 (proxy 733.04) [Rtrlo.K1.s.tim,Rtrlo.K1.tim,s.vfr]
+  729.30 (proxy 732.88) [Rtohi.K1.tim,Rtrlo.K1.s.tim]
+  728.78 (proxy 730.68) [Rtrlo.K2.feas]
+  723.60 (proxy 728.66) [Rtclo.K2.s.feas,Rtohi.K2.tim,Rsllo.K5.prz,Rtrlo.K1.tim,Rtchi.K1.s.feas]
+  728.10 (proxy 726.14) [Rtohi.K1.slk,Rsllo.K5.prz]
+
+CHAMPION train-30 729.30 | evals 93 | terms: Rtohi.K1.tim,Rtrlo.K1.s.tim
+PERF evals 93 | wall 2798s | 30.1s/eval | batch-gpu 2791s

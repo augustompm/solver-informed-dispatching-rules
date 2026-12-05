@@ -1,0 +1,35 @@
+# ga pr04 | universe 29 | seeds neutral (30) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+gen 0 | best 1150.86 [Rscorelo.K3.dsp] | mean 1144.52 | unique 13 | evals 30
+gen 1 | best 1150.86 [Rscorelo.K3.dsp] | mean 1145.18 | unique 11 | evals 35
+gen 2 | best 1150.86 [Rscorelo.K3.dsp] | mean 1146.00 | unique 11 | evals 41
+gen 3 | best 1150.86 [Rscorelo.K3.dsp] | mean 1146.85 | unique 9 | evals 45
+gen 4 | best 1150.86 [Rscorelo.K3.dsp] | mean 1147.26 | unique 9 | evals 50
+gen 5 | best 1150.86 [Rscorelo.K3.dsp] | mean 1147.68 | unique 7 | evals 52
+gen 6 | best 1150.86 [Rscorelo.K3.dsp] | mean 1148.79 | unique 4 | evals 57
+  reinject 2
+  batch 7 genomes @16 seeds | 1737.9s | 248.27s/eval
+gen 7 | best 1150.86 [Rscorelo.K3.dsp] | mean 1148.11 | unique 5 | evals 66
+  batch 2 genomes @16 seeds | 1594.5s | 797.23s/eval
+  reinject 2
+  batch 8 genomes @16 seeds | 2527.6s | 315.95s/eval
+gen 8 | best 1150.86 [Rscorelo.K3.dsp] | mean 1146.83 | unique 5 | evals 76
+  batch 2 genomes @16 seeds | 1147.5s | 573.77s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 1330.4s | 332.59s/eval
+gen 9 | best 1150.86 [Rscorelo.K3.dsp] | mean 1148.18 | unique 5 | evals 82
+  batch 2 genomes @16 seeds | 1768.8s | 884.42s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 1511.6s | 503.87s/eval
+stop: stagnant 10 gens
+gen end | best 1150.86 [Rscorelo.K3.dsp] | mean 1148.09 | evals 87
+
+confirming top-5 at 30 seeds:
+  batch 5 genomes @14 seeds | 2042.5s | 408.51s/eval
+  1142.28 (proxy 1150.86) [Rscorelo.K3.dsp]
+  1144.58 (proxy 1145.63) [Rscorelo.K1.dsp]
+  1138.82 (proxy 1144.31) [Rdurhi.K2.dsp]
+  1135.40 (proxy 1142.84) [Rdurlo.K3.s.cnt,Rtfvlo.K3.s.cnt,Rtrhi.K2.dsp,Rdurhi.K2.dsp,Rscorehi.K2.dsp,Rscorehi.K1.dsp,Rdurlo.K5.dsp,Rdurhi.K3.dsp,Rscorelo.K5.dsp,Rslhi.K3.dsp,s.vfr]
+  1133.04 (proxy 1134.67) [Rtrhi.K2.dsp,Rdurhi.K2.dsp,Rdurhi.K3.dsp,Rscorelo.K1.dsp,Rdurhi.K1.dsp,Rscorelo.K3.dsp,Rscorelo.K5.dsp]
+
+CHAMPION train-30 1144.58 | evals 92 | terms: Rscorelo.K1.dsp
+PERF evals 92 | wall 13663s | 148.5s/eval | batch-gpu 13661s | xcache on reused P 59 C 0 | tail-confirmed 5

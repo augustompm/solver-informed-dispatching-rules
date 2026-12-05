@@ -1,0 +1,39 @@
+# ga rc101 | universe 19 | seeds neutral (20) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 134.6s | 10.36s/eval
+  batch 7 genomes @16 seeds | 68.8s | 9.84s/eval
+gen 0 | best 572.76 [Rtohi.K1.tim] | mean 568.68 | unique 13 | evals 20
+  batch 7 genomes @16 seeds | 110.3s | 15.76s/eval
+gen 1 | best 572.76 [Rtohi.K1.tim] | mean 569.34 | unique 12 | evals 27
+  batch 8 genomes @16 seeds | 111.7s | 13.96s/eval
+gen 2 | best 572.86 [Rdurhi.K5.tim,Rtohi.K1.s.tim] | mean 569.49 | unique 12 | evals 35
+  batch 5 genomes @16 seeds | 80.3s | 16.06s/eval
+gen 3 | best 572.86 [Rdurhi.K5.tim,Rtohi.K1.s.tim] | mean 569.79 | unique 11 | evals 40
+  batch 4 genomes @16 seeds | 74.2s | 18.56s/eval
+gen 4 | best 572.86 [Rdurhi.K5.tim,Rtohi.K1.s.tim] | mean 569.79 | unique 11 | evals 44
+  batch 6 genomes @16 seeds | 100.0s | 16.67s/eval
+gen 5 | best 572.86 [Rdurhi.K5.tim,Rtohi.K1.s.tim] | mean 570.54 | unique 10 | evals 50
+  batch 2 genomes @16 seeds | 33.2s | 16.61s/eval
+gen 6 | best 572.86 [Rdurhi.K5.tim,Rtohi.K1.s.tim] | mean 570.98 | unique 10 | evals 52
+  batch 7 genomes @16 seeds | 110.7s | 15.81s/eval
+gen 7 | best 572.86 [Rdurhi.K5.tim,Rtohi.K1.s.tim] | mean 571.39 | unique 9 | evals 59
+  batch 5 genomes @16 seeds | 81.0s | 16.21s/eval
+gen 8 | best 572.86 [Rdurhi.K5.tim,Rtohi.K1.s.tim] | mean 571.65 | unique 8 | evals 64
+  batch 3 genomes @16 seeds | 49.8s | 16.60s/eval
+gen 9 | best 572.86 [Rdurhi.K5.tim,Rtohi.K1.s.tim] | mean 572.01 | unique 7 | evals 67
+  batch 4 genomes @16 seeds | 67.8s | 16.96s/eval
+gen 10 | best 572.86 [Rdurhi.K5.tim,Rtohi.K1.s.tim] | mean 572.06 | unique 7 | evals 71
+  batch 4 genomes @16 seeds | 59.1s | 14.79s/eval
+gen 11 | best 572.86 [Rdurhi.K5.tim,Rtohi.K1.s.tim] | mean 572.07 | unique 7 | evals 75
+  batch 5 genomes @16 seeds | 84.0s | 16.81s/eval
+stop: stagnant 10 gens
+gen end | best 572.86 [Rdurhi.K5.tim,Rtohi.K1.s.tim] | mean 572.56 | evals 80
+
+confirming top-4 at 30 seeds:
+  batch 4 genomes @30 seeds | 94.5s | 23.62s/eval
+  571.77 (proxy 572.86) [Rdurhi.K5.tim,Rtohi.K1.s.tim]
+  570.50 (proxy 572.48) [Rdurhi.K1.tim,Rslhi.K1.s.tim]
+  567.36 (proxy 572.21) [Rtohi.K1.s.tim]
+  568.10 (proxy 570.73) [Rdurhi.K1.tim,Rslhi.K1.tim,Rtohi.K1.s.tim]
+
+CHAMPION train-30 571.77 | evals 84 | terms: Rdurhi.K5.tim,Rtohi.K1.s.tim
+PERF evals 84 | wall 1267s | 15.1s/eval | batch-gpu 1260s

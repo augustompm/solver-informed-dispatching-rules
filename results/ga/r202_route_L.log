@@ -1,0 +1,56 @@
+# ga r202 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 680 blocks (4 per SM x 170 SMs) of 128 threads
+  batch 13 genomes @16 seeds | 209.6s | 16.13s/eval
+  batch 13 genomes @16 seeds | 203.1s | 15.63s/eval
+  batch 5 genomes @16 seeds | 69.1s | 13.83s/eval
+gen 0 | best 1432.33 [Rtx.K5.feas] | mean 1429.57 | unique 13 | evals 31
+  batch 4 genomes @16 seeds | 57.4s | 14.36s/eval
+gen 1 | best 1433.12 [Rscorehi.K1.feas,Rtx.K2.feas] | mean 1430.48 | unique 11 | evals 35
+  batch 5 genomes @16 seeds | 77.0s | 15.40s/eval
+gen 2 | best 1433.12 [Rscorehi.K1.feas,Rtx.K2.feas] | mean 1431.09 | unique 8 | evals 40
+  batch 2 genomes @16 seeds | 29.7s | 14.87s/eval
+gen 3 | best 1433.12 [Rscorehi.K1.feas,Rtx.K2.feas] | mean 1431.71 | unique 5 | evals 42
+  batch 2 genomes @16 seeds | 46.0s | 23.02s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 91.8s | 18.36s/eval
+gen 4 | best 1433.12 [Rscorehi.K1.feas,Rtx.K2.feas] | mean 1431.65 | unique 5 | evals 49
+  batch 2 genomes @16 seeds | 50.0s | 24.98s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 93.9s | 18.77s/eval
+gen 5 | best 1433.12 [Rscorehi.K1.feas,Rtx.K2.feas] | mean 1432.38 | unique 5 | evals 56
+  batch 2 genomes @16 seeds | 45.7s | 22.83s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 92.2s | 18.45s/eval
+gen 6 | best 1433.12 [Rscorehi.K1.feas,Rtx.K2.feas] | mean 1432.08 | unique 5 | evals 63
+  batch 2 genomes @16 seeds | 44.5s | 22.23s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 87.5s | 17.50s/eval
+gen 7 | best 1433.12 [Rscorehi.K1.feas,Rtx.K2.feas] | mean 1431.57 | unique 4 | evals 70
+  batch 2 genomes @16 seeds | 44.5s | 22.24s/eval
+  reinject 2
+  batch 9 genomes @16 seeds | 153.2s | 17.02s/eval
+gen 8 | best 1433.12 [Rscorehi.K1.feas,Rtx.K2.feas] | mean 1431.60 | unique 4 | evals 81
+  batch 2 genomes @16 seeds | 55.8s | 27.91s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 75.8s | 18.95s/eval
+gen 9 | best 1433.12 [Rscorehi.K1.feas,Rtx.K2.feas] | mean 1431.99 | unique 4 | evals 87
+  batch 2 genomes @16 seeds | 43.3s | 21.64s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 72.9s | 14.58s/eval
+gen 10 | best 1433.12 [Rscorehi.K1.feas,Rtx.K2.feas] | mean 1431.96 | unique 4 | evals 94
+  batch 2 genomes @16 seeds | 42.2s | 21.09s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 92.1s | 23.03s/eval
+stop: stagnant 10 gens
+gen end | best 1433.12 [Rscorehi.K1.feas,Rtx.K2.feas] | mean 1431.85 | evals 100
+
+confirming top-4 at 30 seeds:
+  batch 4 genomes @14 seeds | 72.5s | 18.12s/eval
+  1430.38 (proxy 1433.12) [Rscorehi.K1.feas,Rtx.K2.feas]
+  1430.00 (proxy 1432.33) [Rtx.K5.feas]
+  1430.99 (proxy 1428.33) [Rtx.K3.feas,Rscorehi.K1.feas,Rtx.K5.s.feas,Rtx.K5.feas,Rdurhi.K2.feas]
+  1427.45 (proxy 1427.65) [Rscorelo.K1.s.feas,Rscorehi.K3.s.feas,Rtx.K3.feas,Rtahi.K2.s.feas,Rscorehi.K1.feas,Rtx.K5.feas]
+
+CHAMPION train-30 1430.99 | evals 104 | terms: Rtx.K3.feas,Rscorehi.K1.feas,Rtx.K5.s.feas,Rtx.K5.feas,Rdurhi.K2.feas
+PERF evals 104 | wall 1860s | 17.9s/eval | batch-gpu 1850s | xcache on reused P 0 C 0 | tail-confirmed 4
+WARP_KERNEL seconds 905.245 launches 1219 items 88284672 simulated 80027164 levels 125441 states 2150511516 | A 5.963 B 515.197 C 382.809 D 1.261 | scans over 0.649 of the unvisited

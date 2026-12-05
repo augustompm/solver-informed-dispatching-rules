@@ -1,0 +1,46 @@
+# ga r205 | universe 28 | seeds neutral (29) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 680 blocks (4 per SM x 170 SMs) of 128 threads
+  batch 9 genomes @16 seeds | 159.0s | 17.67s/eval
+gen 0 | best 1457.30 [Rtrhi.K3.feas] | mean 1457.06 | unique 13 | evals 29
+  batch 6 genomes @16 seeds | 113.3s | 18.89s/eval
+gen 1 | best 1457.43 [Rdurhi.K5.s.feas,s.vfr] | mean 1457.11 | unique 13 | evals 35
+  batch 3 genomes @16 seeds | 50.1s | 16.71s/eval
+gen 2 | best 1457.43 [Rdurhi.K5.s.feas,s.vfr] | mean 1457.19 | unique 10 | evals 40
+  batch 2 genomes @16 seeds | 38.3s | 19.16s/eval
+gen 3 | best 1457.49 [Rtrlo.K1.feas,Rtsvlo.K5.maw] | mean 1457.25 | unique 9 | evals 43
+  batch 4 genomes @16 seeds | 86.3s | 21.59s/eval
+gen 4 | best 1457.49 [Rtrlo.K1.feas,Rtsvlo.K5.maw] | mean 1457.28 | unique 8 | evals 48
+  batch 6 genomes @16 seeds | 134.2s | 22.37s/eval
+gen 5 | best 1457.49 [Rtrlo.K1.feas,Rtsvlo.K5.maw] | mean 1457.34 | unique 8 | evals 55
+  batch 6 genomes @16 seeds | 127.4s | 21.24s/eval
+gen 6 | best 1457.49 [Rtrlo.K1.feas,Rtsvlo.K5.maw] | mean 1457.35 | unique 6 | evals 61
+  batch 2 genomes @16 seeds | 51.2s | 25.62s/eval
+  reinject 2
+  batch 8 genomes @16 seeds | 170.2s | 21.28s/eval
+gen 7 | best 1457.49 [Rtrlo.K1.feas,Rtsvlo.K5.maw] | mean 1457.27 | unique 8 | evals 71
+  batch 4 genomes @16 seeds | 87.2s | 21.80s/eval
+gen 8 | best 1457.49 [Rtrlo.K1.feas,Rtsvlo.K5.maw] | mean 1457.27 | unique 8 | evals 76
+  batch 5 genomes @16 seeds | 108.9s | 21.78s/eval
+gen 9 | best 1457.49 [Rtrlo.K1.feas,Rtsvlo.K5.maw] | mean 1457.28 | unique 7 | evals 81
+  batch 5 genomes @16 seeds | 111.7s | 22.33s/eval
+gen 10 | best 1457.49 [Rtrlo.K1.feas,Rtsvlo.K5.maw] | mean 1457.31 | unique 7 | evals 86
+  batch 7 genomes @16 seeds | 145.5s | 20.78s/eval
+gen 11 | best 1457.49 [Rtrlo.K1.feas,Rtsvlo.K5.maw] | mean 1457.31 | unique 7 | evals 93
+  batch 7 genomes @16 seeds | 170.5s | 24.35s/eval
+gen 12 | best 1457.49 [Rtrlo.K1.feas,Rtsvlo.K5.maw] | mean 1457.31 | unique 7 | evals 100
+  batch 3 genomes @16 seeds | 81.7s | 27.24s/eval
+stop: stagnant 10 gens
+gen end | best 1457.49 [Rtrlo.K1.feas,Rtsvlo.K5.maw] | mean 1457.35 | evals 103
+
+confirming top-6 at 30 seeds:
+  batch 4 genomes @14 seeds | 76.5s | 19.11s/eval
+  1457.23 (proxy 1457.49) [Rtrlo.K1.feas,Rtsvlo.K5.maw]
+  1457.05 (proxy 1457.43) [Rdurhi.K5.s.feas,s.vfr]
+  1456.81 (proxy 1457.37) [Rtrhi.K2.feas,Rtrhi.K3.feas,Rtsvlo.K5.maw,s.sat]
+  1457.40 (proxy 1457.35) [Rtrhi.K2.feas,s.vfr]
+  1456.99 (proxy 1457.30) [Rtrhi.K3.feas]
+  1457.25 (proxy 1457.30) [s.vfr]
+
+CHAMPION train-30 1457.40 | evals 109 | terms: Rtrhi.K2.feas,s.vfr
+PERF evals 109 | wall 1722s | 15.8s/eval | batch-gpu 1712s | xcache on reused P 26 C 2 | tail-confirmed 4
+WARP_KERNEL seconds 773.004 launches 848 items 68665856 simulated 64593511 levels 87344 states 1598585653 | A 4.524 B 375.961 C 391.443 D 1.066 | scans over 0.606 of the unvisited

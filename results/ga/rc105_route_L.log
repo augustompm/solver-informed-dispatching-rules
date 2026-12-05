@@ -1,0 +1,44 @@
+# ga rc105 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 143.8s | 11.06s/eval
+  batch 13 genomes @16 seeds | 145.6s | 11.20s/eval
+  batch 5 genomes @16 seeds | 47.1s | 9.42s/eval
+gen 0 | best 620.49 [Rtx.K3.prz] | mean 615.79 | unique 13 | evals 31
+  batch 7 genomes @16 seeds | 114.0s | 16.28s/eval
+gen 1 | best 620.49 [Rtx.K3.prz] | mean 615.83 | unique 12 | evals 38
+  batch 3 genomes @16 seeds | 42.2s | 14.07s/eval
+gen 2 | best 620.49 [Rtx.K3.prz] | mean 616.02 | unique 11 | evals 41
+  batch 2 genomes @16 seeds | 47.3s | 23.64s/eval
+gen 3 | best 620.49 [Rtx.K3.prz] | mean 617.60 | unique 7 | evals 43
+  batch 6 genomes @16 seeds | 105.7s | 17.62s/eval
+gen 4 | best 620.49 [Rtx.K3.prz] | mean 617.99 | unique 8 | evals 49
+  batch 4 genomes @16 seeds | 99.3s | 24.82s/eval
+gen 5 | best 620.49 [Rtx.K3.prz] | mean 618.87 | unique 7 | evals 53
+  batch 7 genomes @16 seeds | 108.1s | 15.44s/eval
+gen 6 | best 620.49 [Rtx.K3.prz] | mean 619.38 | unique 5 | evals 60
+  batch 2 genomes @16 seeds | 74.1s | 37.07s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 123.9s | 20.66s/eval
+gen 7 | best 620.49 [Rtx.K3.prz] | mean 618.73 | unique 5 | evals 68
+  batch 2 genomes @16 seeds | 78.6s | 39.32s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 134.7s | 22.44s/eval
+gen 8 | best 620.49 [Rtx.K3.prz] | mean 618.39 | unique 5 | evals 76
+  batch 2 genomes @16 seeds | 73.1s | 36.53s/eval
+  reinject 2
+  batch 7 genomes @16 seeds | 124.8s | 17.83s/eval
+gen 9 | best 620.49 [Rtx.K3.prz] | mean 619.15 | unique 4 | evals 85
+  batch 2 genomes @16 seeds | 69.6s | 34.80s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 88.5s | 22.12s/eval
+stop: stagnant 10 gens
+gen end | best 620.49 [Rtx.K3.prz] | mean 619.53 | evals 91
+
+confirming top-4 at 30 seeds:
+  batch 4 genomes @30 seeds | 145.3s | 36.32s/eval
+  618.88 (proxy 620.49) [Rtx.K3.prz]
+  616.26 (proxy 619.36) [Rtx.K3.prz,Rtx.K3.s.prz,Rtalo.K1.paw,Rtclo.K3.s.tim,Rtclo.K2.s.tim,Rtrhi.K5.prz,Rtx.K1.s.tim,Rtolo.K5.paw]
+  616.80 (proxy 619.22) [Rtx.K1.s.tim]
+  612.48 (proxy 613.01) [Rtx.K2.s.tim,Rtx.K5.prz,Rtx.K3.s.prz,Rtalo.K1.s.slk,Rtclo.K3.prz,s.sat,s.nfe]
+
+CHAMPION train-30 618.88 | evals 95 | terms: Rtx.K3.prz
+PERF evals 95 | wall 1772s | 18.7s/eval | batch-gpu 1766s

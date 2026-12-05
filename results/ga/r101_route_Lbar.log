@@ -1,0 +1,35 @@
+# ga r101 | universe 3 | seeds neutral (4) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 7 genomes @16 seeds | 68.3s | 9.76s/eval
+gen 0 | best 441.12 [s.vfr] | mean 439.54 | unique 7 | evals 7
+  batch 1 genomes @16 seeds | 22.8s | 22.77s/eval
+gen 1 | best 442.59 [s.sat,s.nfe] | mean 440.63 | unique 6 | evals 8
+  reinject 2
+gen 2 | best 442.59 [s.sat,s.nfe] | mean 440.99 | unique 5 | evals 8
+  reinject 2
+gen 3 | best 442.59 [s.sat,s.nfe] | mean 440.84 | unique 4 | evals 8
+  reinject 2
+gen 4 | best 442.59 [s.sat,s.nfe] | mean 440.84 | unique 5 | evals 8
+  reinject 2
+gen 5 | best 442.59 [s.sat,s.nfe] | mean 441.11 | unique 4 | evals 8
+  reinject 2
+gen 6 | best 442.59 [s.sat,s.nfe] | mean 441.14 | unique 4 | evals 8
+  reinject 2
+gen 7 | best 442.59 [s.sat,s.nfe] | mean 441.22 | unique 4 | evals 8
+  reinject 2
+gen 8 | best 442.59 [s.sat,s.nfe] | mean 441.40 | unique 4 | evals 8
+  reinject 2
+gen 9 | best 442.59 [s.sat,s.nfe] | mean 441.48 | unique 4 | evals 8
+  reinject 2
+gen 10 | best 442.59 [s.sat,s.nfe] | mean 441.85 | unique 3 | evals 8
+  reinject 2
+stop: stagnant 10 gens
+gen end | best 442.59 [s.sat,s.nfe] | mean 441.73 | evals 8
+
+confirming top-3 at 30 seeds:
+  batch 3 genomes @30 seeds | 59.0s | 19.68s/eval
+  440.79 (proxy 442.59) [s.sat,s.nfe]
+  439.01 (proxy 441.12) [s.vfr]
+  440.81 (proxy 440.69) [(base)]
+
+CHAMPION train-30 440.81 | evals 11 | terms: (base)
+PERF evals 11 | wall 151s | 13.7s/eval | batch-gpu 150s

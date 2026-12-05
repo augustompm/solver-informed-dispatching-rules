@@ -1,0 +1,1 @@
+pr01 route_L train30 route_L 584.46 route_Lbar 576.98 set_L 572.52 set_Lbar 574.03 terms Rtx.K5.prz,Rtclo.K5.paw,Rtx.K2.dsp,Rtsvhi.K3.s.tim,Rtfvlo.K5.prz,Rtclo.K2.maw,Rtfvhi.K2.tim

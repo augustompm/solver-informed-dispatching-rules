@@ -1,0 +1,39 @@
+# ga r104 | universe 24 | seeds neutral (25) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 249.0s | 19.15s/eval
+  batch 12 genomes @16 seeds | 213.2s | 17.77s/eval
+gen 0 | best 718.39 [Rscorehi.K1.prz] | mean 713.60 | unique 13 | evals 25
+  batch 6 genomes @16 seeds | 179.1s | 29.85s/eval
+gen 1 | best 718.39 [Rscorehi.K1.prz] | mean 714.39 | unique 11 | evals 31
+  batch 6 genomes @16 seeds | 191.5s | 31.92s/eval
+gen 2 | best 718.39 [Rscorehi.K1.prz] | mean 714.39 | unique 11 | evals 37
+  batch 3 genomes @16 seeds | 123.7s | 41.23s/eval
+gen 3 | best 718.39 [Rscorehi.K1.prz] | mean 714.62 | unique 10 | evals 40
+  batch 6 genomes @16 seeds | 178.8s | 29.80s/eval
+gen 4 | best 718.39 [Rscorehi.K1.prz] | mean 714.91 | unique 10 | evals 46
+  batch 6 genomes @16 seeds | 221.2s | 36.87s/eval
+gen 5 | best 718.39 [Rscorehi.K1.prz] | mean 715.08 | unique 9 | evals 52
+  batch 2 genomes @16 seeds | 84.6s | 42.28s/eval
+gen 6 | best 718.39 [Rscorehi.K1.prz] | mean 715.87 | unique 7 | evals 54
+  batch 7 genomes @16 seeds | 213.7s | 30.53s/eval
+gen 7 | best 718.39 [Rscorehi.K1.prz] | mean 715.87 | unique 7 | evals 61
+  batch 2 genomes @16 seeds | 72.9s | 36.43s/eval
+gen 8 | best 718.39 [Rscorehi.K1.prz] | mean 715.87 | unique 7 | evals 63
+  batch 2 genomes @16 seeds | 92.7s | 46.36s/eval
+gen 9 | best 718.39 [Rscorehi.K1.prz] | mean 716.84 | unique 4 | evals 65
+  batch 2 genomes @16 seeds | 200.8s | 100.41s/eval
+  reinject 2
+  batch 8 genomes @16 seeds | 391.6s | 48.96s/eval
+stop: stagnant 10 gens
+gen end | best 718.39 [Rscorehi.K1.prz] | mean 714.92 | evals 75
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @30 seeds | 499.4s | 83.24s/eval
+  714.29 (proxy 718.39) [Rscorehi.K1.prz]
+  710.24 (proxy 715.01) [Rtolo.K2.tim,Rscorehi.K1.prz,Rslhi.K1.s.slk,s.vfr]
+  712.96 (proxy 714.55) [Rtolo.K2.tim]
+  714.10 (proxy 713.99) [Rdurhi.K3.s.feas,Rscorehi.K1.prz]
+  702.13 (proxy 704.77) [Rtahi.K1.feas,Rdurhi.K2.tim,Rdurhi.K5.s.cnt,Rslhi.K3.feas,Rtsvlo.K1.s.slk,Rtrhi.K3.s.cnt,Rslhi.K1.s.slk,Rdurhi.K1.tim,Rslhi.K2.feas,s.sat]
+  704.73 (proxy 698.55) [Rdurhi.K3.s.feas,Rdurhi.K5.s.cnt,Rtolo.K5.s.cnt,Rscorehi.K1.s.prz,Rslhi.K3.feas,Rslhi.K1.s.slk,Rtrlo.K1.feas,Rdurhi.K1.tim,Rslhi.K2.s.slk,s.sat,s.nfe]
+
+CHAMPION train-30 714.29 | evals 81 | terms: Rscorehi.K1.prz
+PERF evals 81 | wall 2919s | 36.0s/eval | batch-gpu 2912s

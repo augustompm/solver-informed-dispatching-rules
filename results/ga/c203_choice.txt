@@ -1,0 +1,1 @@
+c203 set_L train30 route_L 1789.48 route_Lbar 1787.97 set_L 1790.56 set_Lbar 1790.28 terms Rslhi.K1.s.tim,Rscorelo.K5.s.tim,s.vfr

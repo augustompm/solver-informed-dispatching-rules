@@ -1,0 +1,55 @@
+# ga pr15 | universe 22 | seeds neutral (23) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 680 blocks (4 per SM x 170 SMs) of 128 threads
+  batch 13 genomes @16 seeds | 347.5s | 26.73s/eval
+  batch 10 genomes @16 seeds | 226.3s | 22.63s/eval
+gen 0 | best 1479.60 [Rtchi.K5.dsp] | mean 1469.45 | unique 13 | evals 23
+  batch 3 genomes @16 seeds | 72.5s | 24.18s/eval
+gen 1 | best 1479.60 [Rtchi.K5.dsp] | mean 1473.01 | unique 7 | evals 26
+  batch 6 genomes @16 seeds | 206.0s | 34.33s/eval
+gen 2 | best 1479.60 [Rtchi.K5.dsp] | mean 1474.32 | unique 6 | evals 32
+  batch 2 genomes @16 seeds | 76.2s | 38.12s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 115.0s | 28.74s/eval
+gen 3 | best 1479.60 [Rtchi.K5.dsp] | mean 1474.13 | unique 6 | evals 38
+  batch 2 genomes @16 seeds | 91.7s | 45.85s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 159.1s | 39.78s/eval
+gen 4 | best 1479.60 [Rtchi.K5.dsp] | mean 1473.90 | unique 6 | evals 44
+  batch 2 genomes @16 seeds | 77.9s | 38.93s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 181.4s | 30.23s/eval
+gen 5 | best 1479.60 [Rtchi.K5.dsp] | mean 1474.85 | unique 6 | evals 52
+  batch 2 genomes @16 seeds | 84.3s | 42.17s/eval
+  reinject 2
+  batch 7 genomes @16 seeds | 257.4s | 36.77s/eval
+gen 6 | best 1479.60 [Rtchi.K5.dsp] | mean 1475.04 | unique 6 | evals 61
+  batch 2 genomes @16 seeds | 81.7s | 40.84s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 173.8s | 28.97s/eval
+gen 7 | best 1479.60 [Rtchi.K5.dsp] | mean 1475.85 | unique 6 | evals 69
+  batch 2 genomes @16 seeds | 103.7s | 51.87s/eval
+  reinject 2
+  batch 7 genomes @16 seeds | 282.3s | 40.33s/eval
+gen 8 | best 1479.60 [Rtchi.K5.dsp] | mean 1475.69 | unique 6 | evals 78
+  batch 2 genomes @16 seeds | 71.7s | 35.86s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 178.2s | 35.65s/eval
+gen 9 | best 1479.60 [Rtchi.K5.dsp] | mean 1475.65 | unique 6 | evals 85
+  batch 2 genomes @16 seeds | 96.7s | 48.37s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 258.6s | 43.11s/eval
+stop: stagnant 10 gens
+gen end | best 1479.60 [Rtchi.K5.dsp] | mean 1474.20 | evals 93
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @14 seeds | 180.8s | 30.13s/eval
+  1467.02 (proxy 1479.60) [Rtchi.K5.dsp]
+  1464.08 (proxy 1475.17) [Rtfvlo.K1.paw,Rdurlo.K1.paw,s.sat,s.vfr,s.nfe]
+  1463.47 (proxy 1474.08) [s.sat,s.vfr]
+  1466.08 (proxy 1470.28) [Rtohi.K3.s.feas]
+  1460.05 (proxy 1461.77) [Rtfvlo.K1.paw,Rtrhi.K1.paw,Rtfvhi.K1.paw,Rtahi.K1.dsp,Rscorehi.K2.dsp,Rdurlo.K2.paw,Rtrhi.K1.dsp,Rdurlo.K1.paw,Rtrhi.K2.dsp,Rtrhi.K3.dsp,s.nfe]
+  1448.82 (proxy 1446.57) [Rtfvlo.K1.paw,Rtrhi.K1.paw,Rtfvhi.K1.paw,Rtahi.K1.dsp,Rtsvhi.K1.dsp,Rscorehi.K1.dsp,Rtfvhi.K1.dsp,Rdurlo.K2.paw,Rtchi.K2.dsp,Rtrhi.K3.dsp,Rtrhi.K5.dsp,s.vfr]
+
+CHAMPION train-30 1467.02 | evals 99 | terms: Rtchi.K5.dsp
+PERF evals 99 | wall 3329s | 33.6s/eval | batch-gpu 3323s | xcache on reused P 0 C 0 | tail-confirmed 6
+WARP_KERNEL seconds 2789.761 launches 1113 items 83806464 simulated 72987695 levels 108029 states 1435496048 | A 10.474 B 1899.131 C 878.700 D 1.445 | scans over 0.695 of the unvisited

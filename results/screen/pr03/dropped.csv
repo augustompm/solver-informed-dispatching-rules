@@ -1,0 +1,84 @@
+cell,reason,ref
+Rscorehi.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rscorehi.K5.feas,constant within every decision,
+Rscorehi.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rscorehi.K5.s.feas,constant within every decision,
+Rscorelo.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rscorelo.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rdurhi.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rdurhi.K5.feas,constant within every decision,
+Rdurhi.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rdurhi.K5.s.feas,constant within every decision,
+Rdurlo.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rdurlo.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rtohi.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rtohi.K5.feas,constant within every decision,
+Rtohi.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rtohi.K5.s.feas,constant within every decision,
+Rtolo.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rtolo.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rtchi.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rtchi.K5.feas,constant within every decision,
+Rtchi.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rtchi.K5.s.feas,constant within every decision,
+Rtclo.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rtclo.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rtahi.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rtahi.K5.feas,constant within every decision,
+Rtahi.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rtahi.K5.s.feas,constant within every decision,
+Rtalo.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rtalo.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rtrhi.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rtrhi.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rtrlo.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rtrlo.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rtsvhi.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rtsvhi.K2.cnt,equal at every row to,Rtahi.K2.cnt
+Rtsvhi.K5.slk,equal at every row to,Rtsvhi.K3.slk
+Rtsvhi.K5.feas,constant within every decision,
+Rtsvhi.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rtsvhi.K2.s.cnt,equal at every row to,Rtahi.K2.s.cnt
+Rtsvhi.K3.s.feas,equal at every row to,Rtsvhi.K3.feas
+Rtsvhi.K5.s.slk,equal at every row to,Rtsvhi.K3.s.slk
+Rtsvhi.K5.s.feas,constant within every decision,
+Rtsvlo.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rtsvlo.K2.cnt,equal at every row to,Rtalo.K2.cnt
+Rtsvlo.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rtsvlo.K2.s.cnt,equal at every row to,Rtalo.K2.s.cnt
+Rtfvhi.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rtfvhi.K3.feas,constant within every decision,
+Rtfvhi.K5.prz,equal at every row to,Rtfvhi.K3.prz
+Rtfvhi.K5.cnt,equal at every row to,Rtfvhi.K3.cnt
+Rtfvhi.K5.tim,equal at every row to,Rtfvhi.K3.tim
+Rtfvhi.K5.slk,equal at every row to,Rtfvhi.K3.slk
+Rtfvhi.K5.feas,constant within every decision,
+Rtfvhi.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rtfvhi.K3.s.feas,constant within every decision,
+Rtfvhi.K5.s.prz,equal at every row to,Rtfvhi.K3.s.prz
+Rtfvhi.K5.s.cnt,equal at every row to,Rtfvhi.K3.s.cnt
+Rtfvhi.K5.s.tim,equal at every row to,Rtfvhi.K3.s.tim
+Rtfvhi.K5.s.slk,equal at every row to,Rtfvhi.K3.s.slk
+Rtfvhi.K5.s.feas,constant within every decision,
+Rtfvlo.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rtfvlo.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rslhi.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rslhi.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rsllo.K1.cnt,equal at every row to,Rtx.K1.cnt
+Rsllo.K1.s.cnt,equal at every row to,Rtx.K1.s.cnt
+Rtfvhi.K5.maw,equal at every row to,Rtfvhi.K3.maw
+Rtfvhi.K5.paw,equal at every row to,Rtfvhi.K3.paw
+Rtfvhi.K5.dsp,equal at every row to,Rtfvhi.K3.dsp
+Rdurlo.K1.dsp,same ordering as a base terminal,DUR (0.0464)
+Rscorelo.K2.cnt,same ordering as a kept cell of its group,Rdurlo.K2.cnt
+Rscorelo.K2.s.cnt,same ordering as a kept cell of its group,Rdurlo.K2.cnt
+Rdurlo.K2.s.cnt,same ordering as a kept cell of its group,Rdurlo.K2.cnt
+Rtfvlo.K2.s.cnt,same ordering as a kept cell of its group,Rdurlo.K2.cnt
+Rtahi.K3.s.feas,same ordering as a kept cell of its group,Rdurhi.K3.s.feas
+Rtsvhi.K3.feas,same ordering as a kept cell of its group,Rdurhi.K3.s.feas
+Rtalo.K3.cnt,same ordering as a kept cell of its group,Rtfvlo.K3.cnt
+Rtsvhi.K5.tim,same ordering as a kept cell of its group,Rtsvhi.K2.tim
+Rtsvhi.K5.s.tim,same ordering as a kept cell of its group,Rtsvhi.K2.s.tim
+Rdurhi.K5.maw,same ordering as a kept cell of its group,Rdurhi.K3.paw
+Rdurhi.K5.paw,same ordering as a kept cell of its group,Rdurhi.K3.paw
+Rtchi.K2.dsp,same ordering as a kept cell of its group,Rtchi.K5.dsp

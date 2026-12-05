@@ -1,0 +1,106 @@
+{
+ "inst": "c101",
+ "m": 3,
+ "scale": 100,
+ "prize_scale": 1000000,
+ "seeds": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "iterations": 100000,
+ "routes": [
+  {
+   "path": "results/refset/c101/c101_cuopt_route_900.json",
+   "source": "stage1_cuopt",
+   "seed": null,
+   "iterations": null,
+   "served": 32,
+   "skipped": 0,
+   "prize_det": 810.0,
+   "ends": [
+    1179.3,
+    1115.81,
+    1170.52
+   ],
+   "sha256_16": "d4b33ed2a7261779"
+  },
+  {
+   "path": "results/refset/c101/c101_pyvrp_route.json",
+   "source": "stage1_pyvrp",
+   "seed": null,
+   "iterations": null,
+   "served": 32,
+   "skipped": 0,
+   "prize_det": 810.0,
+   "ends": [
+    1170.52,
+    1179.3,
+    1115.81
+   ],
+   "sha256_16": "f5bf8c41d7b43cd3"
+  },
+  {
+   "path": "results/refset/c101/c101_pyvrp_seed1_it100000.json",
+   "source": "pyvrp",
+   "seed": 1,
+   "iterations": 100000,
+   "served": 32,
+   "skipped": 0,
+   "prize_det": 810.0,
+   "ends": [
+    1115.81,
+    1179.3,
+    1170.52
+   ],
+   "sha256_16": "3304e28eb4559af4"
+  },
+  {
+   "path": "results/refset/c101/c101_pyvrp_seed2_it100000.json",
+   "source": "pyvrp",
+   "seed": 2,
+   "iterations": 100000,
+   "served": 32,
+   "skipped": 0,
+   "prize_det": 810.0,
+   "ends": [
+    1170.52,
+    1179.3,
+    1115.81
+   ],
+   "sha256_16": "1e7d545c961f7dc5"
+  },
+  {
+   "path": "results/refset/c101/c101_pyvrp_seed3_it100000.json",
+   "source": "pyvrp",
+   "seed": 3,
+   "iterations": 100000,
+   "served": 32,
+   "skipped": 0,
+   "prize_det": 810.0,
+   "ends": [
+    1115.81,
+    1179.3,
+    1170.52
+   ],
+   "sha256_16": "c0024ad8f428131d"
+  },
+  {
+   "path": "results/refset/c101/c101_pyvrp_seed4_it100000.json",
+   "source": "pyvrp",
+   "seed": 4,
+   "iterations": 100000,
+   "served": 32,
+   "skipped": 0,
+   "prize_det": 810.0,
+   "ends": [
+    1170.52,
+    1179.3,
+    1115.81
+   ],
+   "sha256_16": "4b7b92d34fe4a65c"
+  }
+ ],
+ "sha256_16": "b63c63842adfb695"
+}

@@ -1,0 +1,39 @@
+# ga r105 | universe 29 | seeds neutral (30) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 146.8s | 11.29s/eval
+  batch 13 genomes @16 seeds | 160.2s | 12.33s/eval
+  batch 4 genomes @16 seeds | 36.7s | 9.17s/eval
+gen 0 | best 558.91 [Rtsvlo.K5.maw] | mean 557.46 | unique 13 | evals 30
+  batch 4 genomes @16 seeds | 61.2s | 15.30s/eval
+gen 1 | best 558.91 [Rtsvlo.K5.maw] | mean 557.61 | unique 12 | evals 34
+  batch 4 genomes @16 seeds | 63.5s | 15.86s/eval
+gen 2 | best 558.91 [Rtsvlo.K5.maw] | mean 558.09 | unique 10 | evals 38
+  batch 3 genomes @16 seeds | 44.9s | 14.98s/eval
+gen 3 | best 558.91 [Rtsvlo.K5.maw] | mean 558.21 | unique 8 | evals 41
+  batch 3 genomes @16 seeds | 56.6s | 18.88s/eval
+gen 4 | best 558.91 [Rtsvlo.K5.maw] | mean 558.21 | unique 8 | evals 44
+  batch 5 genomes @16 seeds | 64.3s | 12.85s/eval
+gen 5 | best 558.91 [Rtsvlo.K5.maw] | mean 558.28 | unique 7 | evals 49
+  batch 6 genomes @16 seeds | 91.9s | 15.32s/eval
+gen 6 | best 558.91 [Rtsvlo.K5.maw] | mean 558.28 | unique 7 | evals 55
+  batch 3 genomes @16 seeds | 60.0s | 20.01s/eval
+gen 7 | best 558.91 [Rtsvlo.K5.maw] | mean 558.42 | unique 6 | evals 58
+  batch 2 genomes @16 seeds | 53.5s | 26.75s/eval
+  reinject 2
+  batch 7 genomes @16 seeds | 115.4s | 16.49s/eval
+gen 8 | best 558.91 [Rtsvlo.K5.maw] | mean 557.72 | unique 7 | evals 67
+  batch 5 genomes @16 seeds | 84.2s | 16.85s/eval
+gen 9 | best 558.91 [Rtsvlo.K5.maw] | mean 558.21 | unique 7 | evals 72
+  batch 4 genomes @16 seeds | 64.8s | 16.19s/eval
+stop: stagnant 10 gens
+gen end | best 558.91 [Rtsvlo.K5.maw] | mean 558.31 | evals 76
+
+confirming top-5 at 30 seeds:
+  batch 5 genomes @30 seeds | 151.5s | 30.30s/eval
+  557.74 (proxy 558.91) [Rtsvlo.K5.maw]
+  559.08 (proxy 558.80) [Rscorelo.K1.s.slk]
+  555.04 (proxy 558.64) [Rscorelo.K1.paw]
+  555.80 (proxy 556.91) [Rtrhi.K1.slk,Rtolo.K5.s.slk,Rtsvlo.K5.maw,Rsllo.K2.slk,Rtx.K2.s.tim,Rtsvlo.K5.slk,Rtsvlo.K2.maw,s.sat]
+  553.96 (proxy 554.34) [Rtx.K3.s.tim,Rtolo.K5.s.slk,Rtsvlo.K5.maw,Rtsvlo.K5.paw,Rsllo.K2.slk,Rsllo.K1.slk,Rtsvlo.K2.maw,Rtsvlo.K1.slk,s.sat]
+
+CHAMPION train-30 559.08 | evals 81 | terms: Rscorelo.K1.s.slk
+PERF evals 81 | wall 1261s | 15.6s/eval | batch-gpu 1256s

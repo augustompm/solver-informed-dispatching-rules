@@ -1,0 +1,40 @@
+# ga r201 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 680 blocks (4 per SM x 170 SMs) of 128 threads
+  batch 13 genomes @16 seeds | 140.3s | 10.79s/eval
+  batch 13 genomes @16 seeds | 146.1s | 11.24s/eval
+  batch 5 genomes @16 seeds | 57.3s | 11.47s/eval
+gen 0 | best 1382.54 [Rtahi.K1.s.prz] | mean 1373.14 | unique 13 | evals 31
+  batch 5 genomes @16 seeds | 53.2s | 10.64s/eval
+gen 1 | best 1382.54 [Rtahi.K1.s.prz] | mean 1374.42 | unique 12 | evals 36
+  batch 5 genomes @16 seeds | 58.1s | 11.62s/eval
+gen 2 | best 1382.54 [Rtahi.K1.s.prz] | mean 1374.67 | unique 11 | evals 41
+  batch 2 genomes @16 seeds | 20.6s | 10.30s/eval
+gen 3 | best 1382.54 [Rtahi.K1.s.prz] | mean 1374.85 | unique 10 | evals 43
+  batch 4 genomes @16 seeds | 46.7s | 11.67s/eval
+gen 4 | best 1382.54 [Rtahi.K1.s.prz] | mean 1375.00 | unique 9 | evals 47
+  batch 4 genomes @16 seeds | 42.8s | 10.69s/eval
+gen 5 | best 1382.54 [Rtahi.K1.s.prz] | mean 1375.00 | unique 9 | evals 51
+  batch 5 genomes @16 seeds | 58.2s | 11.64s/eval
+gen 6 | best 1382.54 [Rtahi.K1.s.prz] | mean 1375.93 | unique 8 | evals 56
+  batch 3 genomes @16 seeds | 38.5s | 12.84s/eval
+gen 7 | best 1382.54 [Rtahi.K1.s.prz] | mean 1376.49 | unique 8 | evals 59
+  batch 7 genomes @16 seeds | 85.8s | 12.25s/eval
+gen 8 | best 1382.54 [Rtahi.K1.s.prz] | mean 1376.73 | unique 7 | evals 66
+  batch 7 genomes @16 seeds | 70.9s | 10.13s/eval
+gen 9 | best 1382.54 [Rtahi.K1.s.prz] | mean 1376.80 | unique 7 | evals 73
+  batch 2 genomes @16 seeds | 19.0s | 9.51s/eval
+stop: stagnant 10 gens
+gen end | best 1382.54 [Rtahi.K1.s.prz] | mean 1377.93 | evals 75
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @14 seeds | 56.7s | 9.46s/eval
+  1377.96 (proxy 1382.54) [Rtahi.K1.s.prz]
+  1375.40 (proxy 1380.60) [Rtahi.K1.prz,Rtahi.K1.s.prz,Rdurhi.K3.slk]
+  1370.82 (proxy 1377.43) [Rtrhi.K3.paw,Rtahi.K1.s.prz]
+  1372.46 (proxy 1376.26) [Rtahi.K1.s.prz,Rscorehi.K2.s.tim,Rscorehi.K3.tim]
+  1371.46 (proxy 1373.48) [Rscorehi.K1.s.tim]
+  1370.48 (proxy 1372.88) [Rdurhi.K2.slk]
+
+CHAMPION train-30 1377.96 | evals 81 | terms: Rtahi.K1.s.prz
+PERF evals 81 | wall 901s | 11.1s/eval | batch-gpu 894s | xcache on reused P 0 C 0 | tail-confirmed 6
+WARP_KERNEL seconds 325.584 launches 742 items 68452608 simulated 61201431 levels 73803 states 1168423749 | A 3.102 B 137.906 C 183.822 D 0.744 | scans over 0.538 of the unvisited

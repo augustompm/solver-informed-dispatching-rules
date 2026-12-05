@@ -1,0 +1,49 @@
+# ga c102 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 144 blocks (4 per SM x 36 SMs) of 128 threads
+  batch 13 genomes @16 seeds | 176.2s | 13.55s/eval
+  batch 13 genomes @16 seeds | 175.1s | 13.47s/eval
+  batch 5 genomes @16 seeds | 52.5s | 10.51s/eval
+gen 0 | best 860.64 [Rtahi.K5.tim] | mean 857.30 | unique 13 | evals 31
+  batch 6 genomes @16 seeds | 106.0s | 17.67s/eval
+gen 1 | best 860.64 [Rtahi.K5.tim] | mean 858.11 | unique 10 | evals 37
+  batch 6 genomes @16 seeds | 136.3s | 22.71s/eval
+gen 2 | best 860.64 [Rtahi.K5.tim] | mean 858.94 | unique 8 | evals 43
+  batch 4 genomes @16 seeds | 106.1s | 26.52s/eval
+gen 3 | best 860.64 [Rtahi.K5.tim] | mean 859.42 | unique 6 | evals 47
+  batch 2 genomes @16 seeds | 37.6s | 18.81s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 124.6s | 31.14s/eval
+gen 4 | best 860.64 [Rtahi.K5.tim] | mean 858.13 | unique 7 | evals 53
+  batch 4 genomes @16 seeds | 118.6s | 29.65s/eval
+gen 5 | best 860.64 [Rtahi.K5.tim] | mean 858.75 | unique 7 | evals 57
+  batch 6 genomes @16 seeds | 142.8s | 23.80s/eval
+gen 6 | best 860.64 [Rtahi.K5.tim] | mean 859.46 | unique 6 | evals 63
+  batch 2 genomes @16 seeds | 34.5s | 17.26s/eval
+  reinject 2
+  batch 7 genomes @16 seeds | 149.7s | 21.38s/eval
+gen 7 | best 860.64 [Rtahi.K5.tim] | mean 858.89 | unique 6 | evals 72
+  batch 2 genomes @16 seeds | 101.9s | 50.93s/eval
+  reinject 2
+  batch 8 genomes @16 seeds | 265.4s | 33.17s/eval
+gen 8 | best 860.64 [Rtahi.K5.tim] | mean 859.22 | unique 6 | evals 82
+  batch 2 genomes @16 seeds | 49.6s | 24.79s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 128.1s | 21.35s/eval
+gen 9 | best 860.64 [Rtahi.K5.tim] | mean 859.31 | unique 6 | evals 90
+  batch 2 genomes @16 seeds | 89.4s | 44.71s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 57.4s | 14.36s/eval
+stop: stagnant 10 gens
+gen end | best 860.64 [Rtahi.K5.tim] | mean 858.78 | evals 96
+
+confirming top-5 at 30 seeds:
+  batch 5 genomes @14 seeds | 111.6s | 22.31s/eval
+  858.19 (proxy 860.64) [Rtahi.K5.tim]
+  857.53 (proxy 859.72) [Rtahi.K5.tim,s.nfe]
+  858.70 (proxy 859.48) [Rtrhi.K1.tim,s.sat]
+  851.41 (proxy 849.92) [Rtrhi.K1.tim,Rtolo.K2.s.slk,Rtahi.K3.tim]
+  851.10 (proxy 849.26) [Rtrhi.K1.s.tim,Rdurhi.K3.s.slk,Rscorelo.K3.tim,Rscorelo.K5.tim,Rtrhi.K2.s.tim,Rslhi.K2.paw,Rtahi.K5.tim,Rtrhi.K3.s.tim,s.sat]
+
+CHAMPION train-30 858.70 | evals 101 | terms: Rtrhi.K1.tim,s.sat
+PERF evals 101 | wall 2169s | 21.5s/eval | batch-gpu 2163s | xcache on reused P 0 C 0 | tail-confirmed 5
+WARP_KERNEL seconds 774.437 launches 1007 items 85619072 simulated 71779481 levels 41833 states 511795487 | A 6.714 B 494.978 C 271.730 D 0.989 | scans over 0.463 of the unvisited

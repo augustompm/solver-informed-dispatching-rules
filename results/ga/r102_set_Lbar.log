@@ -1,0 +1,49 @@
+# ga r102 | universe 19 | seeds neutral (20) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+  batch 13 genomes @16 seeds | 290.1s | 22.31s/eval
+  batch 2 genomes @16 seeds | 49.9s | 24.96s/eval
+gen 0 | best 617.86 [(base)] | mean 612.43 | unique 13 | evals 20
+  batch 5 genomes @16 seeds | 169.3s | 33.85s/eval
+gen 1 | best 617.86 [(base)] | mean 614.53 | unique 9 | evals 25
+  batch 5 genomes @16 seeds | 154.3s | 30.87s/eval
+gen 2 | best 617.86 [(base)] | mean 615.59 | unique 7 | evals 30
+  batch 2 genomes @16 seeds | 82.0s | 41.01s/eval
+gen 3 | best 617.86 [(base)] | mean 616.61 | unique 5 | evals 32
+  batch 2 genomes @16 seeds | 130.7s | 65.36s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 134.5s | 44.84s/eval
+gen 4 | best 617.86 [(base)] | mean 615.25 | unique 6 | evals 37
+  batch 2 genomes @16 seeds | 157.4s | 78.70s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 162.0s | 40.49s/eval
+gen 5 | best 617.86 [(base)] | mean 615.72 | unique 6 | evals 43
+  batch 2 genomes @16 seeds | 135.8s | 67.89s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 170.8s | 56.93s/eval
+gen 6 | best 617.86 [(base)] | mean 615.10 | unique 6 | evals 48
+  batch 2 genomes @16 seeds | 123.9s | 61.94s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 82.4s | 41.18s/eval
+gen 7 | best 617.86 [(base)] | mean 616.79 | unique 4 | evals 52
+  batch 2 genomes @16 seeds | 154.8s | 77.42s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 103.0s | 51.51s/eval
+gen 8 | best 617.86 [(base)] | mean 616.32 | unique 4 | evals 56
+  batch 2 genomes @16 seeds | 167.6s | 83.81s/eval
+  reinject 2
+  batch 1 genomes @16 seeds | 59.7s | 59.66s/eval
+gen 9 | best 617.86 [(base)] | mean 615.74 | unique 4 | evals 59
+  batch 2 genomes @16 seeds | 161.9s | 80.93s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 88.4s | 44.21s/eval
+stop: stagnant 10 gens
+gen end | best 617.86 [(base)] | mean 616.37 | evals 63
+
+confirming top-4 at 30 seeds:
+  batch 3 genomes @14 seeds | 132.4s | 44.13s/eval
+  615.93 (proxy 617.86) [(base)]
+  614.36 (proxy 615.08) [Rscorehi.K3.feas,Rscorehi.K1.prz]
+  610.81 (proxy 612.95) [s.vfr]
+  607.93 (proxy 606.18) [Rtx.K3.cnt,Rtclo.K3.s.cnt,Rscorehi.K1.prz,Rscorelo.K5.tim,Rscorelo.K3.s.tim,s.nfe]
+
+CHAMPION train-30 615.93 | evals 67 | terms: (base)
+PERF evals 67 | wall 2715s | 40.5s/eval | batch-gpu 2711s | xcache on reused P 5 C 1 | tail-confirmed 3

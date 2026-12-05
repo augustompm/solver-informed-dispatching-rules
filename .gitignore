@@ -1,3 +1,5 @@
 bin/
-*.o
-*.exe
+__pycache__/
+results/traces/
+*.evcache
+*.xcache

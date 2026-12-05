@@ -1,76 +1,83 @@
-# SI-GP: solver-informed dispatching rules for stochastic team orienteering
+# SI-GP: solver-informed evolution of dispatching rules
 
-C++20/CUDA code, benchmark instances and campaign logs for SI-GP, a
-solver-informed genetic programming hyper-heuristic that evolves dispatching
-rules for the stochastic team orienteering problem with time windows (STOPTW).
+Code, benchmark instances and campaign results of the article *Solver-Informed Evolution of Interpretable Dispatching
+Rules for the Stochastic Team Orienteering Problem with Time Windows*.
 
-Rules are evolved with genetic programming under the protocol of Mei & Zhang
-(2018) and Jackson & Mei (2020). A structured-population genetic algorithm
-selects, for each instance, which constructed terminals the GP may use.
-Analysing reference solver routes (PyVRP, NVIDIA cuOpt) showed which operations
-matter; of the 18 terminals implementing them, 16 are grounded in published
-terminals of the scheduling and orienteering literature and 2 are novel
-composites.
+The tag `v1-preprint` holds the code of the preprint (Research Square, doi:10.21203/rs.3.rs-10744997/v1). This branch holds the final version used in the article.
 
-## Build
+## Layout
 
-```
-make cpu       # CPU tools (g++, -std=c++20)
-make gpu       # CUDA tools (nvcc)
-make verify    # exactness checks against verify/golden/
-```
+| Folder | Content |
+| --- | --- |
+| `engine/` | instance reader, simulator, GP and the CUDA engine |
+| `terminals/` | grammar of candidate terminals, decision tables, screening and ranking |
+| `reference/` | reference set of routes computed with PyVRP |
+| `select/` | subset search and choice of the list |
+| `evolve/` | final GP runs |
+| `verify/` | exactness checks against `verify/golden/` |
+| `analysis/` | tables of the article computed from `results/` |
+| `instances/` | Solomon and Cordeau benchmark instances |
+| `results/` | campaign data, described below |
 
-`make verify` runs the CPU gates; `make verify-f4` additionally checks the
-CUDA kernel against the CPU simulator on a GPU machine (bit-exact).
+## Requirements
 
-## Run
+- g++ with C++20 (tested with 13.3 and 15.2)
+- CUDA 13.3 and an NVIDIA GPU (tested on an RTX 5090, driver 595.91.07)
+- Python 3.12 with the packages of `requirements.txt`
 
-All tools run from the repo root; paths default to `instances/` and
-`results/baseline/` (override with `GITC_DATA` / `GITC_CAP2`).
-
-```
-bin/ga r105 --universe REGRET,NSROB,MAXN,REACH2,NSTW,FRAGCNT,FRAGSCORE,PBUST,REACH1,REACH3,REACH5,SAT,VFRAC,NFEAS,HARVEST,BOLSAO,ATRISK,REACH2ROB \
-  --seeds neutral --nofull --pm 0.5 --gens 50 --stag 10 --top 6 --bmax 13
-
-bin/gen_trace r105 --terms REACH5 --tag Sga --seeds 30
-bin/paired r105 results/ga40/results/trace_r105_Sga.json
-bin/choice r105 results/ga40/results/trace_r105_Sga.json --backup
-bin/redeploy r105 results/ga40/results/trace_r105_Sga.json
-bin/lookit r105
-```
-
-Campaign scripts: `results/ga40/run_ga40.sh` (full 40-instance GA campaign) and
-`s3_generation/run_timing.sh`.
-
-## Structure
+## Build and check
 
 ```
-engine/          shared engine: instance parser, rule trees, CPU/GPU simulator, RNG, GP loop
-s1_reference/    replay of reference routes and the per-instance reference gap
-s2_terminals/    route readers used to design the constructed terminals
-s3_generation/   rule generation (gen_trace), timing
-s4_selection/    GA subset search (ga.cu), choice with NS-GP backup, paired tests
-verify/          bit-exact checks with golden fixtures
-instances/       the 40 STOPTW benchmark instances (Solomon and Cordeau based)
-results/         campaign logs, caches, 30-seed traces, reference routes,
-                 and the NS-GP baseline (per-instance CSV + 30 per-seed runs)
+make
+make check
+bin/verify_warp 64 results/runs/c101/sigp_0.json
 ```
 
-## Evaluation
+`make check` compares the instance reader, random numbers, rule compiler, simulator and GP with `verify/golden/` on the
+processor. `verify_warp` simulates the final rules of a run file on the processor and on the GPU and compares every value.
 
-Every number is a mean over 30 independent GP runs, evaluated once on a held-out
-set of 500 scenarios with common random numbers, against the NS-GP baseline
-reproduced under the identical protocol. Significance: paired Wilcoxon with Holm
-correction. The complete per-instance table (official gains, win/loss counts,
-p-values, Holm correction, A12 effect sizes) is
-`results/ga40/per_instance_stats.csv`.
+## Run one instance
 
-## References
+```
+bash run.sh c101
+```
 
-- Y. Mei, M. Zhang. Genetic Programming Hyper-heuristic for Stochastic Team
-  Orienteering Problem with Time Windows. IEEE CEC, 2018.
-- J. Jackson, Y. Mei. Genetic Programming Hyper-heuristic with Cluster Awareness
-  for Stochastic Team Orienteering Problem with Time Windows. IEEE CEC, 2020.
-- C.F.M. Toledo, L. Oliveira, P.M. Franca. Global optimization using a genetic
-  algorithm with hierarchically structured population. Journal of Computational
-  and Applied Mathematics 261, 2014.
+All programs run from the repository root. `run.sh` screens the grammar, builds the reference set, ranks the cells,
+runs the subset search on the four lists, chooses one and runs the final GP with the NS-GP and with the chosen
+vocabulary. It needs the solver routes in `results/reference/` and the thirty baseline rules in `results/baseline/`.
+
+The risk cells call `erfc` of the C library, whose last bit can differ between systems. Such a difference can turn a
+tie of the ranking into an order without changing the lists: on pr15, 24 of the 6123 pairs of one cell move between
+Ubuntu 24.04 and Ubuntu 26.04. The files in `results/` are the campaign records.
+
+## Tables of the article
+
+```
+python3 analysis/table.py
+python3 analysis/controls.py
+python3 analysis/restarts.py
+python3 analysis/runtimes.py c101 r201 pr14 pr15
+```
+
+## Results
+
+| Path | Content |
+| --- | --- |
+| `results/baseline/` | the thirty NS-GP rules per instance and their mean test prize |
+| `results/reference/` | routes of the offline solvers, computed once |
+| `results/screen/`, `refset/`, `rank/`, `lists/` | outputs of the screening, reference set, ranking and lists |
+| `results/ga/` | logs of the subset search on the four lists and the list chosen |
+| `results/runs/<instance>/` | final GP runs, described below |
+| `results/controls/<control>/` | runs of the controls of the article |
+| `results/times.txt` | seconds of one complete GP run of thirty seeds on the RTX 5090 |
+
+In `results/runs/<instance>/`, `nsgp_<k>.json`, `manual_<k>.json` and `sigp_<k>.json` hold thirty GP runs with the
+NS-GP vocabulary, the manual vocabulary of the preprint and the vocabulary chosen by SI-GP. Lot 0 uses seeds 0 to 29
+and lots 1 to 4 use seeds 30 to 149. `nsgp_extra_<j>.json` are further NS-GP runs used for restarts, and `train.csv`
+gives the training prize of every final rule. Where the preprint kept the NS-GP vocabulary, `manual.txt` names
+`nsgp`. In `results/controls/`, a file `<instance>.txt` names the run set a control coincides with on that instance,
+and `factors.txt` gives the time factor of the final and of the earlier engine.
+
+## License
+
+MIT, see `LICENSE`.

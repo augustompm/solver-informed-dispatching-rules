@@ -1,0 +1,1 @@
+rc102 set_L train30 route_L 633.98 route_Lbar 624.63 set_L 639.07 set_Lbar 625.32 terms Rscorehi.K5.prz,Rtx.K1.prz,Rtclo.K2.s.prz

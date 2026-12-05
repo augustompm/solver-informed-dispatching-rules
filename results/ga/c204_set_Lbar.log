@@ -1,0 +1,68 @@
+# ga c204 | universe 30 | seeds neutral (31) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 112 blocks (4 per SM x 28 SMs) of 128 threads
+  batch 13 genomes @16 seeds | 825.0s | 63.46s/eval
+  batch 5 genomes @16 seeds | 369.2s | 73.84s/eval
+gen 0 | best 1800.70 [Rtolo.K3.feas] | mean 1799.20 | unique 13 | evals 31
+  batch 8 genomes @16 seeds | 624.2s | 78.02s/eval
+gen 1 | best 1800.70 [Rtolo.K3.feas] | mean 1799.36 | unique 11 | evals 40
+  batch 6 genomes @16 seeds | 548.7s | 91.45s/eval
+gen 2 | best 1800.73 [Rtolo.K3.feas,s.vfr] | mean 1799.52 | unique 11 | evals 46
+  batch 4 genomes @16 seeds | 387.3s | 96.82s/eval
+gen 3 | best 1800.73 [Rtolo.K3.feas,s.vfr] | mean 1800.01 | unique 9 | evals 50
+  batch 3 genomes @16 seeds | 243.0s | 81.00s/eval
+gen 4 | best 1800.73 [Rtolo.K3.feas,s.vfr] | mean 1800.01 | unique 9 | evals 53
+  batch 3 genomes @16 seeds | 289.3s | 96.44s/eval
+gen 5 | best 1800.73 [Rtolo.K3.feas,s.vfr] | mean 1800.18 | unique 7 | evals 56
+  batch 6 genomes @16 seeds | 601.0s | 100.17s/eval
+gen 6 | best 1801.63 [Rdurhi.K2.s.feas,Rtolo.K3.feas,s.vfr] | mean 1800.52 | unique 6 | evals 62
+  batch 2 genomes @16 seeds | 362.5s | 181.27s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 599.4s | 119.87s/eval
+gen 7 | best 1801.63 [Rdurhi.K2.s.feas,Rtolo.K3.feas,s.vfr] | mean 1800.50 | unique 6 | evals 69
+  batch 2 genomes @16 seeds | 387.3s | 193.66s/eval
+  reinject 2
+  batch 7 genomes @16 seeds | 961.3s | 137.33s/eval
+gen 8 | best 1801.63 [Rdurhi.K2.s.feas,Rtolo.K3.feas,s.vfr] | mean 1800.72 | unique 6 | evals 78
+  batch 2 genomes @16 seeds | 289.9s | 144.95s/eval
+  reinject 2
+  batch 7 genomes @16 seeds | 838.2s | 119.74s/eval
+gen 9 | best 1801.63 [Rdurhi.K2.s.feas,Rtolo.K3.feas,s.vfr] | mean 1800.45 | unique 4 | evals 87
+  batch 2 genomes @16 seeds | 358.8s | 179.40s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 343.1s | 114.37s/eval
+gen 10 | best 1801.63 [Rdurhi.K2.s.feas,Rtolo.K3.feas,s.vfr] | mean 1800.59 | unique 4 | evals 92
+  batch 2 genomes @16 seeds | 304.7s | 152.36s/eval
+  reinject 2
+  batch 2 genomes @16 seeds | 242.7s | 121.37s/eval
+gen 11 | best 1801.63 [Rdurhi.K2.s.feas,Rtolo.K3.feas,s.vfr] | mean 1800.96 | unique 4 | evals 96
+  batch 2 genomes @16 seeds | 330.2s | 165.11s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 538.1s | 107.62s/eval
+gen 12 | best 1801.63 [Rdurhi.K2.s.feas,Rtolo.K3.feas,s.vfr] | mean 1801.13 | unique 4 | evals 103
+  batch 2 genomes @16 seeds | 368.4s | 184.18s/eval
+  reinject 2
+  batch 3 genomes @16 seeds | 438.2s | 146.07s/eval
+gen 13 | best 1801.63 [Rdurhi.K2.s.feas,Rtolo.K3.feas,s.vfr] | mean 1800.76 | unique 4 | evals 108
+  batch 2 genomes @16 seeds | 391.8s | 195.91s/eval
+  reinject 2
+  batch 6 genomes @16 seeds | 711.1s | 118.52s/eval
+gen 14 | best 1801.63 [Rdurhi.K2.s.feas,Rtolo.K3.feas,s.vfr] | mean 1801.09 | unique 3 | evals 116
+  batch 2 genomes @16 seeds | 382.8s | 191.40s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 548.2s | 137.06s/eval
+gen 15 | best 1801.63 [Rdurhi.K2.s.feas,Rtolo.K3.feas,s.vfr] | mean 1800.86 | unique 3 | evals 122
+  batch 2 genomes @16 seeds | 431.5s | 215.77s/eval
+  reinject 2
+  batch 4 genomes @16 seeds | 635.6s | 158.89s/eval
+stop: stagnant 10 gens
+gen end | best 1801.63 [Rdurhi.K2.s.feas,Rtolo.K3.feas,s.vfr] | mean 1801.12 | evals 128
+
+confirming top-3 at 30 seeds:
+  batch 3 genomes @14 seeds | 404.6s | 134.85s/eval
+  1800.90 (proxy 1801.63) [Rdurhi.K2.s.feas,Rtolo.K3.feas,s.vfr]
+  1797.93 (proxy 1799.00) [Rdurhi.K2.s.feas,Rscorehi.K3.feas,Rscorelo.K1.feas,Rtchi.K2.s.feas,Rtolo.K2.s.feas,Rtolo.K3.feas,Rdurhi.K3.s.feas]
+  1797.08 (proxy 1797.57) [Rtsvhi.K1.feas,Rdurhi.K2.s.feas,Rtalo.K1.maw,Rtolo.K5.feas,Rscorehi.K5.s.feas,Rtolo.K3.feas,Rslhi.K3.s.feas,s.vfr,s.nfe]
+
+CHAMPION train-30 1800.90 | evals 131 | terms: Rdurhi.K2.s.feas,Rtolo.K3.feas,s.vfr
+PERF evals 131 | wall 13766s | 105.1s/eval | batch-gpu 13756s | xcache on reused P 14 C 0 | tail-confirmed 3
+WARP_KERNEL seconds 12444.514 launches 1537 items 99480192 simulated 91960753 levels 158305 states 1838725754 | A 48.657 B 8961.564 C 3427.762 D 6.507 | scans over 0.868 of the unvisited

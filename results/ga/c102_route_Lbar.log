@@ -1,0 +1,42 @@
+# ga c102 | universe 26 | seeds neutral (27) nofull | tree-13 uniform-x pm 0.50 | gens 50 stag 10
+warp core: persistent grid 144 blocks (4 per SM x 36 SMs) of 128 threads
+  batch 13 genomes @16 seeds | 174.6s | 13.43s/eval
+  batch 13 genomes @16 seeds | 168.0s | 12.92s/eval
+  batch 1 genomes @16 seeds | 8.8s | 8.78s/eval
+gen 0 | best 860.80 [Rdurhi.K2.slk] | mean 857.16 | unique 13 | evals 27
+  batch 5 genomes @16 seeds | 53.3s | 10.66s/eval
+gen 1 | best 860.80 [Rdurhi.K2.slk] | mean 857.35 | unique 11 | evals 32
+  batch 4 genomes @16 seeds | 81.2s | 20.30s/eval
+gen 2 | best 860.80 [Rdurhi.K2.slk] | mean 858.24 | unique 8 | evals 36
+  batch 2 genomes @16 seeds | 21.2s | 10.59s/eval
+gen 3 | best 860.80 [Rdurhi.K2.slk] | mean 858.41 | unique 9 | evals 38
+  batch 3 genomes @16 seeds | 31.1s | 10.38s/eval
+gen 4 | best 860.80 [Rdurhi.K2.slk] | mean 858.41 | unique 9 | evals 41
+  batch 6 genomes @16 seeds | 116.2s | 19.37s/eval
+gen 5 | best 860.80 [Rdurhi.K2.slk] | mean 858.41 | unique 9 | evals 47
+  batch 6 genomes @16 seeds | 116.5s | 19.41s/eval
+gen 6 | best 860.80 [Rdurhi.K2.slk] | mean 858.51 | unique 9 | evals 53
+  batch 6 genomes @16 seeds | 123.1s | 20.52s/eval
+gen 7 | best 860.80 [Rdurhi.K2.slk] | mean 858.77 | unique 7 | evals 59
+  batch 7 genomes @16 seeds | 128.4s | 18.34s/eval
+gen 8 | best 860.80 [Rdurhi.K2.slk] | mean 858.98 | unique 6 | evals 66
+  batch 2 genomes @16 seeds | 27.5s | 13.75s/eval
+  reinject 2
+  batch 5 genomes @16 seeds | 113.3s | 22.65s/eval
+gen 9 | best 860.80 [Rdurhi.K2.slk] | mean 858.50 | unique 7 | evals 73
+  batch 8 genomes @16 seeds | 157.6s | 19.70s/eval
+stop: stagnant 10 gens
+gen end | best 860.80 [Rdurhi.K2.slk] | mean 858.95 | evals 81
+
+confirming top-6 at 30 seeds:
+  batch 6 genomes @14 seeds | 46.6s | 7.77s/eval
+  859.66 (proxy 860.80) [Rdurhi.K2.slk]
+  858.09 (proxy 858.95) [Rdurhi.K2.slk,Rscorelo.K5.slk]
+  858.57 (proxy 858.89) [Rtchi.K2.slk,s.nfe]
+  856.92 (proxy 858.64) [Rtchi.K1.slk,Rtchi.K2.s.slk,Rdurhi.K2.slk,Rtrlo.K2.s.slk]
+  853.99 (proxy 858.34) [Rtchi.K2.slk]
+  856.98 (proxy 858.07) [Rtrlo.K2.s.slk]
+
+CHAMPION train-30 859.66 | evals 87 | terms: Rdurhi.K2.slk
+PERF evals 87 | wall 1373s | 15.8s/eval | batch-gpu 1367s | xcache on reused P 0 C 0 | tail-confirmed 6
+WARP_KERNEL seconds 444.185 launches 795 items 73570560 simulated 61273301 levels 33087 states 429201945 | A 5.792 B 207.733 C 229.808 D 0.838 | scans over 0.464 of the unvisited
