@@ -44,7 +44,7 @@ bash run.sh c101
 
 All programs run from the repository root. `run.sh` screens the grammar, builds the reference set, ranks the cells,
 runs the subset search on the four lists, chooses one and runs the final GP with the NS-GP and with the chosen
-vocabulary. It needs the solver routes in `results/reference/` and the thirty baseline rules in `results/baseline/`.
+terminal set. It needs the solver routes in `results/reference/` and the thirty baseline rules in `results/baseline/`.
 
 The risk cells call `erfc` of the C library, whose last bit can differ between systems. Such a difference can turn a
 tie of the ranking into an order without changing the lists: on pr15, 24 of the 6123 pairs of one cell move between
@@ -72,9 +72,9 @@ python3 analysis/runtimes.py c101 r201 pr14 pr15
 | `results/times.txt` | seconds of one complete GP run of thirty seeds on the RTX 5090 |
 
 In `results/runs/<instance>/`, `nsgp_<k>.json`, `manual_<k>.json` and `sigp_<k>.json` hold thirty GP runs with the
-NS-GP vocabulary, the manual vocabulary of the preprint and the vocabulary chosen by SI-GP. Lot 0 uses seeds 0 to 29
+NS-GP terminal set, the manual terminal set of the preprint and the terminal set chosen by SI-GP. Lot 0 uses seeds 0 to 29
 and lots 1 to 4 use seeds 30 to 149. `nsgp_extra_<j>.json` are further NS-GP runs used for restarts, and `train.csv`
-gives the training prize of every final rule. Where the preprint kept the NS-GP vocabulary, `manual.txt` names
+gives the training prize of every final rule. Where the preprint kept the NS-GP terminal set, `manual.txt` names
 `nsgp`. In `results/controls/`, a file `<instance>.txt` names the run set a control coincides with on that instance,
 and `factors.txt` gives the time factor of the final and of the earlier engine.
 

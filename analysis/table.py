@@ -1,4 +1,4 @@
-"""The main results table of the article as LaTeX: gains of the manual and SI-GP vocabularies over NS-GP per instance,
+"""The main results table of the article as LaTeX: gains of the manual and SI-GP terminal sets over NS-GP per instance,
 on the published seeds and on the further seeds, bold where the Holm-adjusted Wilcoxon test is significant."""
 import json
 import os

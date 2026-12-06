@@ -1,4 +1,4 @@
-"""Seconds of one complete GP run of thirty seeds with the NS-GP and with the SI-GP vocabulary, as rows of the runtime
+"""Seconds of one complete GP run of thirty seeds with the NS-GP and with the SI-GP terminal set, as rows of the runtime
 table for the instances given, and the ratio between the two over every instance timed."""
 import json
 import os
