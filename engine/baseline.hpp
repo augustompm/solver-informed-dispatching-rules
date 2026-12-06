@@ -1,4 +1,4 @@
-// Mean test prize of the published NS-GP baseline for one instance, the reference of every gain in the
+// Mean test prize of the re-evolved NS-GP baseline for one instance, the reference of every gain in the
 // trace files.
 #pragma once
 #include <algorithm>

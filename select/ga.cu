@@ -1,5 +1,5 @@
-// Genetic algorithm of the published method over the subsets of one candidate list: each subset is scored by
-// short GP runs on the eleven terminals of NS-GP plus the subset; the best few are confirmed on more seeds.
+// Genetic algorithm of SI-GP over the subsets of one candidate list: each subset is scored by
+// complete GP runs on the eleven terminals of NS-GP plus the subset; the best few are confirmed on more seeds.
 #include <algorithm>
 #include <chrono>
 #include <cmath>

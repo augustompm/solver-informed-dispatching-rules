@@ -1,4 +1,4 @@
-// Decodes one published NS-GP rule into its own route with expected durations and writes the route, the states
+// Decodes one NS-GP rule into its own route with expected durations and writes the route, the states
 // of whose decisions the screening of the cells reads.
 #include <cstdio>
 #include <fstream>
