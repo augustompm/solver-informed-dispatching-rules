@@ -9,14 +9,14 @@ from scipy.stats import wilcoxon
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "results")
 ARMS = [("random_list", "Same GA on a list drawn at random"),
         ("mei", "Selection of Mei et al. (2017), as published"),
-        ("mei_walk", "Selection of Mei et al. (2017), vote by walk policy"),
+        ("mei_walk", "Selection of Mei et al. (2017), vote by look-ahead policy"),
         ("vanilla_ga", "Vanilla binary GA on the same list"),
         ("all_listed", "All listed terminals, no selection"),
         ("one_subset", "One subset for every instance"),
-        ("nsgp_population", "NS-GP, larger population (same time, final engine)"),
-        ("nsgp_generations", "NS-GP, more generations (same time, final engine)"),
-        ("nsgp_population_earlier", "NS-GP, larger population (same time, earlier engine)"),
-        ("nsgp_generations_earlier", "NS-GP, more generations (same time, earlier engine)")]
+        ("nsgp_population", "NS-GP, larger population (same time)"),
+        ("nsgp_generations", "NS-GP, more generations (same time)"),
+        ("nsgp_population_earlier", "NS-GP, larger population (more time)"),
+        ("nsgp_generations_earlier", "NS-GP, more generations (more time)")]
 
 
 def tests(path):

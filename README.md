@@ -10,7 +10,7 @@ The tag `v1-preprint` holds the code of the preprint (Research Square, doi:10.21
 | Folder | Content |
 | --- | --- |
 | `engine/` | instance reader, simulator, GP and the CUDA engine |
-| `terminals/` | grammar of candidate terminals, decision tables, screening and ranking |
+| `terminals/` | grammar of candidate terminals (`cell` in the code and in the files), decision tables, screening and ranking |
 | `reference/` | reference set of routes computed with PyVRP |
 | `select/` | subset search and choice of the list |
 | `evolve/` | final GP runs |
@@ -42,12 +42,12 @@ processor. `verify_warp` simulates the final rules of a run file on the processo
 bash run.sh c101
 ```
 
-All programs run from the repository root. `run.sh` screens the grammar, builds the reference set, ranks the cells,
+All programs run from the repository root. `run.sh` screens the grammar, builds the reference set, ranks the candidate terminals,
 runs the subset search on the four lists, chooses one and runs the final GP with the NS-GP and with the chosen
 terminal set. It needs the solver routes in `results/reference/` and the thirty baseline rules in `results/baseline/`.
 
-The risk cells call `erfc` of the C library, whose last bit can differ between systems. Such a difference can turn a
-tie of the ranking into an order without changing the lists: on pr15, 24 of the 6123 pairs of one cell move between
+The terminals with a risk projection call `erfc` of the C library, whose last bit can differ between systems. Such a difference can turn a
+tie of the ranking into an order without changing the lists: on pr15, 24 of the 6123 pairs of one of them move between
 Ubuntu 24.04 and Ubuntu 26.04. The files in `results/` are the campaign records.
 
 ## Tables of the article
@@ -76,7 +76,7 @@ NS-GP terminal set, the manual terminal set of the preprint and the terminal set
 and lots 1 to 4 use seeds 30 to 149. `nsgp_extra_<j>.json` are further NS-GP runs used for restarts, and `train.csv`
 gives the training prize of every final rule. Where the preprint kept the NS-GP terminal set, `manual.txt` names
 `nsgp`. In `results/controls/`, a file `<instance>.txt` names the run set a control coincides with on that instance,
-and `factors.txt` gives the time factor of the final and of the earlier engine.
+and `factors.txt` gives the time factor of this version and of an earlier one.
 
 ## License
 
