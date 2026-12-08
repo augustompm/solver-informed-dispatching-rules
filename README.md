@@ -69,7 +69,7 @@ python3 analysis/runtimes.py c101 r201 pr14 pr15
 | `results/ga/` | logs of the subset search on the four lists and the list chosen |
 | `results/runs/<instance>/` | final GP runs, described below |
 | `results/controls/<control>/` | runs of the controls of the article |
-| `results/times.txt` | seconds of one complete GP run of thirty seeds on the RTX 5090 |
+| `results/times.txt` | seconds of one complete GPHH execution of thirty seeds on the RTX 5090 |
 
 In `results/runs/<instance>/`, `nsgp_<k>.json`, `manual_<k>.json` and `sigp_<k>.json` hold thirty GP runs with the
 NS-GP terminal set, the manual terminal set of the preprint and the terminal set chosen by SI-GP. Lot 0 uses seeds 0 to 29

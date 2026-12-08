@@ -1,5 +1,5 @@
 """SI-GP against NS-GP restarted on the further seeds: each side keeps the run of best training prize, with the same number
-of restarts on both sides and with the restarts of NS-GP that fit in the time of the SI-GP ones."""
+of restarts on both sides and with as many restarts of NS-GP as take the time of the SI-GP ones, rounded up."""
 import csv
 import json
 import math

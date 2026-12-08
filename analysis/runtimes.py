@@ -1,5 +1,5 @@
-"""Seconds of one complete GP run of thirty seeds with the NS-GP and with the SI-GP terminal set, as rows of the runtime
-table for the instances given, and the ratio between the two over every instance timed."""
+"""Seconds of one complete GPHH execution of thirty seeds with the NS-GP and with the SI-GP terminal set for the instances
+given, and the ratio between the two over every instance timed."""
 import json
 import os
 import statistics as st

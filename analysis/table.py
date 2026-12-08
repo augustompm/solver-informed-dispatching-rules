@@ -61,7 +61,7 @@ def main():
     lines = ["\\begin{tabular}{@{}llrrrrrr@{}}", "\\toprule",
              " & & \\multicolumn{3}{c}{Published protocol (seeds 0--29)} & \\multicolumn{3}{c}{Further runs (seeds 30--149)} \\\\",
              "\\cmidrule(lr){3-5}\\cmidrule(lr){6-8}",
-             "Class & Instance & NS-GP & Manual (\\%) & SI-GP (\\%) & NS-GP & Manual (\\%) & SI-GP (\\%) \\\\", "\\midrule"]
+             "Dataset & Instance & NS-GP & Manual (\\%) & SI-GP (\\%) & NS-GP & Manual (\\%) & SI-GP (\\%) \\\\", "\\midrule"]
     prev = None
     for k, i in enumerate(insts):
         f = family(i)
